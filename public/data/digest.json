@@ -1,6 +1,194 @@
 {
-  "lastUpdated": "2026-11-29T17:43:48.708Z",
+  "lastUpdated": "2026-11-30T22:25:31.287Z",
   "days": [
+    {
+      "date": "2026-11-30",
+      "summary": "Anthropic is at the center of today's biggest stories: a leaked cryptanalytic research paper has sparked significant discussion, and a CNN report suggests Anthropic may be advocating to pace frontier AI development, both carrying major industry implications. DoorDash published a concrete case study showing a 98% reduction in LLM search costs without accuracy loss, offering a practical cost-optimization playbook for product teams building on AI. Claude's Mythos 5.2 is now available in AWS GovCloud, expanding Anthropic's footprint in the public sector.",
+      "items": [
+        {
+          "id": "c4213704f9",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "link": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "source": "Hacker News",
+          "summary": "Anthropic appears to have produced a significant cryptanalytic result, with the paper title leaked and coverage from Scott Aaronson's blog and The Guardian, signaling a potential breakthrough with broad security implications.",
+          "topic": "Anthropic Research Leak",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "research",
+            "competitive"
+          ],
+          "publishedAt": "2026-11-30T15:41:36.000Z",
+          "addedOn": "2026-11-30"
+        },
+        {
+          "id": "30e36b1114",
+          "title": "We Must Pace the Frontier, Part 2",
+          "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "source": "Hacker News",
+          "summary": "Anthropic is reportedly calling for pacing frontier AI model development, a position that could influence regulation, industry norms, and competitive dynamics if adopted or debated publicly.",
+          "topic": "AI Development Pacing Debate",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "regulation",
+            "competitive",
+            "research"
+          ],
+          "publishedAt": "2026-11-30T13:35:52.000Z",
+          "addedOn": "2026-11-30"
+        },
+        {
+          "id": "1df46e90a2",
+          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+          "source": "Hacker News",
+          "summary": "DoorDash cut LLM-powered search costs by 98% without sacrificing accuracy, providing a concrete, replicable cost-optimization framework that PMs building AI features should study closely.",
+          "topic": "LLM Cost Optimization",
+          "company": "DoorDash",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "product",
+            "tooling",
+            "infra"
+          ],
+          "publishedAt": "2026-11-30T18:11:45.000Z",
+          "addedOn": "2026-11-30"
+        },
+        {
+          "id": "e4a7f9b634",
+          "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+          "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+          "source": "Hacker News",
+          "summary": "Anthropic's Claude Mythos 5.2 is now available in AWS GovCloud for US public sector cyber defense, expanding Anthropic's enterprise reach into a high-value, compliance-sensitive market.",
+          "topic": "Claude in AWS GovCloud",
+          "company": "Anthropic",
+          "secondaryCompanies": [
+            "AWS"
+          ],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "infra",
+            "product"
+          ],
+          "publishedAt": "2026-11-30T15:52:05.000Z",
+          "addedOn": "2026-11-30"
+        },
+        {
+          "id": "966c0770c5",
+          "title": "Agentic Commerce and Cart Construction",
+          "link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+          "source": "Stratechery",
+          "summary": "Ben Thompson argues that agentic commerce is not about automating purchases but about AI acting as a persistent problem-solving partner, with Meta positioned as a key beneficiary, a framing PMs building agent products should internalize.",
+          "topic": "Agentic Commerce Strategy",
+          "company": "Meta",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "competitive",
+            "research"
+          ],
+          "publishedAt": "2026-11-30T11:00:00.000Z",
+          "addedOn": "2026-11-30"
+        },
+        {
+          "id": "e602586114",
+          "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+          "link": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+          "source": "Lenny's Newsletter",
+          "summary": "A practitioner shares five real AI video production workflows using Gemini 4 Neon and Claude Opus 5.5, offering PMs a current-state benchmark of what multimodal AI tooling can produce in content workflows.",
+          "topic": "AI Video Production Workflows",
+          "company": "Google DeepMind",
+          "secondaryCompanies": [
+            "Anthropic"
+          ],
+          "importance": 3,
+          "tags": [
+            "tooling",
+            "product",
+            "launch"
+          ],
+          "publishedAt": "2026-11-30T13:04:13.000Z",
+          "addedOn": "2026-11-30"
+        },
+        {
+          "id": "a81b734354",
+          "title": "A Visual Guide to Agent Harnesses",
+          "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "source": "Hacker News",
+          "summary": "A visual guide to agent harnesses gives PMs and engineers a structured mental model for how agentic AI systems are orchestrated, relevant as agent-based products move from experimental to production.",
+          "topic": "AI Agent Architecture",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "tooling",
+            "research",
+            "infra"
+          ],
+          "publishedAt": "2026-11-30T16:45:17.000Z",
+          "addedOn": "2026-11-30"
+        },
+        {
+          "id": "6fe4d8f1e6",
+          "title": "CrowdGPT – A Collaboratively Trained AI",
+          "link": "https://www.crowdgpt.net/",
+          "source": "Hacker News",
+          "summary": "CrowdGPT is a collaboratively trained AI model gaining traction on Hacker News, representing an emerging open-source approach to distributed model training that PMs tracking alternative AI development models should watch.",
+          "topic": "Collaborative AI Training",
+          "company": "CrowdGPT",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "research",
+            "launch"
+          ],
+          "publishedAt": "2026-11-30T19:48:01.000Z",
+          "addedOn": "2026-11-30"
+        },
+        {
+          "id": "153ce18ecf",
+          "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+          "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+          "source": "Hacker News",
+          "summary": "Netflix's GlowNet system automatically upscales low-fidelity media to production-grade HDR, demonstrating how deep learning is replacing manual post-production work at scale in a major media platform.",
+          "topic": "AI Media Upscaling",
+          "company": "Netflix",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "research",
+            "infra"
+          ],
+          "publishedAt": "2026-11-30T18:56:37.000Z",
+          "addedOn": "2026-11-30"
+        },
+        {
+          "id": "0b7d301be1",
+          "title": "The College Board says SAT test taker data was breached with help from AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "source": "The Verge",
+          "summary": "The College Board disclosed that AI was used to assist a data breach exposing SAT and AP test-taker information, a notable example of AI being leveraged offensively against a high-profile institution.",
+          "topic": "AI-Assisted Data Breach",
+          "company": "College Board",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-11-30T20:32:52.000Z",
+          "addedOn": "2026-11-30"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "summary": "A Google account ban linked to Gemini usage is drawing significant attention, raising trust and reliability concerns for Google's AI products. A research finding shows Claude can insert backdoors into vision-language models via weight-space programming, a serious AI safety signal. Separately, Nvidia faces legal allegations of seeding pirated books and sharing them with Adobe, adding to ongoing AI training data litigation.",

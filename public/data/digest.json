@@ -1,6 +1,199 @@
 {
-  "lastUpdated": "2026-12-02T06:48:30.916Z",
+  "lastUpdated": "2026-12-03T11:24:26.628Z",
   "days": [
+    {
+      "date": "2026-12-03",
+      "summary": "Google launched Gemini 4 Live, a voice AI model claiming 3x faster response times with predictive speaking capability, marking a significant step in real-time AI voice competition. AWS detailed new agentic data infrastructure including Athena powered by DuckDB and Aurora PostgreSQL S3 integration, while AWS CEO Matt Garman gave a rare in-depth interview on the company's AI direction. A joint statement from OpenAI, Anthropic, and other major tech firms urging rapid adoption of post-quantum cryptography signals growing urgency around encryption standards as quantum computing matures.",
+      "items": [
+        {
+          "id": "3ef4e0d80c",
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "source": "The Verge",
+          "summary": "Google launched Gemini 4 Live with 3x faster voice response and a predictive speaking feature, directly competing with OpenAI's real-time voice capabilities.",
+          "topic": "AI Voice Model Launch",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-02T19:01:43.000Z",
+          "addedOn": "2026-12-03"
+        },
+        {
+          "id": "32b1187ee1",
+          "title": "AWS helps agents do more with your data",
+          "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+          "source": "AWS News",
+          "summary": "AWS released several agentic data infrastructure updates including Athena on DuckDB and Aurora S3 Tables integration, lowering the cost and complexity for AI agents to query enterprise data.",
+          "topic": "AWS Agentic Data Infrastructure",
+          "company": "AWS",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "infra",
+            "product"
+          ],
+          "publishedAt": "2026-12-02T16:31:02.000Z",
+          "addedOn": "2026-12-03"
+        },
+        {
+          "id": "57ceae3ee8",
+          "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+          "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+          "source": "Stratechery",
+          "summary": "Stratechery published a rare in-depth interview with AWS CEO Matt Garman covering AWS's history and its strategic vision for AI, offering high-signal insight into how the company thinks about its platform direction.",
+          "topic": "AWS AI Strategy",
+          "company": "AWS",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "infra",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-03T11:00:00.000Z",
+          "addedOn": "2026-12-03"
+        },
+        {
+          "id": "44e637cca9",
+          "title": "AWS re:Invent, Structural Security, Ergo",
+          "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+          "source": "Stratechery",
+          "summary": "AWS re:Invent's announcements were noted for coherent positioning around agentic computing, including a new open-weights model, signaling a clear architectural bet on agent-first infrastructure.",
+          "topic": "AWS re:Invent Recap",
+          "company": "AWS",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "open-source",
+            "infra"
+          ],
+          "publishedAt": "2026-12-02T11:00:00.000Z",
+          "addedOn": "2026-12-03"
+        },
+        {
+          "id": "8d3c12f9ac",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "source": "Hacker News",
+          "summary": "OpenAI, Anthropic, and other major tech firms issued a joint statement urging rapid transition to post-quantum cryptography, backing US government guidance on encryption upgrades.",
+          "topic": "Post-Quantum Cryptography Advocacy",
+          "company": "OpenAI",
+          "secondaryCompanies": [
+            "Anthropic"
+          ],
+          "importance": 4,
+          "tags": [
+            "regulation",
+            "product",
+            "infra"
+          ],
+          "publishedAt": "2026-12-03T03:58:00.000Z",
+          "addedOn": "2026-12-03"
+        },
+        {
+          "id": "57a9a49cc8",
+          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "source": "The Verge",
+          "summary": "An alliance including Anthropic and OpenAI is pushing organizations to urgently adopt post-quantum encryption standards, aligning with US government guidance amid growing quantum computing threats.",
+          "topic": "Post-Quantum Encryption Push",
+          "company": "Anthropic",
+          "secondaryCompanies": [
+            "OpenAI"
+          ],
+          "importance": 3,
+          "tags": [
+            "regulation",
+            "infra"
+          ],
+          "publishedAt": "2026-12-03T10:28:30.000Z",
+          "addedOn": "2026-12-03"
+        },
+        {
+          "id": "ad37e15b29",
+          "title": "Nvidia partners with SpaceX to launch datacenters into space",
+          "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+          "source": "Hacker News",
+          "summary": "NVIDIA is partnering with SpaceX to launch data centers into orbit, an infrastructure move that could expand compute availability for edge and satellite-based AI workloads.",
+          "topic": "NVIDIA Space Datacenter Partnership",
+          "company": "NVIDIA",
+          "secondaryCompanies": [
+            "SpaceX"
+          ],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "infra",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-02T15:41:51.000Z",
+          "addedOn": "2026-12-03"
+        },
+        {
+          "id": "0d4c870c73",
+          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+          "source": "NVIDIA Blog",
+          "summary": "NVIDIA's VP of physical AI simulation announced new offerings at GTC Washington D.C. focused on physical AI and robotics, reinforcing NVIDIA's push beyond data center GPUs into industrial automation.",
+          "topic": "NVIDIA Physical AI and Robotics",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "product",
+            "research"
+          ],
+          "publishedAt": "2026-12-02T01:19:00.000Z",
+          "addedOn": "2026-12-03"
+        },
+        {
+          "id": "f2bf0bab50",
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "source": "Hacker News",
+          "summary": "A widely-read argument that Anthropic and OpenAI should release their internal-use models publicly is generating significant debate about transparency gaps between AI labs' private and commercial tools.",
+          "topic": "AI Model Transparency Debate",
+          "company": "Anthropic",
+          "secondaryCompanies": [
+            "OpenAI"
+          ],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "competitive",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-02T20:28:54.000Z",
+          "addedOn": "2026-12-03"
+        },
+        {
+          "id": "fec0ae7a20",
+          "title": "The end of freelance web development",
+          "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+          "source": "Hacker News",
+          "summary": "A widely-circulated essay arguing AI has effectively ended freelance web development is generating significant discussion relevant to PMs assessing AI's impact on software labor markets and tooling adoption.",
+          "topic": "AI Impact on Software Development Workforce",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "competitive",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-02T18:00:41.000Z",
+          "addedOn": "2026-12-03"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "summary": "AWS re:Invent dominated today with major infrastructure launches including Amazon Ergo (an open-weights model), Vera Rubin GPU availability on EC2, and a suite of new developer and agent tools. NVIDIA's GTC Washington event ran in parallel, covering physical AI, agentic security, and a Vera Rubin orbital deployment. Google DeepMind released CellGemma for cancer research prediction, and a detailed cost analysis of Claude vs GPT prompt caching is gaining significant traction among AI builders.",

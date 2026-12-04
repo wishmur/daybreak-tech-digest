@@ -1,6 +1,182 @@
 {
-  "lastUpdated": "2026-12-03T11:24:26.628Z",
+  "lastUpdated": "2026-12-04T17:54:03.416Z",
   "days": [
+    {
+      "date": "2026-12-04",
+      "summary": "OpenAI is reportedly missing revenue targets, triggering a broader tech sell-off and raising questions about its path to profitability. NVIDIA's CEO Jensen Huang testified before Congress this week, with lawmakers appearing unsatisfied after a lengthy private session. A Google Cloud Vertex AI billing failure left a user with a $76K charge after an alert fired 10 hours late, highlighting reliability and cost-control risks for teams building on GCP.",
+      "items": [
+        {
+          "id": "c75a9e02b7",
+          "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "source": "Hacker News",
+          "summary": "Reports that OpenAI is missing revenue targets have spooked investors enough to trigger a broader tech sell-off, signaling that monetization timelines for frontier AI may be more uncertain than priced in.",
+          "topic": "OpenAI Revenue Miss",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "competitive",
+            "product"
+          ],
+          "publishedAt": "2026-12-04T13:52:04.000Z",
+          "addedOn": "2026-12-04"
+        },
+        {
+          "id": "14230c7797",
+          "title": "Jensen Huang’s testimony does not compute",
+          "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+          "source": "The Verge",
+          "summary": "NVIDIA CEO Jensen Huang testified before Congress in a marathon private session that did not appear to satisfy lawmakers, indicating increasing regulatory scrutiny on NVIDIA's market dominance and AI supply chain.",
+          "topic": "NVIDIA Congressional Testimony",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "regulation",
+            "leadership"
+          ],
+          "publishedAt": "2026-12-04T15:03:43.000Z",
+          "addedOn": "2026-12-04"
+        },
+        {
+          "id": "5374be5581",
+          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+          "source": "Hacker News",
+          "summary": "A GCP user received a $76K bill after a Vertex AI budget alert fired 10 hours late instead of within 20 minutes, then was sent to collections, exposing a serious reliability gap in Google Cloud's cost-control tooling.",
+          "topic": "GCP Vertex AI Billing Failure",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "infra",
+            "product"
+          ],
+          "publishedAt": "2026-12-04T13:35:38.000Z",
+          "addedOn": "2026-12-04"
+        },
+        {
+          "id": "301a8f4ac4",
+          "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+          "source": "NVIDIA Blog",
+          "summary": "NVIDIA's SVP of Networking describes how its networking stack is designed to unify entire racks of servers into a single logical computer, which is central to how NVIDIA is positioning its full-stack AI infrastructure offering.",
+          "topic": "NVIDIA AI Infrastructure Vision",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "infra",
+            "product"
+          ],
+          "publishedAt": "2026-12-03T23:53:06.000Z",
+          "addedOn": "2026-12-04"
+        },
+        {
+          "id": "b7a235e580",
+          "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+          "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
+          "source": "NVIDIA Blog",
+          "summary": "NVIDIA is developing next-gen data center power management that can dynamically adjust load with the electrical grid rather than operating as a simple on/off switch, which matters for the scalability of large AI deployments.",
+          "topic": "NVIDIA Data Center Power Management",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "infra",
+            "research"
+          ],
+          "publishedAt": "2026-12-03T23:41:53.000Z",
+          "addedOn": "2026-12-04"
+        },
+        {
+          "id": "602bde8162",
+          "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+          "source": "NVIDIA Blog",
+          "summary": "NVIDIA presented at GTC Washington on how accelerated computing is narrowing the gap to practical quantum computing via error-correction breakthroughs, a development that matters for long-term AI and security planning.",
+          "topic": "NVIDIA Quantum Computing Progress",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "research",
+            "infra"
+          ],
+          "publishedAt": "2026-12-03T17:43:50.000Z",
+          "addedOn": "2026-12-04"
+        },
+        {
+          "id": "93689718e3",
+          "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+          "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+          "source": "NVIDIA Blog",
+          "summary": "NVIDIA is positioning AI agents for frontline healthcare use cases including bedside care and drug discovery, framing healthcare as a core vertical for its super intelligence factory strategy.",
+          "topic": "NVIDIA Healthcare AI Agents",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "launch"
+          ],
+          "publishedAt": "2026-12-03T16:00:33.000Z",
+          "addedOn": "2026-12-04"
+        },
+        {
+          "id": "4015bd1db3",
+          "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+          "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+          "source": "The Verge",
+          "summary": "AI video generation tools can now synthesize plausible camera angles that never existed, making video verification increasingly difficult and creating new challenges for trust and content moderation in products.",
+          "topic": "AI Video Reality Distortion",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "research",
+            "product"
+          ],
+          "publishedAt": "2026-12-04T12:00:00.000Z",
+          "addedOn": "2026-12-04"
+        },
+        {
+          "id": "707028a6ea",
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "link": "https://an.dywa.ng/ecc.html",
+          "source": "Hacker News",
+          "summary": "An AI system appears to have independently rediscovered an elliptic-curve cryptography attack the NSA reportedly knew about since 2015, raising questions about AI-assisted vulnerability discovery and national security implications.",
+          "topic": "AI Cryptographic Attack Discovery",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "research",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-04T16:00:11.000Z",
+          "addedOn": "2026-12-04"
+        },
+        {
+          "id": "277f68ff6d",
+          "title": "DoorDash systems were hacked using ‘automated AI tools’",
+          "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "source": "The Verge",
+          "summary": "DoorDash disclosed a November data breach in which hackers used automated AI tools to access user addresses and contact information, marking one of the first publicly attributed uses of AI tooling in a large consumer data breach.",
+          "topic": "DoorDash AI-Assisted Data Breach",
+          "company": "DoorDash",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-04T13:57:34.000Z",
+          "addedOn": "2026-12-04"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "summary": "Google launched Gemini 4 Live, a voice AI model claiming 3x faster response times with predictive speaking capability, marking a significant step in real-time AI voice competition. AWS detailed new agentic data infrastructure including Athena powered by DuckDB and Aurora PostgreSQL S3 integration, while AWS CEO Matt Garman gave a rare in-depth interview on the company's AI direction. A joint statement from OpenAI, Anthropic, and other major tech firms urging rapid adoption of post-quantum cryptography signals growing urgency around encryption standards as quantum computing matures.",

@@ -1,6 +1,191 @@
 {
-  "lastUpdated": "2026-12-04T17:54:03.416Z",
+  "lastUpdated": "2026-12-05T17:54:48.982Z",
   "days": [
+    {
+      "date": "2026-12-05",
+      "summary": "OpenAI and Anthropic issued a rare joint statement on recent advances in cryptography, signaling unusual cross-competitor coordination on a technical security topic. TSMC broke ground on its fifth Arizona fab, reinforcing US semiconductor supply chain momentum as AI chip demand grows. Mistral launched Vibe, a coding agent targeting large codebases, adding competitive pressure in the AI dev tooling space.",
+      "items": [
+        {
+          "id": "028aa531f2",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "source": "Hacker News",
+          "summary": "OpenAI and Anthropic issued a joint statement on cryptography advances, which is notable given these are the two leading frontier AI labs and direct competitors coordinating publicly on security infrastructure.",
+          "topic": "AI Safety & Cryptography",
+          "company": "OpenAI",
+          "secondaryCompanies": [
+            "Anthropic"
+          ],
+          "importance": 4,
+          "tags": [
+            "research",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-05T17:24:50.000Z",
+          "addedOn": "2026-12-05"
+        },
+        {
+          "id": "f5acf75712",
+          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+          "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "source": "The Verge",
+          "summary": "TSMC broke ground on its fifth Arizona chip plant, expanding US-based advanced semiconductor manufacturing capacity that underpins AI hardware supply chains including NVIDIA GPUs.",
+          "topic": "Semiconductor Manufacturing",
+          "company": "TSMC",
+          "secondaryCompanies": [
+            "NVIDIA"
+          ],
+          "importance": 4,
+          "tags": [
+            "infra",
+            "launch"
+          ],
+          "publishedAt": "2026-12-04T22:57:28.000Z",
+          "addedOn": "2026-12-05"
+        },
+        {
+          "id": "ea01d4aedb",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "link": "https://mistral.ai/products/vibe/",
+          "source": "Hacker News",
+          "summary": "Mistral launched Vibe, a coding agent specifically designed for large codebases, entering a crowded but high-value market segment competing with GitHub Copilot, Cursor, and similar tools.",
+          "topic": "AI Coding Tools",
+          "company": "Mistral",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "tooling",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-05T15:38:36.000Z",
+          "addedOn": "2026-12-05"
+        },
+        {
+          "id": "1f2266d645",
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "source": "The Verge",
+          "summary": "Trump confirmed support for NVIDIA CEO Jensen Huang amid controversy, relevant to PMs tracking geopolitical risk around AI chip supply and US-China trade policy.",
+          "topic": "NVIDIA Leadership & Policy",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "leadership",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-04T18:45:03.000Z",
+          "addedOn": "2026-12-05"
+        },
+        {
+          "id": "b9c075d603",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "link": "https://github.com/openai/mcpfs",
+          "source": "Hacker News",
+          "summary": "OpenAI released mcpfs, an open-source MCP filesystem tools library on GitHub, expanding tooling around the Model Context Protocol that is becoming a standard for AI agent integrations.",
+          "topic": "AI Tooling / MCP",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "tooling",
+            "launch"
+          ],
+          "publishedAt": "2026-12-05T13:06:08.000Z",
+          "addedOn": "2026-12-05"
+        },
+        {
+          "id": "344eb40141",
+          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "source": "The Verge",
+          "summary": "Odyssey CEO Oliver Cameron discussed world models for robotics at AWS re:Invent, highlighting growing enterprise interest in AI world models and the AWS ecosystem as a deployment platform.",
+          "topic": "AI World Models / Robotics",
+          "company": "Odyssey",
+          "secondaryCompanies": [
+            "AWS"
+          ],
+          "importance": 3,
+          "tags": [
+            "product",
+            "research"
+          ],
+          "publishedAt": "2026-12-05T15:00:00.000Z",
+          "addedOn": "2026-12-05"
+        },
+        {
+          "id": "872a591559",
+          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+          "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "source": "The Verge",
+          "summary": "Chamberlain is updating its terms to claim a permanent license to user data and potential use for AI training, a data rights issue PMs in IoT and consumer hardware need to track as a precedent.",
+          "topic": "AI Data Rights / IoT",
+          "company": "Chamberlain Group",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-04T23:32:35.000Z",
+          "addedOn": "2026-12-05"
+        },
+        {
+          "id": "f85b60312e",
+          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+          "source": "Hacker News",
+          "summary": "An AI-driven cyberattack on the Canadian government left defence sector companies exposed, illustrating real-world risks of AI-enabled offensive cyber operations that product and security teams should monitor.",
+          "topic": "AI Cybersecurity",
+          "company": "Government of Canada",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "regulation",
+            "research"
+          ],
+          "publishedAt": "2026-12-05T15:34:07.000Z",
+          "addedOn": "2026-12-05"
+        },
+        {
+          "id": "ee1771a275",
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+          "source": "Hacker News",
+          "summary": "Google Play Integrity API is effectively locking out alternative Android operating systems, raising platform control and antitrust concerns relevant to PMs building on or competing within the Android ecosystem.",
+          "topic": "Platform Policy",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "regulation",
+            "competitive",
+            "product"
+          ],
+          "publishedAt": "2026-12-05T06:44:19.000Z",
+          "addedOn": "2026-12-05"
+        },
+        {
+          "id": "bb9cc35c9e",
+          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+          "link": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "source": "Lenny's Newsletter",
+          "summary": "Lenny's Newsletter community roundup covers PM career growth, AI tool use in personal projects, and cross-functional collaboration, offering practical signal on how PMs are integrating AI into daily work.",
+          "topic": "Product Management",
+          "company": "Lenny's Newsletter",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-05T17:02:08.000Z",
+          "addedOn": "2026-12-05"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "summary": "OpenAI is reportedly missing revenue targets, triggering a broader tech sell-off and raising questions about its path to profitability. NVIDIA's CEO Jensen Huang testified before Congress this week, with lawmakers appearing unsatisfied after a lengthy private session. A Google Cloud Vertex AI billing failure left a user with a $76K charge after an alert fired 10 hours late, highlighting reliability and cost-control risks for teams building on GCP.",

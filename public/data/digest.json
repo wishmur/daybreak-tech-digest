@@ -1,6 +1,190 @@
 {
-  "lastUpdated": "2026-12-05T17:54:48.982Z",
+  "lastUpdated": "2026-12-06T17:49:14.756Z",
   "days": [
+    {
+      "date": "2026-12-06",
+      "summary": "OpenAI and Anthropic jointly disclosed weaknesses in foundational internet cryptography, a rare and significant security finding from AI labs. Microsoft launched MAI Transcribe 2.5, positioning itself as a new leader in speech recognition. Local LLMs are reaching a capability threshold where developers are replacing cloud-based models, and Tencent demonstrated open-weight models solving 65 unsolved math problems, signaling continued progress in reasoning from non-US players.",
+      "items": [
+        {
+          "id": "e4bb458780",
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "source": "The Verge",
+          "summary": "OpenAI and Anthropic jointly identified mathematical weaknesses in foundational internet cryptography, which is an unusual and high-stakes security disclosure from two leading AI labs.",
+          "topic": "AI Security Research",
+          "company": "OpenAI",
+          "secondaryCompanies": [
+            "Anthropic"
+          ],
+          "importance": 5,
+          "tags": [
+            "research",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-05T19:49:32.000Z",
+          "addedOn": "2026-12-06"
+        },
+        {
+          "id": "70b5eceb07",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "source": "Hacker News",
+          "summary": "Microsoft launched MAI Transcribe 2.5, claiming it sets a new benchmark in speech recognition accuracy, putting pressure on existing transcription products and cloud speech APIs.",
+          "topic": "Speech Recognition Model Launch",
+          "company": "Microsoft",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-06T04:03:56.000Z",
+          "addedOn": "2026-12-06"
+        },
+        {
+          "id": "b6398f5c10",
+          "title": "Local models are good enough now",
+          "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "source": "Hacker News",
+          "summary": "A widely-circulated developer post argues local LLMs are now good enough to replace cloud models for many tasks, which has direct implications for AI product architecture and cost decisions.",
+          "topic": "Local AI Models",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "open-source",
+            "product",
+            "infra"
+          ],
+          "publishedAt": "2026-12-06T12:32:50.000Z",
+          "addedOn": "2026-12-06"
+        },
+        {
+          "id": "2b2c8dfbc1",
+          "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News",
+          "summary": "Tencent published results showing open-weight models with reasoning traces solving 65 previously unsolved math problems, a notable benchmark advance from a non-US AI player.",
+          "topic": "AI Math Reasoning",
+          "company": "Tencent",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "research",
+            "open-source",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-06T16:04:41.000Z",
+          "addedOn": "2026-12-06"
+        },
+        {
+          "id": "88318955ca",
+          "title": "The bitter lesson for agent memory",
+          "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "Hacker News",
+          "summary": "A well-received analysis applies the 'bitter lesson' to agent memory design, arguing that general retrieval and context-scaling approaches will outperform hand-crafted memory systems, relevant for any PM building agentic products.",
+          "topic": "AI Agent Architecture",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "research",
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-06T00:06:28.000Z",
+          "addedOn": "2026-12-06"
+        },
+        {
+          "id": "815858912d",
+          "title": "LLM UI Smells and How to Avoid Them",
+          "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "Hacker News",
+          "summary": "A practical guide identifying common UX anti-patterns in LLM-powered interfaces gives PMs and designers concrete criteria for evaluating their AI product quality.",
+          "topic": "AI Product UX",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-06T13:36:11.000Z",
+          "addedOn": "2026-12-06"
+        },
+        {
+          "id": "fe38d1140b",
+          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "Hacker News",
+          "summary": "OpenAI's CFO disclosed that the widely-cited $3B ad revenue run rate was annualized from a single day, raising questions about how the company communicates financial metrics to investors and the public.",
+          "topic": "OpenAI Business Metrics",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "funding",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-06T14:46:23.000Z",
+          "addedOn": "2026-12-06"
+        },
+        {
+          "id": "3806cfff2d",
+          "title": "I gave Claude a $100 drone and some instructions",
+          "link": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "Hacker News",
+          "summary": "A developer gave Claude control of a $100 drone, demonstrating a real-world agentic hardware control use case that shows where Anthropic's model sits on physical-world task execution.",
+          "topic": "AI Agentic Capabilities",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "research"
+          ],
+          "publishedAt": "2026-12-05T23:13:03.000Z",
+          "addedOn": "2026-12-06"
+        },
+        {
+          "id": "7d474ec9f7",
+          "title": "YouTube is demonetizing AI music",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "source": "The Verge",
+          "summary": "YouTube is demonetizing AI-generated music, following Tidal and Deezer, establishing a clearer platform policy that affects any product or creator monetizing AI audio content.",
+          "topic": "AI Content Policy",
+          "company": "YouTube",
+          "secondaryCompanies": [
+            "Tidal",
+            "Deezer"
+          ],
+          "importance": 3,
+          "tags": [
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-06T16:21:15.000Z",
+          "addedOn": "2026-12-06"
+        },
+        {
+          "id": "ebda03a036",
+          "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+          "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+          "source": "Hacker News",
+          "summary": "Intel confirmed an unfixable Hyper-Threading flaw in Alder Lake, Raptor Lake, and Meteor Lake CPUs, which affects infrastructure decisions for teams running compute-sensitive AI workloads on Intel hardware.",
+          "topic": "CPU Hardware Flaw",
+          "company": "Intel",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "infra"
+          ],
+          "publishedAt": "2026-12-06T07:53:47.000Z",
+          "addedOn": "2026-12-06"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "summary": "OpenAI and Anthropic issued a rare joint statement on recent advances in cryptography, signaling unusual cross-competitor coordination on a technical security topic. TSMC broke ground on its fifth Arizona fab, reinforcing US semiconductor supply chain momentum as AI chip demand grows. Mistral launched Vibe, a coding agent targeting large codebases, adding competitive pressure in the AI dev tooling space.",

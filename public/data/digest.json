@@ -1,6 +1,193 @@
 {
-  "lastUpdated": "2026-12-06T17:49:14.756Z",
+  "lastUpdated": "2026-12-07T22:46:12.896Z",
   "days": [
+    {
+      "date": "2026-12-07",
+      "summary": "OpenAI, NVIDIA, Microsoft, and Notion announced a joint initiative to connect AI agents across platforms, signaling a push toward interoperability standards that PMs building agent-based products need to watch. NVIDIA is releasing open models at NeurIPS, expanding access for researchers and developers. Amazon added Author Notes to Kindle, a small but notable example of AI-adjacent content features being layered into established consumer products.",
+      "items": [
+        {
+          "id": "3fc348dc26",
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "source": "The Verge",
+          "summary": "OpenAI, NVIDIA, Microsoft, and Notion are backing an initiative to standardize how AI agents connect across platforms, which could become a foundational protocol for multi-agent product architectures.",
+          "topic": "AI Agent Interoperability",
+          "company": "NVIDIA",
+          "secondaryCompanies": [
+            "OpenAI",
+            "Microsoft",
+            "Notion"
+          ],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-07T18:26:12.000Z",
+          "addedOn": "2026-12-07"
+        },
+        {
+          "id": "c2462eb4ad",
+          "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+          "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "source": "NVIDIA Blog",
+          "summary": "NVIDIA is releasing open models at NeurIPS, giving researchers and developers direct access to tools for specialized fields, which extends NVIDIA's ecosystem influence beyond hardware.",
+          "topic": "NVIDIA Open Models",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "open-source",
+            "research"
+          ],
+          "publishedAt": "2026-12-07T22:09:17.000Z",
+          "addedOn": "2026-12-07"
+        },
+        {
+          "id": "8c0438c718",
+          "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+          "link": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+          "source": "Lenny's Newsletter",
+          "summary": "Two basketball coaches built an AI assistant coach using Claude Code that converts box scores into lineup recommendations and game summaries, a concrete case study of vertical AI tooling built on Anthropic's platform.",
+          "topic": "AI Vertical Applications",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "tooling",
+            "launch"
+          ],
+          "publishedAt": "2026-12-07T13:02:54.000Z",
+          "addedOn": "2026-12-07"
+        },
+        {
+          "id": "82e6bbad34",
+          "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+          "link": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "source": "Lenny's Newsletter",
+          "summary": "Forward deployed engineering is described as the fastest-growing role in tech, a trend PMs should understand as it reshapes how AI products are implemented and who owns customer-facing technical work.",
+          "topic": "Product and Engineering Roles",
+          "company": "Serval",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-06T13:31:28.000Z",
+          "addedOn": "2026-12-07"
+        },
+        {
+          "id": "06ffcbc8c6",
+          "title": "Kindle books are getting author commentaries",
+          "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+          "source": "The Verge",
+          "summary": "Amazon is adding author commentary to Kindle books via a new Author Notes feature, a content engagement layer that shows how Amazon is iterating on its core reading product.",
+          "topic": "Amazon Kindle Product Update",
+          "company": "Amazon",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "product",
+            "launch"
+          ],
+          "publishedAt": "2026-12-07T19:58:19.000Z",
+          "addedOn": "2026-12-07"
+        },
+        {
+          "id": "7bf9bed449",
+          "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+          "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+          "source": "Stratechery",
+          "summary": "Stratechery covers recent cryptography breakthroughs and the NSA's privileged position, relevant context for PMs working on security, AI infrastructure, or data privacy.",
+          "topic": "Encryption and AI Security",
+          "company": "NSA",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "research",
+            "infra",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-07T11:00:00.000Z",
+          "addedOn": "2026-12-07"
+        },
+        {
+          "id": "87f45cec88",
+          "title": "Reddit is now using age prediction globally",
+          "link": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+          "source": "The Verge",
+          "summary": "Reddit is rolling out global age prediction to restrict minors from mature content, a signal of growing platform-level pressure to implement age verification ahead of potential regulation.",
+          "topic": "Platform Safety and Regulation",
+          "company": "Reddit",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-07T17:00:00.000Z",
+          "addedOn": "2026-12-07"
+        },
+        {
+          "id": "f4ae60242d",
+          "title": "Xbox now lets you sign in with a Google or Apple account",
+          "link": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+          "source": "The Verge",
+          "summary": "Xbox now allows sign-in via Google or Apple accounts, reducing friction for new users and signaling a broader trend of platforms loosening identity lock-in to grow top-of-funnel.",
+          "topic": "Identity and Platform Access",
+          "company": "Microsoft",
+          "secondaryCompanies": [
+            "Google",
+            "Apple"
+          ],
+          "importance": 2,
+          "tags": [
+            "product",
+            "launch"
+          ],
+          "publishedAt": "2026-12-07T17:57:56.000Z",
+          "addedOn": "2026-12-07"
+        },
+        {
+          "id": "744e38d0a6",
+          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+          "link": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+          "source": "Lenny's Newsletter",
+          "summary": "Lenny's newsletter highlights how non-technical users in sports are deploying AI tools to make operational decisions, illustrating AI adoption expanding into new verticals.",
+          "topic": "AI Adoption in Vertical Markets",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-07T16:01:47.000Z",
+          "addedOn": "2026-12-07"
+        },
+        {
+          "id": "3f085927fb",
+          "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+          "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+          "source": "The Verge",
+          "summary": "Fitbit Edge is adding auto bedtime mode to disable screen and notifications during sleep, a small UX iteration that reflects ongoing refinement in wearable health product design.",
+          "topic": "Wearable Product Update",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 1,
+          "tags": [
+            "product",
+            "launch"
+          ],
+          "publishedAt": "2026-12-07T21:06:34.000Z",
+          "addedOn": "2026-12-07"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "summary": "OpenAI and Anthropic jointly disclosed weaknesses in foundational internet cryptography, a rare and significant security finding from AI labs. Microsoft launched MAI Transcribe 2.5, positioning itself as a new leader in speech recognition. Local LLMs are reaching a capability threshold where developers are replacing cloud-based models, and Tencent demonstrated open-weight models solving 65 unsolved math problems, signaling continued progress in reasoning from non-US players.",

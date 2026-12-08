@@ -1,6 +1,192 @@
 {
-  "lastUpdated": "2026-12-07T22:46:12.896Z",
+  "lastUpdated": "2026-12-08T21:18:17.610Z",
   "days": [
+    {
+      "date": "2026-12-08",
+      "summary": "Google launched Nano Banana 3, a new image generation model with custom style support, while GitHub's Copilot Fusion claims top coding agent performance at one-third the cost. Anthropic updated Claude's usage policy to add cyber safeguards around cryptanalysis, and OpenRouter published a State of AI 2026 report tracking model and usage trends. NVIDIA chips remain in the news as a DOJ case links alleged smuggling to China, and Perplexity launched a local computer agent running on NVIDIA hardware.",
+      "items": [
+        {
+          "id": "ff3d671b2a",
+          "title": "Nano Banana 3",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "source": "Hacker News",
+          "summary": "Google's Nano Banana 3 image model is now live with creator-built custom styles and updated generation features inside Gemini, making it a direct competitive move against image gen rivals.",
+          "topic": "AI Model Launch",
+          "company": "Google",
+          "secondaryCompanies": [
+            "Gemini"
+          ],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-08T17:03:55.000Z",
+          "addedOn": "2026-12-08"
+        },
+        {
+          "id": "f5cfad3b81",
+          "title": "Copilot Fusion",
+          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "source": "Hacker News",
+          "summary": "GitHub's Copilot Fusion claims the top spot among coding agents while costing one-third of comparable alternatives, which is a meaningful signal for PMs evaluating AI dev tooling spend.",
+          "topic": "AI Coding Tools",
+          "company": "GitHub",
+          "secondaryCompanies": [
+            "Microsoft"
+          ],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "tooling",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-08T17:50:55.000Z",
+          "addedOn": "2026-12-08"
+        },
+        {
+          "id": "13782089c6",
+          "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+          "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "source": "Hacker News",
+          "summary": "Anthropic updated Claude's usage policy to restrict cryptanalysis use cases and added explicit cyber safeguards, reflecting tightening safety guardrails as AI capabilities expand.",
+          "topic": "AI Safety Policy",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-08T17:19:39.000Z",
+          "addedOn": "2026-12-08"
+        },
+        {
+          "id": "cd91faae62",
+          "title": "State of AI, 2026",
+          "link": "https://openrouter.ai/state-of-ai/2026",
+          "source": "Hacker News",
+          "summary": "OpenRouter's State of AI 2026 report provides a broad snapshot of which models are winning developer adoption and how AI usage patterns are shifting, useful for strategic planning.",
+          "topic": "AI Industry Trends",
+          "company": "OpenRouter",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "research",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-08T17:00:16.000Z",
+          "addedOn": "2026-12-08"
+        },
+        {
+          "id": "1749a4ff60",
+          "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+          "source": "NVIDIA Blog",
+          "summary": "Perplexity Computer brings agentic AI to local machines using NVIDIA accelerated computing and Nemotron open models, marking a meaningful step toward on-device AI agents.",
+          "topic": "AI Agents",
+          "company": "Perplexity",
+          "secondaryCompanies": [
+            "NVIDIA"
+          ],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product",
+            "infra"
+          ],
+          "publishedAt": "2026-12-08T16:12:03.000Z",
+          "addedOn": "2026-12-08"
+        },
+        {
+          "id": "24af69f8e8",
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "source": "The Verge",
+          "summary": "The DOJ's case linking Megaspeed to alleged NVIDIA chip smuggling into China underscores ongoing export control enforcement risk for the AI supply chain.",
+          "topic": "Export Controls / NVIDIA",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "regulation",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-08T19:40:46.000Z",
+          "addedOn": "2026-12-08"
+        },
+        {
+          "id": "d3020ab772",
+          "title": "Canva’s new AI agent can design across its entire platform",
+          "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "source": "The Verge",
+          "summary": "Canva's new AI agent Cora can work across its entire platform with awareness of templates and tools, raising the bar for integrated AI design products.",
+          "topic": "AI Product Launch",
+          "company": "Canva",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "product"
+          ],
+          "publishedAt": "2026-12-08T18:00:00.000Z",
+          "addedOn": "2026-12-08"
+        },
+        {
+          "id": "e0a6fad852",
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "source": "The Verge",
+          "summary": "Microsoft President Brad Smith publicly stated humanity has lost collective control of AI, a notable shift in tone from a major AI player that will shape regulatory and enterprise conversations.",
+          "topic": "AI Governance",
+          "company": "Microsoft",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "regulation",
+            "leadership"
+          ],
+          "publishedAt": "2026-12-08T18:21:20.000Z",
+          "addedOn": "2026-12-08"
+        },
+        {
+          "id": "6c24fbb88e",
+          "title": "The management training you never got",
+          "link": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+          "source": "Lenny's Newsletter",
+          "summary": "Lenny's Newsletter introduces a structured management assessment framework covering nine dimensions, offering a practical self-evaluation tool for PMs moving into leadership roles.",
+          "topic": "Product Management",
+          "company": "Lenny's Newsletter",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product"
+          ],
+          "publishedAt": "2026-12-08T14:31:17.000Z",
+          "addedOn": "2026-12-08"
+        },
+        {
+          "id": "6161e0dcba",
+          "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+          "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+          "source": "The Verge",
+          "summary": "Amazon locked in top streamer Kai Cenat in a deal worth up to $125M spanning Twitch, Prime Video, and Wondery, signaling aggressive investment in creator-led content across its platforms.",
+          "topic": "Creator Economy / Amazon",
+          "company": "Amazon",
+          "secondaryCompanies": [
+            "Twitch"
+          ],
+          "importance": 3,
+          "tags": [
+            "funding",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-08T17:36:25.000Z",
+          "addedOn": "2026-12-08"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "summary": "OpenAI, NVIDIA, Microsoft, and Notion announced a joint initiative to connect AI agents across platforms, signaling a push toward interoperability standards that PMs building agent-based products need to watch. NVIDIA is releasing open models at NeurIPS, expanding access for researchers and developers. Amazon added Author Notes to Kindle, a small but notable example of AI-adjacent content features being layered into established consumer products.",

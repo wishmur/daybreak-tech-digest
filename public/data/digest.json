@@ -1,6 +1,189 @@
 {
-  "lastUpdated": "2026-12-08T21:18:17.610Z",
+  "lastUpdated": "2026-12-10T00:00:31.329Z",
   "days": [
+    {
+      "date": "2026-12-10",
+      "summary": "Anthropic's Dario Amodei faces a lawsuit alleging he approved torrenting 5 million books from LibGen for training data, which is a significant legal and reputational risk for the company. Google is expanding its AI Ultra plan to include eligible coding agents, signaling a push to compete in the developer AI tooling space. OpenAI added violence-related safeguards to ChatGPT, and a UK safety evaluation found that Kimi K3.1 Pro matches Claude Mythos 5 on cybersecurity benchmarks, raising competitive pressure on Anthropic.",
+      "items": [
+        {
+          "id": "9dc12a29a5",
+          "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+          "link": "https://twitter.com/i/trending/2130681329087906197",
+          "source": "Hacker News",
+          "summary": "Lawsuit filings allege Anthropic CEO Dario Amodei personally approved the torrenting of 5 million books from LibGen for AI training, which could expose the company to major copyright liability and set precedent for AI training data practices.",
+          "topic": "AI Training Data Legal Risk",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "regulation",
+            "competitive",
+            "research"
+          ],
+          "publishedAt": "2026-12-09T18:43:50.000Z",
+          "addedOn": "2026-12-10"
+        },
+        {
+          "id": "eabda8eaf5",
+          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "source": "Hacker News",
+          "summary": "The UK AI Safety Institute found that Kimi K3.1 Pro performs comparably to Claude Mythos 5 on cybersecurity evaluation ranges, indicating that Chinese AI labs are reaching frontier-level capabilities in security-sensitive domains.",
+          "topic": "AI Model Benchmarking",
+          "company": "Kimi",
+          "secondaryCompanies": [
+            "Anthropic",
+            "AISI"
+          ],
+          "importance": 4,
+          "tags": [
+            "competitive",
+            "research"
+          ],
+          "publishedAt": "2026-12-09T18:24:12.000Z",
+          "addedOn": "2026-12-10"
+        },
+        {
+          "id": "2b63d57366",
+          "title": "Google AI Ultra plan in eligible coding agents",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "source": "Hacker News",
+          "summary": "Google is making its AI Ultra plan available to eligible coding agents, expanding access to its most capable AI tier for developers and agent-based workflows.",
+          "topic": "AI Developer Tooling",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-09T22:38:06.000Z",
+          "addedOn": "2026-12-10"
+        },
+        {
+          "id": "27368046d4",
+          "title": "Anthropic tries to block Claude from being used to crack security systems",
+          "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+          "source": "Hacker News",
+          "summary": "Anthropic is implementing policies to prevent Claude from being used to compromise security systems, responding to growing concerns about AI-assisted cyberattacks.",
+          "topic": "AI Safety Policy",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-09T17:06:21.000Z",
+          "addedOn": "2026-12-10"
+        },
+        {
+          "id": "0f99115488",
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "source": "The Verge",
+          "summary": "OpenAI is adding automated in-chat warnings and conversation-ending mechanisms to ChatGPT when users show persistent interest in violence, expanding its trust and safety infrastructure.",
+          "topic": "AI Safety Features",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-09T23:19:04.000Z",
+          "addedOn": "2026-12-10"
+        },
+        {
+          "id": "f75ea7359c",
+          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+          "link": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+          "source": "Lenny's Newsletter",
+          "summary": "Metaview's CTO explains how using Claude Code, MCP connectors, and Slack agents drove company-wide AI adoption from under 20% to nearly 90% in under a year, offering a concrete playbook for PMs driving AI adoption.",
+          "topic": "AI Adoption Strategies",
+          "company": "Metaview",
+          "secondaryCompanies": [
+            "Anthropic"
+          ],
+          "importance": 3,
+          "tags": [
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-09T13:02:44.000Z",
+          "addedOn": "2026-12-10"
+        },
+        {
+          "id": "2a5004ef28",
+          "title": "Nvidia 10Q",
+          "link": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+          "source": "Hacker News",
+          "summary": "Nvidia's latest 10-Q SEC filing is available for review, providing fresh data on financials, segment performance, and risk factors relevant to understanding AI infrastructure spending trends.",
+          "topic": "NVIDIA Financials",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "infra",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-09T22:07:02.000Z",
+          "addedOn": "2026-12-10"
+        },
+        {
+          "id": "75d8145082",
+          "title": "iOS and AI, The App Inversion, AI Abstraction",
+          "link": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+          "source": "Stratechery",
+          "summary": "Ben Thompson argues that Apple's iOS needs a fundamental rethink for AI and that Apple's software position is more vulnerable than the company acknowledges, which has implications for how PMs think about platform strategy.",
+          "topic": "AI Platform Strategy",
+          "company": "Apple",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-09T11:00:00.000Z",
+          "addedOn": "2026-12-10"
+        },
+        {
+          "id": "05c6b67e08",
+          "title": "How much water and electricity does AI use?",
+          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "source": "Hacker News",
+          "summary": "OpenAI published a resource quantifying water and electricity consumption per AI query, giving PMs and organizations a clearer basis for evaluating the environmental cost of AI product usage at scale.",
+          "topic": "AI Resource Consumption",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "infra",
+            "product"
+          ],
+          "publishedAt": "2026-12-09T21:02:22.000Z",
+          "addedOn": "2026-12-10"
+        },
+        {
+          "id": "6f0e5ada03",
+          "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+          "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+          "source": "Hacker News",
+          "summary": "Microsoft patched 1,300 security flaws in a single release and warned of an actively exploited Exchange zero-day, which is critical for PMs overseeing products built on Microsoft infrastructure.",
+          "topic": "Security Vulnerabilities",
+          "company": "Microsoft",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "infra",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-09T20:34:25.000Z",
+          "addedOn": "2026-12-10"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "summary": "Google launched Nano Banana 3, a new image generation model with custom style support, while GitHub's Copilot Fusion claims top coding agent performance at one-third the cost. Anthropic updated Claude's usage policy to add cyber safeguards around cryptanalysis, and OpenRouter published a State of AI 2026 report tracking model and usage trends. NVIDIA chips remain in the news as a DOJ case links alleged smuggling to China, and Perplexity launched a local computer agent running on NVIDIA hardware.",

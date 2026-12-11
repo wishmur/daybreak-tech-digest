@@ -1,6 +1,192 @@
 {
-  "lastUpdated": "2026-12-10T00:00:31.329Z",
+  "lastUpdated": "2026-12-11T02:32:09.847Z",
   "days": [
+    {
+      "date": "2026-12-11",
+      "summary": "NVIDIA CEO Jensen Huang announced the company will retain ownership of AI cloud systems to address chip smuggling concerns, a significant policy shift with supply chain and compliance implications. Google launched two new Gemini transcription models integrated directly into the Gemini app, expanding its AI product surface. A GitLab prompt injection vulnerability was pushed to every instance, raising urgent security concerns for teams using AI-assisted dev tools.",
+      "items": [
+        {
+          "id": "a6a7cf0b69",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "source": "The Verge",
+          "summary": "Jensen Huang told Congress that NVIDIA will retain ownership of AI cloud systems as a compliance measure against chip smuggling, which could reshape how hyperscalers and cloud providers procure and operate NVIDIA infrastructure.",
+          "topic": "NVIDIA AI Compliance Policy",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "regulation",
+            "product",
+            "infra"
+          ],
+          "publishedAt": "2026-12-10T21:28:16.000Z",
+          "addedOn": "2026-12-11"
+        },
+        {
+          "id": "41d8f16c1c",
+          "title": "Google’s new Gemini transcription models are built right into the app",
+          "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "source": "The Verge",
+          "summary": "Google is launching Gemini Transcribe Live 1 and Gemini Transcribe 1 directly inside the Gemini app, expanding its AI product lineup with native audio transcription capabilities that compete with existing tools like Whisper.",
+          "topic": "Google Gemini Transcription Models",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-10T19:29:32.000Z",
+          "addedOn": "2026-12-11"
+        },
+        {
+          "id": "d17e251bf5",
+          "title": "GitLab pushes a prompt injection to every instance",
+          "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+          "source": "Hacker News",
+          "summary": "GitLab shipped a prompt injection vulnerability to every self-hosted and cloud instance, which is a critical security issue for product teams relying on GitLab's AI-assisted workflows and highlights growing risks in AI-integrated dev tooling.",
+          "topic": "GitLab Prompt Injection Vulnerability",
+          "company": "GitLab",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "tooling",
+            "product",
+            "infra"
+          ],
+          "publishedAt": "2026-12-10T20:13:06.000Z",
+          "addedOn": "2026-12-11"
+        },
+        {
+          "id": "15acf79033",
+          "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "source": "The Verge",
+          "summary": "Apple's HomeView software update now lets users chat with ChatGPT, Gemini, and Claude inside the HomeView app, signaling Apple's continued strategy of integrating third-party AI assistants rather than building its own frontier models.",
+          "topic": "Apple HomeView AI Integration",
+          "company": "Apple",
+          "secondaryCompanies": [
+            "OpenAI",
+            "Google",
+            "Anthropic"
+          ],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-10T21:59:56.000Z",
+          "addedOn": "2026-12-11"
+        },
+        {
+          "id": "1769dd3900",
+          "title": "Pretraining Data Can Play a Large Role in Misalignment",
+          "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+          "source": "Hacker News",
+          "summary": "Anthropic published research finding that pretraining data can be a significant source of AI misalignment, which is directly relevant to how teams evaluate and trust foundation models in production products.",
+          "topic": "AI Alignment and Pretraining Data",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "research",
+            "product"
+          ],
+          "publishedAt": "2026-12-11T01:42:06.000Z",
+          "addedOn": "2026-12-11"
+        },
+        {
+          "id": "83b9416c53",
+          "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+          "link": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+          "source": "Hacker News",
+          "summary": "Zyphra's ZAYA1.5-8B diffusion model achieves 61.1% on SWE-bench Verified with 2.1x faster decoding than comparable models, making it a notable open alternative for teams building AI coding tools.",
+          "topic": "Open-Source Diffusion Coding Model",
+          "company": "Zyphra",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "research",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-10T19:39:30.000Z",
+          "addedOn": "2026-12-11"
+        },
+        {
+          "id": "583b8a7a23",
+          "title": "Grafana introduces open-weight models for Observability",
+          "link": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+          "source": "Hacker News",
+          "summary": "Grafana Labs released open-weight AI models specialized for observability tasks, giving engineering and product teams a domain-specific AI option that can run inside their own infrastructure without sending telemetry data to third-party LLMs.",
+          "topic": "Grafana Open-Weight Observability Models",
+          "company": "Grafana Labs",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "tooling",
+            "launch"
+          ],
+          "publishedAt": "2026-12-10T19:37:37.000Z",
+          "addedOn": "2026-12-11"
+        },
+        {
+          "id": "85df574cba",
+          "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+          "link": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+          "source": "Stratechery",
+          "summary": "Mark Gurman argues Apple's app-centric focus may cause it to miss the agentic AI wave, which is a strategic signal relevant to PMs evaluating platform bets and third-party integration strategies.",
+          "topic": "Apple Strategy and Agentic AI Risk",
+          "company": "Apple",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-10T11:00:00.000Z",
+          "addedOn": "2026-12-11"
+        },
+        {
+          "id": "b38a104002",
+          "title": "Artex: AI autonomous penetration testing system",
+          "link": "https://github.com/BaaRai/ARTEX",
+          "source": "Hacker News",
+          "summary": "Artex is an open-source AI system for autonomous penetration testing, which is relevant to PMs building security features or evaluating risk in AI-assisted developer tooling.",
+          "topic": "AI Autonomous Penetration Testing",
+          "company": "BaaRai",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "open-source",
+            "tooling",
+            "launch"
+          ],
+          "publishedAt": "2026-12-11T00:31:36.000Z",
+          "addedOn": "2026-12-11"
+        },
+        {
+          "id": "0a031979c5",
+          "title": "Attention really is all you need",
+          "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
+          "source": "Hacker News",
+          "summary": "A widely circulated essay argues that the attention mechanism remains the core architectural insight driving modern AI, providing useful conceptual grounding for PMs communicating about AI capabilities and limitations to stakeholders.",
+          "topic": "AI Architecture Fundamentals",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "research"
+          ],
+          "publishedAt": "2026-12-10T20:01:47.000Z",
+          "addedOn": "2026-12-11"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "summary": "Anthropic's Dario Amodei faces a lawsuit alleging he approved torrenting 5 million books from LibGen for training data, which is a significant legal and reputational risk for the company. Google is expanding its AI Ultra plan to include eligible coding agents, signaling a push to compete in the developer AI tooling space. OpenAI added violence-related safeguards to ChatGPT, and a UK safety evaluation found that Kimi K3.1 Pro matches Claude Mythos 5 on cybersecurity benchmarks, raising competitive pressure on Anthropic.",

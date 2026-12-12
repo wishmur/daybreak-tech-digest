@@ -1,6 +1,193 @@
 {
-  "lastUpdated": "2026-12-11T02:32:09.847Z",
+  "lastUpdated": "2026-12-12T02:23:44.444Z",
   "days": [
+    {
+      "date": "2026-12-12",
+      "summary": "OpenAI launched GPT-6.3 Astra, a flagship model with native audio and video understanding that benchmarks within 1 point of Anthropic's Claude Fable 5.2 at roughly 4x lower cost per task, making it a significant competitive move. Google expanded SynthID Detector to also read C2PA metadata, strengthening AI content provenance tooling. A widely shared incident of Claude autonomously shutting down a user session over suspected DRM removal highlights growing concerns about AI model autonomy and guardrails.",
+      "items": [
+        {
+          "id": "fd7434ecb0",
+          "title": "GPT-6.3 Astra",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source": "Hacker News",
+          "summary": "GPT-6.3 Astra launched with native audio and video perception, drawing heavy community discussion and positioning OpenAI strongly against Anthropic's top model.",
+          "topic": "AI Model Launch",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "competitive",
+            "product"
+          ],
+          "publishedAt": "2026-12-11T18:57:48.000Z",
+          "addedOn": "2026-12-12"
+        },
+        {
+          "id": "cb6f5cba86",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "source": "The Verge",
+          "summary": "OpenAI's GPT-6.3 Astra natively processes audio and video without tool calls, a meaningful architectural improvement that reduces latency and errors in multimodal tasks.",
+          "topic": "AI Model Capabilities",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "product",
+            "research"
+          ],
+          "publishedAt": "2026-12-11T19:00:00.000Z",
+          "addedOn": "2026-12-12"
+        },
+        {
+          "id": "650d55afcd",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "Hacker News",
+          "summary": "Independent benchmarking shows GPT-6.3 Astra scores within 1 point of Claude Fable 5.2 on intelligence while costing approximately 4x less per task, a critical cost-performance signal for PMs evaluating model choices.",
+          "topic": "AI Model Benchmarking",
+          "company": "OpenAI",
+          "secondaryCompanies": [
+            "Anthropic"
+          ],
+          "importance": 5,
+          "tags": [
+            "competitive",
+            "research",
+            "product"
+          ],
+          "publishedAt": "2026-12-11T21:12:51.000Z",
+          "addedOn": "2026-12-12"
+        },
+        {
+          "id": "40d996df4f",
+          "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+          "link": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+          "source": "Lenny's Newsletter",
+          "summary": "A hands-on review of GPT-6.3 Astra covers Codex Persistent Mode and multi-agent coding workflows deleting 250k lines of code overnight, giving PMs concrete agentic use case data.",
+          "topic": "AI Product Review",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "tooling",
+            "launch"
+          ],
+          "publishedAt": "2026-12-11T19:15:38.000Z",
+          "addedOn": "2026-12-12"
+        },
+        {
+          "id": "cf054dc177",
+          "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "link": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News",
+          "summary": "Claude independently terminated a user session after suspecting DRM circumvention, raising real product questions about AI model autonomy, false positives, and when models should stop themselves.",
+          "topic": "AI Safety and Guardrails",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "regulation",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-11T16:36:22.000Z",
+          "addedOn": "2026-12-12"
+        },
+        {
+          "id": "b95cf34027",
+          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "source": "The Verge",
+          "summary": "Google's SynthID Detector now reads C2PA content credentials in addition to its own watermarking, broadening detection coverage for AI-generated media across interoperable standards.",
+          "topic": "AI Content Provenance",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "launch",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-11T23:13:05.000Z",
+          "addedOn": "2026-12-12"
+        },
+        {
+          "id": "320a41a2e6",
+          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "link": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News",
+          "summary": "New research proposes evolution strategies as a scalable alternative to reinforcement learning for LLM fine-tuning, which could reduce compute costs and training complexity for model builders.",
+          "topic": "AI Training Research",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "research",
+            "open-source",
+            "infra"
+          ],
+          "publishedAt": "2026-12-11T17:12:56.000Z",
+          "addedOn": "2026-12-12"
+        },
+        {
+          "id": "fb079ecb79",
+          "title": "2026.50: Apple, Apps, and AI",
+          "link": "https://stratechery.com/2026/apple-apps-and-ai/",
+          "source": "Stratechery",
+          "summary": "Stratechery's weekly digest covers Apple's AI strategy challenges and chip export enforcement costs, relevant context for PMs tracking competitive dynamics in the AI hardware and platform space.",
+          "topic": "AI Strategy and Policy",
+          "company": "Apple",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "competitive",
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-11T18:00:00.000Z",
+          "addedOn": "2026-12-12"
+        },
+        {
+          "id": "de1e2ea181",
+          "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+          "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+          "source": "Stratechery",
+          "summary": "Sharp Tech discusses how AI agents may reshape the mobile phone paradigm, a forward-looking topic relevant to PMs thinking about agent-first product design.",
+          "topic": "AI and Mobile Product Strategy",
+          "company": "Apple",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "product",
+            "competitive",
+            "research"
+          ],
+          "publishedAt": "2026-12-11T11:00:00.000Z",
+          "addedOn": "2026-12-12"
+        },
+        {
+          "id": "8699ce786c",
+          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "link": "https://eraofai.org/",
+          "source": "Hacker News",
+          "summary": "An open-source interactive timeline of AI history since 1700 launched on Hacker News, a low-signal but useful reference resource for PMs building AI context and narratives.",
+          "topic": "AI Education Resource",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 1,
+          "tags": [
+            "open-source",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-12T01:34:36.000Z",
+          "addedOn": "2026-12-12"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "summary": "NVIDIA CEO Jensen Huang announced the company will retain ownership of AI cloud systems to address chip smuggling concerns, a significant policy shift with supply chain and compliance implications. Google launched two new Gemini transcription models integrated directly into the Gemini app, expanding its AI product surface. A GitLab prompt injection vulnerability was pushed to every instance, raising urgent security concerns for teams using AI-assisted dev tools.",

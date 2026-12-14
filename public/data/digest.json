@@ -1,6 +1,188 @@
 {
-  "lastUpdated": "2026-12-13T01:06:25.183Z",
+  "lastUpdated": "2026-12-14T00:46:48.551Z",
   "days": [
+    {
+      "date": "2026-12-14",
+      "summary": "A global Azure outage is the most operationally significant story today, affecting Microsoft's cloud infrastructure and any teams or products dependent on it. AI-generated content volume is growing at a pace where it now rivals the entire public internet every 15 weeks, raising real questions about training data quality and content ecosystems. A Lenny's Newsletter episode with Jeff Patton covers what AI is not changing in product management, worth a listen for PMs evaluating where human judgment still matters.",
+      "items": [
+        {
+          "id": "305cd11bbd",
+          "title": "Global Azure Outage",
+          "link": "https://azure.status.microsoft/en-us/status",
+          "source": "Hacker News",
+          "summary": "A global Azure outage is live, with potential broad impact on any product or service running on Microsoft's cloud infrastructure.",
+          "topic": "Cloud Outage",
+          "company": "Microsoft",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "infra",
+            "product"
+          ],
+          "publishedAt": "2026-12-13T19:57:19.000Z",
+          "addedOn": "2026-12-14"
+        },
+        {
+          "id": "60d7f63cee",
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "source": "Hacker News",
+          "summary": "Research estimates AI is generating text equivalent to the entire public internet every 15 days, signaling scale implications for data quality, LLM training pipelines, and content strategy.",
+          "topic": "AI Content Scale",
+          "company": "Sid AI",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "research",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-13T19:06:06.000Z",
+          "addedOn": "2026-12-14"
+        },
+        {
+          "id": "c9bf666b5b",
+          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+          "link": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+          "source": "Lenny's Newsletter",
+          "summary": "Jeff Patton's conversation on Lenny's Newsletter challenges assumptions about what AI actually changes in product work, covering user story relevance and what good product teams still do that AI cannot.",
+          "topic": "Product Management and AI",
+          "company": "Lenny's Newsletter",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-13T13:31:59.000Z",
+          "addedOn": "2026-12-14"
+        },
+        {
+          "id": "da0aa07937",
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "link": "https://gravitylinux.org/blog/m4-release/",
+          "source": "Hacker News",
+          "summary": "Gravity Linux releases with Vulkan 1.4 support for M4 Macs and signals M5 launch is imminent, relevant for teams building or supporting developer tooling on Apple Silicon.",
+          "topic": "Linux on Apple Silicon",
+          "company": "Gravity Linux",
+          "secondaryCompanies": [
+            "Apple"
+          ],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "infra",
+            "open-source"
+          ],
+          "publishedAt": "2026-12-13T19:39:58.000Z",
+          "addedOn": "2026-12-14"
+        },
+        {
+          "id": "02f392c133",
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "source": "Hacker News",
+          "summary": "A spec for deterministic BitTorrent infohashes for open-weight AI models enables reproducible, decentralized distribution of model weights, which could affect how teams source and version open-source models.",
+          "topic": "Open-Weight Model Distribution",
+          "company": "PirateFace",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "infra",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-13T14:26:20.000Z",
+          "addedOn": "2026-12-14"
+        },
+        {
+          "id": "77574580b5",
+          "title": "Ask HN: What IDE are you using?",
+          "link": "https://news.ycombinator.com/item?id=50883318",
+          "source": "Hacker News",
+          "summary": "A high-engagement HN thread on IDE choices reflects active developer interest in AI-assisted coding environments, useful signal for PM teams building or evaluating developer tooling.",
+          "topic": "Developer Tooling Trends",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "tooling",
+            "product"
+          ],
+          "publishedAt": "2026-12-14T00:24:34.000Z",
+          "addedOn": "2026-12-14"
+        },
+        {
+          "id": "f58fad4b5c",
+          "title": "Rust Needs to Decentralize",
+          "link": "https://jyn.dev/rust-needs-to-decentralize/",
+          "source": "Hacker News",
+          "summary": "A widely-read post argues Rust's governance is too centralized, which could affect the language's adoption trajectory and ecosystem health for teams standardizing on Rust.",
+          "topic": "Rust Governance",
+          "company": "Rust",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "open-source",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-13T15:46:35.000Z",
+          "addedOn": "2026-12-14"
+        },
+        {
+          "id": "2139e66697",
+          "title": "Google Fi adds Verizon as a second 5G network",
+          "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+          "source": "Hacker News",
+          "summary": "Google Fi is adding Verizon as a second 5G network partner, expanding coverage redundancy and competitive positioning for the MVNO.",
+          "topic": "Telecom / Network",
+          "company": "Google",
+          "secondaryCompanies": [
+            "Verizon"
+          ],
+          "importance": 2,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-13T18:56:23.000Z",
+          "addedOn": "2026-12-14"
+        },
+        {
+          "id": "5e6ad992e1",
+          "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+          "link": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+          "source": "Lenny's Newsletter",
+          "summary": "Lenny's community wisdom edition covers real PM career challenges including navigating a promotion to director and managing layoff communications, useful for PMs in transition.",
+          "topic": "PM Career Development",
+          "company": "Lenny's Newsletter",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "product",
+            "leadership"
+          ],
+          "publishedAt": "2026-12-12T16:54:41.000Z",
+          "addedOn": "2026-12-14"
+        },
+        {
+          "id": "1c1c709102",
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "link": "https://news.ycombinator.com/item?id=50880426",
+          "source": "Hacker News",
+          "summary": "The December 2026 'What are you working on?' HN thread with 475 comments is a real-time pulse on what practitioners are building, including likely AI tooling and infra projects.",
+          "topic": "Developer Community Signal",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "tooling",
+            "product"
+          ],
+          "publishedAt": "2026-12-13T19:58:37.000Z",
+          "addedOn": "2026-12-14"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "summary": "OpenAI's AI systems have produced formal proofs for the Extended Riemann Hypothesis, the abc conjecture, and algebraic independence of odd zeta values, all verified by Lean proof checkers, representing a landmark moment for AI-driven mathematical research. Separately, OpenAI is reportedly facing a major revenue slowdown, putting significant pressure on upcoming model launches to sustain growth. OpenAI also published environmental impact metrics for its data centers this week, though critics say the figures obscure true community-level resource consumption.",

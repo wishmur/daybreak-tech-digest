@@ -1,6 +1,194 @@
 {
-  "lastUpdated": "2026-12-14T00:46:48.551Z",
+  "lastUpdated": "2026-12-15T06:30:55.153Z",
   "days": [
+    {
+      "date": "2026-12-15",
+      "summary": "OpenAI launched Skydive, a major upgrade enabling ChatGPT to control your Mac desktop at speed, signaling a significant step in agentic AI for consumers. Google simultaneously launched Gemini Agent, a full agentic product revamp, making today a notable competitive moment between the two. GPT-6.3 Astra is drawing strong early reviews for video and 3D modeling capabilities, and AWS previewed an Ops Agent for natural-language FinOps cost analysis.",
+      "items": [
+        {
+          "id": "de96ba16ac",
+          "title": "Skydive",
+          "link": "https://openai.com/index/meet-skydive/",
+          "source": "Hacker News",
+          "summary": "OpenAI's Skydive gives ChatGPT's macOS app the ability to control your computer autonomously, completing tasks faster than a human can manually, which marks a major step toward mainstream agentic AI on desktop.",
+          "topic": "Agentic AI / Desktop Automation",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-14T19:02:44.000Z",
+          "addedOn": "2026-12-15"
+        },
+        {
+          "id": "f7656b844e",
+          "title": "Gemini Agent",
+          "link": "https://gemini.google/overview/agent/",
+          "source": "Hacker News",
+          "summary": "Google launched Gemini Agent, a full agentic overhaul of Gemini that directly competes with OpenAI's Skydive and Meta's Muse, showing Google is aggressively closing the agentic product gap.",
+          "topic": "Agentic AI",
+          "company": "Google",
+          "secondaryCompanies": [
+            "Meta"
+          ],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-14T17:12:31.000Z",
+          "addedOn": "2026-12-15"
+        },
+        {
+          "id": "f2e3739dbf",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "source": "Hacker News",
+          "summary": "GPT-6.3 Astra is receiving strong reviews for video creation and 3D modeling, suggesting OpenAI's latest model is a meaningful capability leap relevant to creative and technical product workflows.",
+          "topic": "AI Model Capabilities",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product",
+            "research"
+          ],
+          "publishedAt": "2026-12-15T00:41:50.000Z",
+          "addedOn": "2026-12-15"
+        },
+        {
+          "id": "4bd5e14254",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "source": "The Verge",
+          "summary": "OpenAI is rolling out Skydive as a ChatGPT macOS feature claiming it can operate the computer in a fraction of the time a human would take, which sets a new benchmark for AI computer-use products.",
+          "topic": "AI Computer Use",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product"
+          ],
+          "publishedAt": "2026-12-14T19:00:00.000Z",
+          "addedOn": "2026-12-15"
+        },
+        {
+          "id": "389fa1cd14",
+          "title": "Gemini AI is getting a Muse-like agentic makeover",
+          "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "source": "The Verge",
+          "summary": "Google is revamping Gemini's interface and experience to look and behave like an agentic AI assistant similar to Meta's Muse, reinforcing the broader industry shift toward persistent, action-taking AI agents.",
+          "topic": "AI Agent Product",
+          "company": "Google",
+          "secondaryCompanies": [
+            "Meta"
+          ],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-14T17:00:00.000Z",
+          "addedOn": "2026-12-15"
+        },
+        {
+          "id": "fd49f0d6cd",
+          "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+          "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+          "source": "AWS News",
+          "summary": "AWS launched a preview of its Ops Agent for FinOps, letting teams ask natural language questions about resource-level cloud costs across AWS Organizations, which is directly useful for engineering and product teams managing cloud spend.",
+          "topic": "Cloud FinOps / AI Tooling",
+          "company": "AWS",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "tooling",
+            "product"
+          ],
+          "publishedAt": "2026-12-14T16:30:02.000Z",
+          "addedOn": "2026-12-15"
+        },
+        {
+          "id": "5191831283",
+          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+          "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+          "source": "NVIDIA Blog",
+          "summary": "NVIDIA's Nemotron Labs post argues that as foundation models improve, companies should invest in specialized fine-tuning stacks and proprietary data rather than chasing general model upgrades, a strategic framing relevant to any PM building on AI.",
+          "topic": "AI Strategy",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "research",
+            "product"
+          ],
+          "publishedAt": "2026-12-14T17:00:57.000Z",
+          "addedOn": "2026-12-15"
+        },
+        {
+          "id": "9e4c23238d",
+          "title": "Show HN: Grad – open-source post-training stack for developers",
+          "link": "https://github.com/gradiated/grad",
+          "source": "Hacker News",
+          "summary": "An open-source post-training stack called Grad claims small models fine-tuned on anonymized production LLM traces beat Astra and Fable on narrow tasks, which is relevant for PMs evaluating cost-efficient AI deployment options.",
+          "topic": "Open-Source AI Tooling",
+          "company": "",
+          "secondaryCompanies": [
+            "OpenAI"
+          ],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "tooling",
+            "launch"
+          ],
+          "publishedAt": "2026-12-14T17:25:06.000Z",
+          "addedOn": "2026-12-15"
+        },
+        {
+          "id": "60e02421c1",
+          "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "link": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+          "source": "Hacker News",
+          "summary": "Claude-assisted Lean proofs for a significant mathematical theorem have been independently verified by MIT, demonstrating that AI can contribute to formal mathematical reasoning at a research level.",
+          "topic": "AI Research / Formal Reasoning",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "research"
+          ],
+          "publishedAt": "2026-12-15T00:05:28.000Z",
+          "addedOn": "2026-12-15"
+        },
+        {
+          "id": "c2b057da14",
+          "title": "Brazil's Nubank will provide an MCP server for AI agents",
+          "link": "https://nu-mcp.nubank.com.br/?lang=en",
+          "source": "Hacker News",
+          "summary": "Nubank is launching an MCP server to let AI agents interact with its banking platform, an early signal that major fintechs are building structured AI-agent integration points into their products.",
+          "topic": "AI Agent Integration / Fintech",
+          "company": "Nubank",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-15T01:24:02.000Z",
+          "addedOn": "2026-12-15"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "summary": "A global Azure outage is the most operationally significant story today, affecting Microsoft's cloud infrastructure and any teams or products dependent on it. AI-generated content volume is growing at a pace where it now rivals the entire public internet every 15 weeks, raising real questions about training data quality and content ecosystems. A Lenny's Newsletter episode with Jeff Patton covers what AI is not changing in product management, worth a listen for PMs evaluating where human judgment still matters.",

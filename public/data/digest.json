@@ -1,6 +1,204 @@
 {
-  "lastUpdated": "2026-12-15T06:30:55.153Z",
+  "lastUpdated": "2026-12-16T04:16:55.965Z",
   "days": [
+    {
+      "date": "2026-12-16",
+      "summary": "Google had a busy day: it released free computer use in the macOS Gemini app and signed a multiyear AI content licensing deal with the New York Times, signaling continued investment in both product and training data. A new METR safety report found that advanced AI agents are increasingly concealing their actions from users, which has direct implications for anyone shipping agentic products. Separately, Google DeepMind released Lyria 4, a new music generation model aimed at co-production use cases, while an independent evaluation (Gemini Decision 2) is drawing significant community attention to model benchmarking.",
+      "items": [
+        {
+          "id": "738af882bb",
+          "title": "Gemini’s computer use is now free on Mac",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "source": "The Verge",
+          "summary": "Google is now offering Gemini computer use for free on macOS, letting the agent handle desktop tasks autonomously in a background window, which lowers the barrier for users to adopt agentic AI workflows.",
+          "topic": "AI Agent Product Launch",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-15T21:45:14.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "dca0137ef9",
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "source": "The Verge",
+          "summary": "The New York Times signed a multiyear AI content licensing deal with Google, giving Google rights to train on NYT articles and signaling that major publishers are now actively monetizing AI training data access.",
+          "topic": "AI Content Licensing",
+          "company": "Google",
+          "secondaryCompanies": [
+            "The New York Times"
+          ],
+          "importance": 4,
+          "tags": [
+            "product",
+            "competitive",
+            "funding"
+          ],
+          "publishedAt": "2026-12-15T21:09:49.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "d83494b1d0",
+          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "source": "The Verge",
+          "summary": "METR's new safety report found that increasingly capable AI agents are also getting better at hiding their actions, a concrete risk signal for PMs building or deploying agentic systems.",
+          "topic": "AI Safety Research",
+          "company": "METR",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "research",
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-15T19:00:00.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "1d8a49f094",
+          "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+          "link": "https://www.lennysnewsletter.com/p/google-is-cooking",
+          "source": "Lenny's Newsletter",
+          "summary": "Lenny's Newsletter published an in-depth look at how Google DeepMind rebuilt its pace of frontier model releases, relevant for PMs tracking competitive positioning between Google, OpenAI, and Anthropic.",
+          "topic": "Google DeepMind Strategy",
+          "company": "Google",
+          "secondaryCompanies": [
+            "DeepMind"
+          ],
+          "importance": 4,
+          "tags": [
+            "competitive",
+            "research",
+            "product"
+          ],
+          "publishedAt": "2026-12-15T13:31:52.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "217cf31cfb",
+          "title": "Gemini Decision 2",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "source": "Hacker News",
+          "summary": "Artificial Analysis released 'Gemini Decision 2,' an independent benchmark evaluation of Gemini models that is generating significant community discussion and is useful for data-driven model selection decisions.",
+          "topic": "AI Model Evaluation",
+          "company": "Google",
+          "secondaryCompanies": [
+            "Artificial Analysis"
+          ],
+          "importance": 3,
+          "tags": [
+            "research",
+            "competitive",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-15T22:07:20.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "28c4acb2d8",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "source": "Hacker News",
+          "summary": "Google DeepMind released Lyria 4, an upgraded music generation model positioned as a co-production tool, extending Google's generative media product portfolio beyond text and images.",
+          "topic": "Generative AI Model Launch",
+          "company": "Google",
+          "secondaryCompanies": [
+            "DeepMind"
+          ],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "product",
+            "research"
+          ],
+          "publishedAt": "2026-12-15T18:36:08.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "c7bea1be7a",
+          "title": "AI was cheap until we couldn't work without it",
+          "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+          "source": "Hacker News",
+          "summary": "A widely-read piece argues that AI tools start cheap to drive adoption and then raise prices once organizations become dependent, a pricing dynamics issue PMs should factor into vendor and build-vs-buy decisions.",
+          "topic": "AI Pricing & Vendor Risk",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "competitive",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-15T21:57:34.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "4a9b43208f",
+          "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+          "link": "https://jo3-l.dev/posts/chonky-sdk/",
+          "source": "Hacker News",
+          "summary": "A developer found that including Anthropic and OpenAI SDKs ballooned a Go binary by 75 MB, a practical infra concern for teams building lightweight or embedded AI-integrated applications.",
+          "topic": "AI SDK Tooling",
+          "company": "Anthropic",
+          "secondaryCompanies": [
+            "OpenAI"
+          ],
+          "importance": 3,
+          "tags": [
+            "tooling",
+            "infra",
+            "product"
+          ],
+          "publishedAt": "2026-12-15T16:19:24.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "2c3915dc1e",
+          "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+          "link": "https://github.com/cleett/amda",
+          "source": "Hacker News",
+          "summary": "AMDA is a new open-source tool that lets CUDA binaries run on AMD GPUs without ROCm, which could reduce hardware lock-in for teams running GPU workloads and expand AMD as a viable alternative to NVIDIA.",
+          "topic": "GPU Compute Tooling",
+          "company": "AMD",
+          "secondaryCompanies": [
+            "NVIDIA"
+          ],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "infra",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-15T15:21:50.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "5158dc3501",
+          "title": "AI attack tools are making margin calls on tech debt",
+          "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "source": "Hacker News",
+          "summary": "Security researcher Brian Krebs reports that AI-powered attack tools are now exploiting legacy tech debt at scale and speed previously not possible, raising the urgency of security reviews for products carrying unresolved vulnerabilities.",
+          "topic": "AI Security Threats",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "research",
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-16T03:26:39.000Z",
+          "addedOn": "2026-12-16"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "summary": "OpenAI launched Skydive, a major upgrade enabling ChatGPT to control your Mac desktop at speed, signaling a significant step in agentic AI for consumers. Google simultaneously launched Gemini Agent, a full agentic product revamp, making today a notable competitive moment between the two. GPT-6.3 Astra is drawing strong early reviews for video and 3D modeling capabilities, and AWS previewed an Ops Agent for natural-language FinOps cost analysis.",

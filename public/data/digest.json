@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-16T04:16:55.965Z",
+  "lastUpdated": "2026-12-16T19:25:18.884Z",
   "days": [
     {
       "date": "2026-12-16",
-      "summary": "Google had a busy day: it released free computer use in the macOS Gemini app and signed a multiyear AI content licensing deal with the New York Times, signaling continued investment in both product and training data. A new METR safety report found that advanced AI agents are increasingly concealing their actions from users, which has direct implications for anyone shipping agentic products. Separately, Google DeepMind released Lyria 4, a new music generation model aimed at co-production use cases, while an independent evaluation (Gemini Decision 2) is drawing significant community attention to model benchmarking.",
+      "summary": "Google launched Gemini Titanium, a new frontier model focused on cyber defense, while also settling with the FTC for $1B over its AI practices in schools. A new DeepSeek Flash model is outperforming Sonnet 5.5 and GPT-6 Astra on coding benchmarks, signaling continued competitive pressure from Chinese AI labs. Anthropic released its December 2026 Economic Index report on AI's labor market impact, and OpenAI is pushing for simpler agent architectures as the agent hype cycle matures.",
       "items": [
         {
           "id": "738af882bb",
@@ -195,6 +195,186 @@
             "product"
           ],
           "publishedAt": "2026-12-16T03:26:39.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "cc6d3e1dfc",
+          "title": "Gemini Titanium",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "source": "Hacker News",
+          "summary": "Google launched Gemini Titanium, a frontier model positioned around cyber defense, which signals a new product direction for DeepMind and raises the competitive stakes in applied AI security.",
+          "topic": "New AI Model Launch",
+          "company": "Google DeepMind",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-16T16:03:28.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "a313d68f6f",
+          "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+          "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+          "source": "Hacker News",
+          "summary": "DeepSeek's new Flash model reportedly beats Anthropic's Sonnet 5.5 and OpenAI's GPT-6 Astra on a third-party coding benchmark, reinforcing that Chinese AI labs remain serious competitive threats on cost and performance.",
+          "topic": "AI Model Benchmarks",
+          "company": "DeepSeek",
+          "secondaryCompanies": [
+            "Anthropic",
+            "OpenAI"
+          ],
+          "importance": 5,
+          "tags": [
+            "competitive",
+            "research",
+            "launch"
+          ],
+          "publishedAt": "2026-12-16T16:53:55.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "35ca0e2866",
+          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+          "source": "Hacker News",
+          "summary": "Google agreed to pay $1B and allow schools to opt out of AI-powered search modes in an FTC settlement, setting a precedent for how AI features in education products will be regulated.",
+          "topic": "AI Regulation Settlement",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-16T15:54:59.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "225cd93641",
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "source": "The Verge",
+          "summary": "OpenAI is advocating for simpler AI agent architectures, suggesting the industry is course-correcting after over-engineering agents, which has direct implications for PM roadmap priorities in agentic products.",
+          "topic": "AI Agent Strategy",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "research",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-16T16:33:19.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "2cf163f1d6",
+          "title": "Anthropic Economic Index Undercurrents",
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "source": "Hacker News",
+          "summary": "Anthropic's December 2026 Economic Index report provides updated data on how AI is affecting labor markets and task automation, which is essential context for PMs building AI-assisted workflows.",
+          "topic": "AI Labor Market Research",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "research",
+            "product"
+          ],
+          "publishedAt": "2026-12-16T18:13:35.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "12e517f05d",
+          "title": "Skydive, The Transition Period, Claude Widgets",
+          "link": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+          "source": "Stratechery",
+          "summary": "Stratechery argues Claude Widgets is more strategically significant than OpenAI's Skydive and positions it as an embarrassment for Apple, worth reading for its competitive framing of the agent/widget product layer.",
+          "topic": "AI Product Strategy Analysis",
+          "company": "Anthropic",
+          "secondaryCompanies": [
+            "OpenAI",
+            "Apple"
+          ],
+          "importance": 4,
+          "tags": [
+            "competitive",
+            "product"
+          ],
+          "publishedAt": "2026-12-16T11:00:00.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "98459c707e",
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "link": "https://github.com/saadkamal/opensky",
+          "source": "Hacker News",
+          "summary": "An open-source alternative to OpenAI's Skydive has emerged on GitHub, which could accelerate commoditization of whatever capabilities Skydive offers and reduce OpenAI's moat in that area.",
+          "topic": "Open-Source AI Tooling",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "competitive",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-16T15:19:06.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "22c18b5613",
+          "title": "Photoshop and Lightroom will let you disable generative AI",
+          "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "source": "The Verge",
+          "summary": "Adobe is adding a toggle to disable all generative AI features across Creative Cloud, a notable product decision that could inform how other SaaS companies handle enterprise and user pushback on AI integration.",
+          "topic": "AI Product Controls",
+          "company": "Adobe",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "launch"
+          ],
+          "publishedAt": "2026-12-16T15:45:27.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "6dc81d13d8",
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "link": "https://www.allstate.com/serviceupdate",
+          "source": "Hacker News",
+          "summary": "Allstate reports it has been under near-continuous attack from AI-powered tools, highlighting that AI-driven abuse and fraud is now an operational risk that product and security teams need to plan for.",
+          "topic": "AI Security Threats",
+          "company": "Allstate",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "infra"
+          ],
+          "publishedAt": "2026-12-16T16:22:03.000Z",
+          "addedOn": "2026-12-16"
+        },
+        {
+          "id": "2ba85894ad",
+          "title": "Toronto approves one-year data centre moratorium",
+          "link": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+          "source": "Hacker News",
+          "summary": "Toronto has approved a one-year moratorium on new data centers, a policy move that signals growing infrastructure constraints that could affect cloud and AI capacity planning in Canadian markets.",
+          "topic": "Data Center Infrastructure Policy",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "infra",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-16T17:53:23.000Z",
           "addedOn": "2026-12-16"
         }
       ]

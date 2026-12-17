@@ -1,6 +1,195 @@
 {
-  "lastUpdated": "2026-12-16T19:25:18.884Z",
+  "lastUpdated": "2026-12-17T15:46:23.533Z",
   "days": [
+    {
+      "date": "2026-12-17",
+      "summary": "Amazon CEO Andy Jassy gave a detailed interview on AWS, AI investment, and agentic commerce, making it essential reading for PMs thinking about where enterprise AI is heading. Google launched Gemini Live 1 and Gemini Live Duplex 1, new real-time conversational AI models that signal continued competitive pressure in voice AI. Separately, unresolved liability questions around AI agents accessing financial accounts are becoming a real product and regulatory risk, while Anthropic's Claude Opus 5.5 is drawing attention for unexpected content guardrails around hardware topics.",
+      "items": [
+        {
+          "id": "df677ae6bc",
+          "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+          "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+          "source": "Stratechery",
+          "summary": "Amazon CEO Andy Jassy outlines AWS's AI investment thesis and what agentic commerce means in practice, a rare primary source on Amazon's strategic direction.",
+          "topic": "AI Strategy / Agentic Commerce",
+          "company": "Amazon",
+          "secondaryCompanies": [
+            "AWS"
+          ],
+          "importance": 5,
+          "tags": [
+            "product",
+            "competitive",
+            "launch"
+          ],
+          "publishedAt": "2026-12-17T11:00:00.000Z",
+          "addedOn": "2026-12-17"
+        },
+        {
+          "id": "9067184443",
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "source": "Hacker News",
+          "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, dedicated real-time conversational AI models, intensifying competition in voice and live AI assistants.",
+          "topic": "AI Model Launch",
+          "company": "Google DeepMind",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "competitive",
+            "product"
+          ],
+          "publishedAt": "2026-12-16T20:07:25.000Z",
+          "addedOn": "2026-12-17"
+        },
+        {
+          "id": "ccd0b6d1a3",
+          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+          "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "source": "The Verge",
+          "summary": "No clear legal framework exists for who is liable when an AI agent misuses access to a user's financial account, a growing product and compliance risk for PMs building agentic features.",
+          "topic": "AI Agent Liability",
+          "company": "Citibank",
+          "secondaryCompanies": [
+            "Bank of America",
+            "JPMorgan Chase"
+          ],
+          "importance": 4,
+          "tags": [
+            "regulation",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-17T13:30:00.000Z",
+          "addedOn": "2026-12-17"
+        },
+        {
+          "id": "75dad829bd",
+          "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+          "link": "https://news.ycombinator.com/item?id=50933107",
+          "source": "Hacker News",
+          "summary": "Claude Opus 5.5 is reportedly triggering safety filters when asked about Huawei GPU hardware and running local models, raising questions about guardrail scope and competitive sensitivity in AI tooling.",
+          "topic": "AI Safety / Guardrails",
+          "company": "Anthropic",
+          "secondaryCompanies": [
+            "Huawei"
+          ],
+          "importance": 4,
+          "tags": [
+            "product",
+            "competitive",
+            "research"
+          ],
+          "publishedAt": "2026-12-17T09:18:12.000Z",
+          "addedOn": "2026-12-17"
+        },
+        {
+          "id": "82d1316514",
+          "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+          "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "source": "The Verge",
+          "summary": "Signal's president warns that AI-powered surveillance and analysis tools could effectively end private messaging within two years, a significant risk signal for any PM building on communication or data infrastructure.",
+          "topic": "AI and Privacy",
+          "company": "Signal",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "regulation",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-17T15:00:00.000Z",
+          "addedOn": "2026-12-17"
+        },
+        {
+          "id": "afe5173785",
+          "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+          "link": "https://opencode.ai/changelog/v2.6.0",
+          "source": "Hacker News",
+          "summary": "OpenCode's AI coding tool rewrote its frontend in native Rust, achieving up to 100x performance improvement and 40MB RAM usage, setting a new benchmark for AI tooling efficiency.",
+          "topic": "AI Tooling Performance",
+          "company": "OpenCode",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "tooling",
+            "launch",
+            "open-source"
+          ],
+          "publishedAt": "2026-12-17T15:01:06.000Z",
+          "addedOn": "2026-12-17"
+        },
+        {
+          "id": "3d4a0fce41",
+          "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+          "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+          "source": "The Verge",
+          "summary": "TikTok received a record $1.6 billion EU fine for addictive design practices, the largest penalty under EU online protection law and a precedent that could affect AI-driven engagement products.",
+          "topic": "Regulation / Product Design",
+          "company": "TikTok",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-17T13:07:21.000Z",
+          "addedOn": "2026-12-17"
+        },
+        {
+          "id": "61391db794",
+          "title": "Google is limiting Search results for users who aren’t signed in",
+          "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+          "source": "The Verge",
+          "summary": "Google is now restricting Search results for signed-out users, a product change that could affect traffic patterns for any web product relying on organic Google Search discovery.",
+          "topic": "Search Product Change",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-17T11:26:21.000Z",
+          "addedOn": "2026-12-17"
+        },
+        {
+          "id": "86c94a7ca5",
+          "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+          "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "source": "The Verge",
+          "summary": "Apple Vision Pro is no longer available for in-store pickup at most US Apple stores, suggesting Apple is shifting focus toward smart glasses and winding down its first-gen spatial computing effort.",
+          "topic": "Hardware Strategy",
+          "company": "Apple",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-16T20:21:56.000Z",
+          "addedOn": "2026-12-17"
+        },
+        {
+          "id": "814a543f33",
+          "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+          "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+          "source": "Hacker News",
+          "summary": "A PHP command injection vulnerability via shell escaping bypass using legacy character sets has been disclosed, relevant for PMs managing web products built on PHP stacks.",
+          "topic": "Security Vulnerability",
+          "company": "PHP",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "infra",
+            "launch"
+          ],
+          "publishedAt": "2026-12-17T14:22:02.000Z",
+          "addedOn": "2026-12-17"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "summary": "Google launched Gemini Titanium, a new frontier model focused on cyber defense, while also settling with the FTC for $1B over its AI practices in schools. A new DeepSeek Flash model is outperforming Sonnet 5.5 and GPT-6 Astra on coding benchmarks, signaling continued competitive pressure from Chinese AI labs. Anthropic released its December 2026 Economic Index report on AI's labor market impact, and OpenAI is pushing for simpler agent architectures as the agent hype cycle matures.",

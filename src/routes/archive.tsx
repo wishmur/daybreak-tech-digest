@@ -71,7 +71,8 @@ function ArchivePage() {
         stale={stale && !loading}
       />
 
-      <main className="mx-auto max-w-[80rem] px-5 pb-16 pt-7 sm:px-8">
+      <main className="mx-auto max-w-[88rem] px-3 pb-16 pt-5 sm:px-6 sm:pt-7">
+        <div className="pane pane-enter depth-forward p-4 sm:p-8">
         <PageHeader
           title="Every brief so far"
           note={`${days.length} ${days.length === 1 ? "brief" : "briefs"}${q.trim() ? " matching your search" : ""}`}
@@ -84,7 +85,7 @@ function ArchivePage() {
               viewBox="0 0 16 16"
               fill="none"
               aria-hidden="true"
-              className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-ink-3"
+              className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-3"
             >
               <circle cx="7" cy="7" r="5" stroke="currentColor" strokeWidth="1.5" />
               <path d="M11 11L14.5 14.5" stroke="currentColor" strokeWidth="1.5" />
@@ -133,6 +134,7 @@ function ArchivePage() {
             />
           </>
         )}
+        </div>
       </main>
 
       <SiteFooter />

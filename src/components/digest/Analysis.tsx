@@ -27,19 +27,21 @@ import { useMediaQuery } from "@/lib/useMediaQuery";
 import { EmptyState, ImportanceMeter, StorySkeleton, StoryRow } from "./Story";
 import { Pagination } from "./Layout";
 
-/* Board chart palette, matching the Strip Board token set in styles.css.
-   SVG fills can't read CSS custom properties reliably across the
-   export/print path, so the values are mirrored here rather than computed
-   — keep these in step with --color-* by hand. Ink first, the two
-   functional accents (signal, lane), then a short run of distinct but
-   restrained series tones. No rainbow, no violet, no cyan. */
-const INK = "#14161a";
-const INK_2 = "#4a5057";
-const INK_3 = "#6b7178";
-const RULE = "#e2e2dc";
-const SIGNAL = "#c22f16";
-const LANE = "#2f5fb8";
-const SERIES = [INK, SIGNAL, LANE, "#4f9169", "#c98a2e", "#9aa0a6"];
+/* Chart palette, matching the Spatial Panes tokens in styles.css. SVG
+   fills can't read CSS custom properties reliably across the export/print
+   path, so the values are mirrored here rather than computed — keep these
+   in step with --color-* by hand. Ink first, the two functional accents
+   (signal, lane), then a short run of restrained series tones. RULE is the
+   rule token flattened onto pale glass, since SVG strokes over glass need
+   a solid value. */
+const INK = "#0e1220";
+const INK_2 = "#3a4159";
+const INK_3 = "#555d78";
+const RULE = "#d8d9e6";
+const SIGNAL = "#be3219";
+const LANE = "#2f4fcf";
+const SERIES = [INK, SIGNAL, LANE, "#3f8f6b", "#c48a2c", "#8a90a6"];
+const CURSOR = "rgba(255, 255, 255, 0.55)";
 
 const axisTick = {
   fontSize: 12,
@@ -73,7 +75,7 @@ function ChartTooltip({
   const rows = payload.filter((p) => p && (p.value ?? 0) !== 0);
   if (!rows.length) return null;
   return (
-    <div className="surface px-3 py-2">
+    <div className="surface px-3.5 py-2.5">
       {label !== undefined && (
         <div className="data mb-1.5 text-ink-2">{String(label)}</div>
       )}
@@ -81,7 +83,7 @@ function ChartTooltip({
         {rows.map((p, i) => (
           <div key={i} className="flex items-center gap-2.5">
             <span
-              className="block h-2 w-2 shrink-0"
+              className="block h-2 w-2 shrink-0 rounded-full"
               style={{ background: p.color ?? p.stroke ?? p.fill ?? INK_3 }}
             />
             <span className="font-ui text-micro text-ink-2">
@@ -109,9 +111,11 @@ function SectionHead({
   children?: React.ReactNode;
 }) {
   return (
-    <header className="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-rule pb-3">
+    <header className="mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
       <div>
-        <h2 className="font-display text-head font-bold leading-[1.15] text-ink">{title}</h2>
+        <h2 className="font-display text-head font-extrabold leading-[1.15] tracking-[-0.015em] text-ink">
+          {title}
+        </h2>
         {note && <p className="label mt-1">{note}</p>}
       </div>
       {children}
@@ -256,14 +260,14 @@ export function CompaniesView({
 
   if (loading)
     return (
-      <div className="mx-auto max-w-[80rem] px-5 pb-16 pt-7 sm:px-8">
+      <div className="mx-auto max-w-[88rem] px-3 pb-16 pt-5 sm:px-6 sm:pt-7">
         <StorySkeleton />
       </div>
     );
 
   if (!ranked.length)
     return (
-      <div className="mx-auto max-w-[80rem] px-5 pb-16 pt-7 sm:px-8">
+      <div className="mx-auto max-w-[88rem] px-3 pb-16 pt-5 sm:px-6 sm:pt-7">
         <EmptyState
           title="No companies yet"
           body="Once the morning job has run a few times, the companies it keeps naming will show up here."
@@ -272,10 +276,10 @@ export function CompaniesView({
     );
 
   return (
-    <main className="mx-auto max-w-[80rem] px-5 pb-16 pt-7 sm:px-8">
+    <main className="mx-auto max-w-[88rem] px-3 pb-16 pt-5 sm:px-6 sm:pt-7">
       {/* Below md this is a scrolling chip row. It used to be a list box 70%
           of the viewport tall, which pushed the actual content off screen. */}
-      <div className="scroll-x -mx-5 mb-6 flex gap-1.5 px-5 pb-2 md:hidden">
+      <div className="scroll-x -mx-3 mb-4 flex gap-1.5 px-3 pb-3 pt-1 md:hidden">
         {ranked.slice(0, 24).map(([name, count]) => (
           <button
             key={name}
@@ -288,31 +292,33 @@ export function CompaniesView({
         ))}
       </div>
 
-      <div className="md:grid md:grid-cols-[13rem_1fr] md:gap-10">
-        <aside className="hidden md:block">
-          <h2 className="label-strong mb-2">Companies</h2>
-          <div className="max-h-[70vh] overflow-y-auto border-t border-rule">
+      <div className="md:grid md:grid-cols-[15.5rem_minmax(0,1fr)] md:items-start md:gap-6">
+        <aside className="relative z-10 hidden md:sticky md:top-24 md:block">
+          <div className="pane pane-enter pane-enter-2 depth-left p-3">
+          <h2 className="label-strong mb-2 px-2 pt-2">Companies</h2>
+          <div className="flex max-h-[68vh] flex-col gap-0.5 overflow-y-auto">
             {ranked.map(([name, count]) => (
               <button
                 key={name}
                 onClick={() => setSelected(name)}
-                className={`flex w-full items-baseline justify-between gap-3 border-b border-rule px-1 py-2 text-left font-ui text-meta transition-colors hover:bg-inset ${
-                  active === name ? "font-semibold text-ink" : "text-ink-2"
-                }`}
+                aria-pressed={active === name}
+                data-active={active === name}
+                className="flex w-full items-baseline justify-between gap-3 rounded-xl px-2.5 py-2 text-left font-ui text-meta font-medium text-ink-2 transition-[background-color,color,box-shadow] duration-300 hover:bg-white/80 hover:text-ink hover:shadow-[var(--shadow-ctl)] data-[active=true]:bg-lane-wash data-[active=true]:font-semibold data-[active=true]:text-lane-ink"
               >
                 <span className="truncate">{name}</span>
                 <span className="data shrink-0">{count}</span>
               </button>
             ))}
           </div>
+          </div>
         </aside>
 
-        <div className="min-w-0">
+        <div className="pane pane-enter depth-forward min-w-0 p-4 sm:p-7">
           {active && stats ? (
             <>
-              <div className="mb-8 border-b border-rule pb-6">
+              <div className="mb-7 border-b border-rule pb-6">
                 <div className="flex flex-wrap items-end justify-between gap-4">
-                  <h2 className="font-display text-head font-bold leading-[1.15] text-ink">
+                  <h2 className="font-display text-head-lg font-extrabold leading-[1.1] tracking-[-0.02em] text-ink">
                     {active}
                   </h2>
                   <div className="flex items-center gap-2.5">
@@ -340,7 +346,7 @@ export function CompaniesView({
                   />
                 </dl>
               </div>
-              <ul className="grid gap-x-10 xl:grid-cols-2">
+              <ul className="rows">
                 {pageStories.map((it) => (
                   <StoryRow
                     key={it.id}
@@ -468,14 +474,14 @@ export function CoOccurrenceView({
 
   if (loading)
     return (
-      <div className="mx-auto max-w-[80rem] px-5 pb-16 pt-7 sm:px-8">
+      <div className="mx-auto max-w-[88rem] px-3 pb-16 pt-5 sm:px-6 sm:pt-7">
         <StorySkeleton />
       </div>
     );
 
   if (maxVal <= 1 && rankedPairs.length === 0)
     return (
-      <div className="mx-auto max-w-[80rem] px-5 pb-16 pt-7 sm:px-8">
+      <div className="mx-auto max-w-[88rem] px-3 pb-16 pt-5 sm:px-6 sm:pt-7">
         <EmptyState
           title="Not enough overlap yet"
           body="This fills in once the same companies start turning up in each other's stories."
@@ -497,15 +503,15 @@ export function CoOccurrenceView({
   };
 
   return (
-    <main className="mx-auto max-w-[80rem] px-5 pb-16 pt-7 sm:px-8">
+    <main className="mx-auto max-w-[88rem] px-3 pb-16 pt-5 sm:px-6 sm:pt-7">
       <SectionHead
         title="Who appears together"
         note={`Top ${companies.length} companies. The strongest pair shares ${maxVal} stories.`}
       />
 
       {wide ? (
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-start">
-          <div className="scroll-x border border-rule p-4">
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-start">
+          <div className="pane pane-enter depth-forward scroll-x p-5">
             <table className="border-separate" style={{ borderSpacing: 2 }}>
               <caption className="sr-only">
                 Company co-occurrence counts. Darker cells share more stories.
@@ -548,12 +554,12 @@ export function CoOccurrenceView({
                                 ? rowC
                                 : `${rowC} and ${colC}: ${v} shared ${v === 1 ? "story" : "stories"}`
                             }
-                            className={`block h-8 w-8 font-data text-micro tabular-nums transition ${
+                            className={`block h-8 w-8 rounded-md font-data text-micro tabular-nums transition duration-200 ${
                               diag
-                                ? "cursor-default bg-inset"
+                                ? "cursor-default bg-white/60"
                                 : v === 0
                                   ? "cursor-default"
-                                  : "hover:outline hover:outline-1 hover:outline-ink"
+                                  : "hover:scale-110 hover:shadow-[var(--shadow-ctl)]"
                             } ${on ? "outline outline-2 outline-signal" : ""}`}
                             style={{
                               background: diag ? undefined : shade(v),
@@ -574,11 +580,9 @@ export function CoOccurrenceView({
           {/* The board's freed width does real work: the same ranked pairs
               that carry the whole view on a narrow screen sit beside the
               matrix here, not hidden behind it. */}
-          <div className="lg:w-80 lg:shrink-0">
-            <div className="band px-2.5 py-1.5">
-              <p className="label-strong">Strongest pairs</p>
-            </div>
-            <ul className="mt-1">
+          <div className="pane pane-enter pane-enter-2 depth-right p-4 lg:sticky lg:top-24 lg:w-80 lg:shrink-0">
+            <p className="label-strong px-2.5 pb-1 pt-1">Strongest pairs</p>
+            <ul className="mt-1 flex flex-col gap-0.5">
               {rankedPairs.slice(0, 12).map(({ pair, n }) => {
                 const on =
                   sel &&
@@ -589,7 +593,7 @@ export function CoOccurrenceView({
                     <button
                       onClick={() => setSel(pair)}
                       data-active={!!on}
-                      className="flex w-full items-baseline justify-between gap-3 rounded-[3px] px-2.5 py-1.5 text-left font-ui text-meta transition-colors hover:bg-inset data-[active=true]:bg-lane-wash data-[active=true]:text-lane-ink"
+                      className="flex w-full items-baseline justify-between gap-3 rounded-xl px-2.5 py-2 text-left font-ui text-meta font-medium text-ink-2 transition-[background-color,color,box-shadow] duration-300 hover:bg-white/80 hover:text-ink hover:shadow-[var(--shadow-ctl)] data-[active=true]:bg-lane-wash data-[active=true]:text-lane-ink"
                     >
                       <span className="truncate">
                         {pair[0]} <span className="text-ink-3">+</span> {pair[1]}
@@ -603,12 +607,12 @@ export function CoOccurrenceView({
           </div>
         </div>
       ) : (
-        <ul className="border-t border-rule">
+        <ul className="pane pane-enter flex flex-col gap-0.5 p-2">
           {rankedPairs.map(({ pair, n }) => (
             <li key={pair.join()}>
               <button
                 onClick={() => setSel(pair)}
-                className="flex w-full items-baseline justify-between gap-4 border-b border-rule py-3 text-left"
+                className="flex w-full items-baseline justify-between gap-4 rounded-xl px-3 py-3 text-left transition-colors hover:bg-white/80"
               >
                 <span className="font-ui text-meta">
                   {pair[0]} <span className="text-ink-3">and</span> {pair[1]}
@@ -621,16 +625,13 @@ export function CoOccurrenceView({
       )}
 
       {sel && (
-        <section className="mt-10 border-t-2 border-ink pt-5">
+        <section className="pane anim-in mt-6 p-4 sm:p-7">
           <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <h3 className="font-display text-head font-bold leading-[1.15] text-ink">
+            <h3 className="font-display text-head font-extrabold leading-[1.15] tracking-[-0.015em] text-ink">
               {sel[0]} <span className="font-normal text-ink-3">and</span>{" "}
               {sel[1]}
             </h3>
-            <button
-              onClick={() => setSel(null)}
-              className="font-ui text-meta text-ink-3 underline underline-offset-4 hover:text-ink"
-            >
+            <button onClick={() => setSel(null)} className="ctl">
               Close
             </button>
           </div>
@@ -638,7 +639,7 @@ export function CoOccurrenceView({
             {selStories.length} shared{" "}
             {selStories.length === 1 ? "story" : "stories"}
           </p>
-          <ul className="mt-4">
+          <ul className="rows mt-4">
             {selStories.map((it) => (
               <StoryRow key={it.id} item={it} showDate />
             ))}
@@ -784,7 +785,7 @@ export function TrendsView({
 
   if (loading)
     return (
-      <div className="mx-auto max-w-[80rem] px-5 pb-16 pt-7 sm:px-8">
+      <div className="mx-auto max-w-[88rem] px-3 pb-16 pt-5 sm:px-6 sm:pt-7">
         <StorySkeleton />
       </div>
     );
@@ -796,8 +797,8 @@ export function TrendsView({
   );
 
   return (
-    <main className="mx-auto max-w-[80rem] space-y-12 px-5 pb-16 pt-7 sm:px-8">
-      <div className="scroll-x -mx-5 px-5 pb-1">
+    <main className="mx-auto max-w-[88rem] space-y-6 px-3 pb-16 pt-5 sm:px-6 sm:pt-7">
+      <div className="scroll-x -mx-3 px-3 pb-1">
         <div className="seg inline-flex">
           {(["7d", "30d", "90d", "all"] as TrendRange[]).map((r) => (
             <button key={r} onClick={() => setRange(r)} data-active={range === r}>
@@ -807,7 +808,7 @@ export function TrendsView({
         </div>
       </div>
 
-      <section>
+      <section className="pane pane-enter p-4 sm:p-7">
         <SectionHead
           title="What the coverage is about"
           note={`${model.windowLabel}, top ${model.tagKeys.length} tags`}
@@ -816,7 +817,7 @@ export function TrendsView({
             {model.tagKeys.map((t, i) => (
               <span key={t} className="label flex items-center gap-1.5">
                 <span
-                  className="block h-2.5 w-2.5"
+                  className="block h-2.5 w-2.5 rounded-full"
                   style={{ background: SERIES[i % SERIES.length] }}
                 />
                 {tagLabel(t)}
@@ -846,7 +847,7 @@ export function TrendsView({
                 width={30}
                 allowDecimals={false}
               />
-              <Tooltip content={<ChartTooltip />} cursor={{ fill: "#f4f3ef" }} />
+              <Tooltip content={<ChartTooltip />} cursor={{ fill: CURSOR }} />
               {model.tagKeys.map((t, i) => (
                 <Area
                   key={t}
@@ -865,7 +866,7 @@ export function TrendsView({
         </div>
       </section>
 
-      <section>
+      <section className="pane pane-enter pane-enter-2 p-4 sm:p-7">
         <SectionHead
           title="How strong the news was"
           note={`${model.windowLabel}, average importance per day. Gaps are days the job did not run.`}
@@ -901,7 +902,7 @@ export function TrendsView({
                 type="monotone"
                 dataKey="avg"
                 name="Average"
-                stroke={SIGNAL}
+                stroke={INK}
                 strokeWidth={2}
                 dot={false}
                 activeDot={{ r: 4 }}
@@ -912,7 +913,7 @@ export function TrendsView({
         </div>
       </section>
 
-      <section>
+      <section className="pane pane-enter pane-enter-3 p-4 sm:p-7">
         <SectionHead
           title="Who is getting written about"
           note={
@@ -974,13 +975,14 @@ export function TrendsView({
                       }
                     />
                   }
-                  cursor={{ fill: "#f4f3ef" }}
+                  cursor={{ fill: CURSOR }}
                 />
                 <Bar
                   dataKey={sortBy}
                   name={sortBy === "mentions" ? "Stories" : "Avg importance"}
-                  fill={INK}
+                  fill={LANE}
                   barSize={14}
+                  radius={[0, 7, 7, 0]}
                 />
               </BarChart>
             </ResponsiveContainer>

@@ -17,7 +17,7 @@ const DESCRIPTION =
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center px-6">
-      <div className="max-w-md">
+      <div className="pane pane-enter max-w-md p-8">
         <p className="data">404</p>
         <h1 className="mt-3 text-head-lg font-semibold">
           There is nothing at this address.
@@ -27,8 +27,7 @@ function NotFoundComponent() {
         </p>
         <Link
           to="/"
-          className="ctl mt-6 inline-block no-underline"
-          data-active="true"
+          className="ctl-primary mt-6 inline-block no-underline"
         >
           Back to today&rsquo;s brief
         </Link>
@@ -45,7 +44,7 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
 
   return (
     <div className="flex min-h-screen items-center justify-center px-6">
-      <div className="max-w-md">
+      <div className="pane pane-enter max-w-md p-8">
         <p className="data">Error</p>
         <h1 className="mt-3 text-head-lg font-semibold">
           This page didn&rsquo;t load.
@@ -59,8 +58,7 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
               router.invalidate();
               reset();
             }}
-            className="ctl"
-            data-active="true"
+            className="ctl-primary"
           >
             Try again
           </button>
@@ -81,7 +79,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Daybreak" },
       { name: "description", content: DESCRIPTION },
       { name: "author", content: "Shailvi Kumar" },
-      { name: "theme-color", content: "#ffffff" },
+      { name: "theme-color", content: "#fce6d6" },
       { property: "og:site_name", content: "Daybreak" },
       { property: "og:title", content: "Daybreak" },
       { property: "og:description", content: DESCRIPTION },

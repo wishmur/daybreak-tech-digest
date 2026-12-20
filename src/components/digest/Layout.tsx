@@ -18,7 +18,9 @@ export function Page({
   className?: string;
 }) {
   return (
-    <main className={`mx-auto max-w-[80rem] px-5 pb-16 pt-7 sm:px-8 ${className}`}>{children}</main>
+    <main className={`mx-auto max-w-[88rem] px-3 pb-16 pt-6 sm:px-6 sm:pt-8 ${className}`}>
+      {children}
+    </main>
   );
 }
 
@@ -39,9 +41,11 @@ export function PageHeader({
   children?: React.ReactNode;
 }) {
   return (
-    <header className="mb-6 flex flex-wrap items-end justify-between gap-x-8 gap-y-3 border-b border-rule pb-4">
+    <header className="mb-6 flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
       <div className="min-w-0">
-        <h2 className="font-display text-head font-bold leading-[1.15] text-ink">{title}</h2>
+        <h2 className="font-display text-head-lg font-extrabold leading-[1.1] tracking-[-0.02em] text-ink">
+          {title}
+        </h2>
         {note && <p className="label mt-1">{note}</p>}
       </div>
       {children}
@@ -97,7 +101,7 @@ export function Pagination({
   return (
     <nav
       aria-label="Pagination"
-      className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 no-print"
+      className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 no-print"
     >
       <span className="data">
         {from} to {to} of {total} {unit}

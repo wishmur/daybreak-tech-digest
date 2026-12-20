@@ -9,6 +9,8 @@ export const getRouter = () => {
     routeTree,
     context: { queryClient },
     scrollRestoration: true,
+    // Route changes recede and come forward like the in-page views do.
+    defaultViewTransition: true,
     defaultPreloadStaleTime: 0,
   });
 

@@ -18,7 +18,7 @@ import {
  */
 export function ImportanceMeter({ value }: { value: number }) {
   const v = Math.max(0, Math.min(5, Math.round(value || 0)));
-  const fill = v >= 5 ? "bg-signal" : v >= 3 ? "bg-ink-3" : "bg-rule-2";
+  const fill = v >= 5 ? "bg-signal" : v >= 3 ? "bg-ink-2" : "bg-ink-3";
   return (
     <span
       className="inline-flex items-center gap-[2px] align-middle"
@@ -31,7 +31,7 @@ export function ImportanceMeter({ value }: { value: number }) {
       {Array.from({ length: 5 }).map((_, i) => (
         <span
           key={i}
-          className={`block w-[3px] ${i < v ? fill : "bg-sunk"}`}
+          className={`block w-[3px] rounded-[1px] ${i < v ? fill : "bg-sunk"}`}
           style={{ height: 5 + i * 2 }}
         />
       ))}
@@ -84,12 +84,17 @@ export function StoryRow({
         {item.company}
       </span>,
     );
-  if (item.topic) bits.push(<span key="t">{item.topic}</span>);
+  if (item.topic)
+    bits.push(
+      <span key="t" className="hidden truncate sm:inline">
+        {item.topic}
+      </span>,
+    );
   const mNote = momentumText(momentum);
   if (mNote) bits.push(<span key="m">{mNote}</span>);
 
   return (
-    <li className="border-b border-rule last:border-b-0">
+    <li>
       <a
         href={item.link}
         target="_blank"
@@ -98,24 +103,24 @@ export function StoryRow({
         data-story-link={item.link}
         onClick={() => onOpen?.(item.id)}
         onAuxClick={() => onOpen?.(item.id)}
-        className="group block py-4 no-underline transition-colors hover:bg-inset focus-visible:bg-inset sm:px-3 sm:-mx-3 data-[kbd=on]:bg-inset"
+        className={`lift group no-underline ${lead ? "px-3 py-4 sm:px-4 sm:py-5" : "px-3 py-3.5 sm:px-4 sm:py-4"}`}
       >
-        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 opacity-80">
+        {/* One line on a phone: the meter never strands on its own row.
+            Spacing separates the bits, not punctuation; the topic is the
+            first thing to give way. */}
+        <div className="flex min-w-0 items-center gap-x-2.5 whitespace-nowrap sm:flex-wrap sm:gap-y-1 sm:whitespace-normal">
           <ImportanceMeter value={item.importance} />
           {item.importance >= 5 && (
-            <span className="chip text-signal">Must read</span>
+            <span className="chip chip-sunrise shrink-0 text-signal">Must read</span>
           )}
-          {/* Spacing separates these, not punctuation. Interpuncts between
-              wrapping items strand a lone dot at the start of a line, which
-              is exactly what happened at phone widths. */}
-          <span className="label flex flex-wrap items-baseline gap-x-3 gap-y-1">
+          <span className="label flex min-w-0 flex-1 items-baseline gap-x-3 overflow-hidden [mask-image:linear-gradient(to_right,#000_82%,transparent)] sm:flex-none sm:flex-wrap sm:gap-y-1 sm:[mask-image:none]">
             {bits}
           </span>
         </div>
 
         <h3
-          className={`mt-1.5 font-display font-bold leading-[1.16] decoration-signal decoration-2 underline-offset-[6px] group-hover:underline ${
-            lead ? "text-lede" : "text-body"
+          className={`mt-2 font-display font-bold leading-[1.2] tracking-[-0.012em] ${
+            lead ? "text-[1.3125rem]" : "text-[1.0625rem]"
           } ${read ? "text-ink-3" : "text-ink"}`}
         >
           {item.title}
@@ -123,8 +128,8 @@ export function StoryRow({
 
         {item.summary && (
           <p
-            className={`mt-1.5 text-body leading-[1.5] ${
-              lead && !read ? "text-ink" : "text-ink-2"
+            className={`mt-1.5 leading-[1.5] ${lead ? "text-body" : "text-[0.9375rem]"} ${
+              lead && !read ? "text-ink-2" : "text-ink-3"
             }`}
           >
             {item.summary}
@@ -134,14 +139,14 @@ export function StoryRow({
         {/* Provenance on the left, subject tags on the right of a hairline.
             Without the divider the source, date and tags read as one
             undifferentiated string of words. */}
-        <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 opacity-80">
-          <span className="data">{item.source}</span>
+        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5">
+          <span className="label">{item.source}</span>
           {showDate && <span className="data">{shortDate(item.addedOn)}</span>}
           {tags.length > 0 && (
             <span aria-hidden="true" className="h-3 w-px bg-rule" />
           )}
-          {tags.map((t) => (
-            <span key={t} className="data">
+          {tags.map((t, i) => (
+            <span key={t} className={`label ${i === 2 ? "hidden sm:inline" : ""}`}>
               {tagLabel(t)}
             </span>
           ))}
@@ -150,7 +155,7 @@ export function StoryRow({
               <span aria-hidden="true" className="h-3 w-px bg-rule" />
               {/* ink-3, not rule-2: rule-2 is a border colour and sits at
                   1.7:1 on paper, which is unreadable as text. */}
-              <span className="data">read</span>
+              <span className="label">read</span>
             </>
           )}
         </div>
@@ -165,13 +170,13 @@ export function StoryRow({
 
 export function StorySkeleton({ rows = 5 }: { rows?: number }) {
   return (
-    <ul className="animate-pulse" aria-hidden="true">
+    <ul className="rows animate-pulse" aria-hidden="true">
       {Array.from({ length: rows }).map((_, i) => (
-        <li key={i} className="border-b border-rule py-4 last:border-b-0">
-          <div className="h-3 w-40 bg-sunk" />
-          <div className="mt-3 h-5 w-4/5 bg-sunk" />
-          <div className="mt-2.5 h-4 w-full max-w-xl bg-sunk" />
-          <div className="mt-1.5 h-4 w-2/3 max-w-md bg-sunk" />
+        <li key={i} className="px-3 py-4 sm:px-4">
+          <div className="h-3 w-40 rounded-full bg-sunk" />
+          <div className="mt-3 h-5 w-4/5 rounded-full bg-sunk" />
+          <div className="mt-2.5 h-4 w-full max-w-xl rounded-full bg-sunk" />
+          <div className="mt-1.5 h-4 w-2/3 max-w-md rounded-full bg-sunk" />
         </li>
       ))}
     </ul>
@@ -190,7 +195,7 @@ export function EmptyState({
   onAction?: () => void;
 }) {
   return (
-    <div className="rounded-[3px] border border-rule bg-inset px-6 py-12 text-center">
+    <div className="px-6 py-14 text-center">
       <p className="text-head font-semibold">{title}</p>
       <p className="measure mx-auto mt-2 text-ink-2">{body}</p>
       {actionLabel && onAction && (

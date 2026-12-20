@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import {
   allItems,
   briefToMarkdown,
@@ -18,6 +19,7 @@ import {
 import { useDigest } from "@/lib/useDigest";
 import { useReadState } from "@/lib/useReadState";
 import { SiteFooter, TopBar, type NavKey } from "@/components/digest/Chrome";
+import { withViewTransition } from "@/lib/viewTransition";
 import { Pagination } from "@/components/digest/Layout";
 import { BriefList } from "@/components/digest/Brief";
 import {
@@ -162,6 +164,12 @@ function TechDigestPage() {
   }, [filters, view]);
 
   useEffect(() => setPage(1), [filters, view]);
+
+  /* Switching views recedes the old panes and brings the new ones forward.
+     flushSync so the transition snapshots the committed new view. */
+  const changeView = useCallback((v: NavKey) => {
+    withViewTransition(() => flushSync(() => setView(v)));
+  }, []);
 
   /* ---- derived ---- */
   const scopedDays = useMemo(
@@ -343,7 +351,7 @@ function TechDigestPage() {
     <div className="min-h-screen">
       <TopBar
         active={view}
-        onChange={setView}
+        onChange={changeView}
         lastUpdated={digest?.lastUpdated}
         latestDate={digest?.days?.[0]?.date}
         totalItems={items.length}
@@ -352,107 +360,12 @@ function TechDigestPage() {
       />
 
       {view === "digest" && (
-        <div className="mx-auto max-w-[80rem] px-5 sm:px-8">
-          {/* ---- Brief ----
-              The day's synthesis, not a status line: this is the one
-              thing on the page that outranks the board below it, set in
-              its own flat field so the eye lands here first. */}
-          <section className="border-b border-ink">
-            <div className="py-3">
-              {loading && !digest ? (
-                <div className="animate-pulse">
-                  <div className="h-6 w-48 bg-sunk" />
-                  <div className="mt-3 h-3 w-full max-w-3xl bg-sunk" />
-                  <div className="mt-2 h-3 w-2/3 max-w-xl bg-sunk" />
-                </div>
-              ) : latestDay ? (
-                /* The brief is the product, so it is the page's dominant
-                   block: full ink at lede size, given the width it needs. The
-                   date is metadata above it, the day's figures and the two
-                   utilities are a quiet utility column beside it. Nothing up
-                   here outranks the summary. */
-                <div className="grid gap-x-12 gap-y-5 lg:grid-cols-[minmax(0,1fr)_11rem]">
-                  <div className="min-w-0">
-                    <div className="flex flex-wrap items-baseline gap-x-2.5">
-                      <h2 className="font-ui text-micro font-semibold uppercase tracking-[0.07em] text-ink-2">
-                        {["Today", "Yesterday"].includes(
-                          relativeDayLabel(latestDay.date),
-                        )
-                          ? relativeDayLabel(latestDay.date)
-                          : longDate(latestDay.date)}
-                      </h2>
-                      {["Today", "Yesterday"].includes(
-                        relativeDayLabel(latestDay.date),
-                      ) && (
-                        <span className="font-ui text-micro uppercase tracking-[0.07em] text-ink-3">
-                          {longDate(latestDay.date)}
-                        </span>
-                      )}
-                    </div>
-
-                    {latestDay.summary && (
-                      <p className="mt-2.5 max-w-[56rem] text-head font-normal leading-[1.45] text-ink">
-                        {latestDay.summary}
-                      </p>
-                    )}
-                  </div>
-
-                  <div className="order-last lg:order-none">
-                    {stats && <SignalReadout s={stats} />}
-                    <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 no-print">
-                      <button onClick={copyBrief} className="quiet-action">
-                        {copied ? "Copied" : "Copy brief"}
-                      </button>
-                      {ready && unreadCount > 0 && !isFirstEverVisit && (
-                        <button onClick={markAllRead} className="quiet-action">
-                          Mark {unreadCount} read
-                        </button>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              ) : (
-                <EmptyState
-                  title="Nothing published yet"
-                  body="The morning job has not written a brief. Once it runs, the day's stories land here."
-                />
-              )}
-            </div>
-          </section>
-
-          {/* ---- Board: control rail (filters + companies), story lanes ---- */}
-          <div className="grid grid-cols-1 gap-x-12 gap-y-4 pb-4 pt-7 lg:grid-cols-[14rem_minmax(0,1fr)]">
-            <aside className="lg:sticky lg:top-4 lg:self-start">
-              <div className="flex items-center gap-2 no-print lg:hidden">
-                <button
-                  onClick={() => setSheetOpen(true)}
-                  className="ctl shrink-0"
-                  data-active={active}
-                >
-                  Filters
-                </button>
-                <div className="relative min-w-0 flex-1">
-                  <svg
-                    width="13"
-                    height="13"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    aria-hidden="true"
-                    className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-ink-3"
-                  >
-                    <circle cx="7" cy="7" r="5" stroke="currentColor" strokeWidth="1.5" />
-                    <path d="M11 11L14.5 14.5" stroke="currentColor" strokeWidth="1.5" />
-                  </svg>
-                  <input
-                    value={filters.q}
-                    onChange={(e) => setFilters({ ...filters, q: e.target.value })}
-                    placeholder="Search"
-                    aria-label="Search stories"
-                    className="search-field w-full"
-                  />
-                </div>
-              </div>
-              <div className="no-print hidden lg:block">
+        <div className="mx-auto max-w-[88rem] px-3 pb-4 pt-5 sm:px-6 sm:pt-7">
+          <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[15.5rem_minmax(0,1fr)] xl:grid-cols-[15.5rem_minmax(0,1fr)_17rem] xl:gap-6">
+            {/* ---- Filters pane: stands angled back on the left, swings
+                square when the reader reaches for it. ---- */}
+            <aside className="no-print relative z-20 hidden lg:sticky lg:top-24 lg:block">
+              <div className="pane pane-enter pane-enter-2 depth-left p-5">
                 <FilterControls
                   filters={filters}
                   setFilters={setFilters}
@@ -460,9 +373,11 @@ function TechDigestPage() {
                   topicOptions={options.topics}
                   sourceOptions={options.sources}
                 />
-                <div className="mt-5">
+                {/* Between lg and xl there is no third pane, so the
+                    companies list rides in this one. */}
+                <div className="mt-6 xl:hidden">
                   <CompanyPanel
-                    companies={options.companyCounts.slice(0, 12)}
+                    companies={options.companyCounts.slice(0, 10)}
                     active={filters.companies}
                     onToggle={toggleCompany}
                   />
@@ -480,7 +395,101 @@ function TechDigestPage() {
               />
             </FilterSheet>
 
-            <main className="min-w-0">
+            {/* ---- The forward pane: the brief, then the stories. ---- */}
+            <main className="pane pane-enter depth-forward min-w-0 p-4 sm:p-7">
+              <div className="no-print mb-5 flex items-center gap-2 lg:hidden">
+                <button
+                  onClick={() => setSheetOpen(true)}
+                  className="ctl shrink-0"
+                  data-active={active}
+                >
+                  Filters
+                </button>
+                <div className="relative min-w-0 flex-1">
+                  <svg
+                    width="13"
+                    height="13"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    aria-hidden="true"
+                    className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-3"
+                  >
+                    <circle cx="7" cy="7" r="5" stroke="currentColor" strokeWidth="1.5" />
+                    <path d="M11 11L14.5 14.5" stroke="currentColor" strokeWidth="1.5" />
+                  </svg>
+                  <input
+                    value={filters.q}
+                    onChange={(e) => setFilters({ ...filters, q: e.target.value })}
+                    placeholder="Search"
+                    aria-label="Search stories"
+                    className="search-field w-full"
+                  />
+                </div>
+              </div>
+
+              {/* ---- Brief ----
+                  The day's synthesis is the product, so it leads the
+                  forward pane at the largest reading size on the page. */}
+              <section>
+                {loading && !digest ? (
+                  <div className="animate-pulse">
+                    <div className="h-4 w-48 rounded-full bg-sunk" />
+                    <div className="mt-4 h-5 w-full max-w-3xl rounded-full bg-sunk" />
+                    <div className="mt-2.5 h-5 w-5/6 max-w-2xl rounded-full bg-sunk" />
+                    <div className="mt-2.5 h-5 w-2/3 max-w-xl rounded-full bg-sunk" />
+                  </div>
+                ) : latestDay ? (
+                  <>
+                    <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+                      <h2 className="font-ui text-meta font-semibold text-ink-3">
+                        {["Today", "Yesterday"].includes(
+                          relativeDayLabel(latestDay.date),
+                        ) ? (
+                          <>
+                            <span className="text-ink">
+                              {relativeDayLabel(latestDay.date)}
+                            </span>
+                            <span aria-hidden="true"> · </span>
+                            {longDate(latestDay.date)}
+                          </>
+                        ) : (
+                          longDate(latestDay.date)
+                        )}
+                      </h2>
+                      <div className="no-print flex items-center gap-3">
+                        {ready && unreadCount > 0 && !isFirstEverVisit && (
+                          <button onClick={markAllRead} className="quiet-action">
+                            Mark {unreadCount} read
+                          </button>
+                        )}
+                        <button onClick={copyBrief} className="ctl">
+                          {copied ? "Copied" : "Copy brief"}
+                        </button>
+                      </div>
+                    </div>
+
+                    {latestDay.summary && (
+                      <p className="mt-3 max-w-[60rem] text-[1.1875rem] font-medium leading-[1.5] tracking-[-0.005em] text-ink sm:text-[1.3125rem]">
+                        {latestDay.summary}
+                      </p>
+                    )}
+
+                    {stats && (
+                      <div className="mt-4 xl:hidden">
+                        <SignalInline s={stats} />
+                      </div>
+                    )}
+                  </>
+                ) : (
+                  <EmptyState
+                    title="Nothing published yet"
+                    body="The morning job has not written a brief. Once it runs, the day's stories land here."
+                  />
+                )}
+              </section>
+
+              <div aria-hidden="true" className="my-6 h-px bg-rule sm:my-7" />
+
               <div className="no-print">
                 <ActiveFilterChips
                   filters={filters}
@@ -503,11 +512,11 @@ function TechDigestPage() {
                   onAction={active ? reset : undefined}
                 />
               ) : showBriefs ? (
-                /* The newest brief is already the masthead above, so the list
-                   carries the ones behind it. Together they are the N briefs
-                   the range names. */
+                /* The newest brief is already at the top of this pane, so
+                   the list carries the ones behind it. Together they are the
+                   N briefs the range names. */
                 <section>
-                  <header className="lane-head mb-1">
+                  <header className="lane-head mb-3">
                     <h3 className="label-strong">Earlier briefs</h3>
                   </header>
                   {scopedDays.length > 1 ? (
@@ -517,6 +526,7 @@ function TechDigestPage() {
                       seen={seen}
                       markRead={markRead}
                       ready={ready}
+                      wide={false}
                     />
                   ) : (
                     <EmptyState
@@ -528,11 +538,8 @@ function TechDigestPage() {
               ) : (
                 <>
                   {pageGroups.map(([day, dayItems]) => {
-                    // Priority lanes, translated for a flat paginated list:
-                    // split each day's already importance-sorted items at
-                    // the must-read line rather than re-deriving a topic
-                    // hierarchy that would fight the existing sort and
-                    // pagination. A day with no 5s renders as one lane.
+                    // Priority lanes: split each day's importance-sorted items
+                    // at the must-read line. A day with no 5s is one lane.
                     const lead = dayItems.filter((it) => it.importance >= 5);
                     const rest = dayItems.filter((it) => it.importance < 5);
                     const split = lead.length > 0 && rest.length > 0;
@@ -550,31 +557,29 @@ function TechDigestPage() {
                     );
 
                     return (
-                      <section key={day} className="mb-12 last:mb-0">
+                      <section key={day} className="mb-10 last:mb-0">
                         {filters.range !== "latest" && (
-                          <h3 className="label-strong mb-4 border-b border-rule-2 pb-2">
+                          <h3 className="mb-3 font-display text-lede font-bold tracking-[-0.01em] text-ink">
                             {relativeDayLabel(day)}
                           </h3>
                         )}
                         {split ? (
                           <>
-                            <div className="lane-head mb-3 mt-1">
-                              <span className="chip text-signal">Lead</span>
+                            <div className="lane-head mb-3">
+                              <span className="chip chip-sunrise text-signal">Lead</span>
                             </div>
-                            <ul className="grid gap-x-10 xl:grid-cols-2">
+                            <ul className="rows">
                               {lead.map((it) => row(it, true))}
                             </ul>
-                            <div className="lane-head mb-3 mt-9">
-                              <span className="chip text-ink-3">
-                                Also in the brief
-                              </span>
+                            <div className="lane-head mb-3 mt-8">
+                              <span className="chip text-ink-3">Also in the brief</span>
                             </div>
-                            <ul className="grid gap-x-10 xl:grid-cols-2">
+                            <ul className="rows">
                               {rest.map((it) => row(it, false))}
                             </ul>
                           </>
                         ) : (
-                          <ul className="grid gap-x-10 xl:grid-cols-2">
+                          <ul className="rows">
                             {dayItems.map((it) => row(it, lead.length > 0))}
                           </ul>
                         )}
@@ -596,6 +601,20 @@ function TechDigestPage() {
                 </>
               )}
             </main>
+
+            {/* ---- Signal and companies: angled back on the right. ---- */}
+            <aside className="no-print hidden xl:sticky xl:top-24 xl:block">
+              <div className="pane pane-enter pane-enter-3 depth-right p-5">
+                {stats && <SignalReadout s={stats} />}
+                <div className={stats ? "mt-6" : ""}>
+                  <CompanyPanel
+                    companies={options.companyCounts.slice(0, 10)}
+                    active={filters.companies}
+                    onToggle={toggleCompany}
+                  />
+                </div>
+              </div>
+            </aside>
           </div>
         </div>
       )}
@@ -634,8 +653,8 @@ function TechDigestPage() {
           setPaletteOpen(false);
         }}
         onSelectView={(v) => {
-          setView(v);
           setPaletteOpen(false);
+          changeView(v);
         }}
       />
     </div>
@@ -643,42 +662,61 @@ function TechDigestPage() {
 }
 
 /* ------------------------------------------------------------------ */
-/* Pagination                                                          */
+/* Signal and companies                                                */
 /* ------------------------------------------------------------------ */
 
-/* ------------------------------------------------------------------ */
-/* Companies panel                                                     */
-/* ------------------------------------------------------------------ */
-
-/**
- * The board's third column: who is showing up in the current range, ranked
- * by mentions. A click narrows the story lanes to that company, same as
- * the "Company" field in the control rail — this is a second way in, not a
- * second filter model.
- */
-/* A quiet utility readout beside the brief, not a stat panel under it.
-   Signal red appears only when the day actually has a must-read. */
+/* The day's figures. Signal red appears only when the day actually has a
+   must-read. */
 function SignalReadout({ s }: { s: SignalStats }) {
   const row = (value: string, label: string, accent = false) => (
-    <div className="flex items-baseline justify-between gap-3 border-b border-rule py-1.5 last:border-b-0">
-      <span className="font-ui text-micro uppercase tracking-[0.06em] text-ink-3">{label}</span>
-      <span
-        className={`font-display text-meta font-semibold tabular-nums ${accent ? "text-signal" : "text-ink-2"}`}
+    <div className="flex items-baseline justify-between gap-3 py-2">
+      <dt className="font-ui text-meta font-medium text-ink-3">{label}</dt>
+      <dd
+        className={`font-display text-lede font-bold tabular-nums tracking-[-0.01em] ${accent ? "text-signal" : "text-ink"}`}
       >
         {value}
-      </span>
+      </dd>
     </div>
   );
   return (
-    <div className="border-t border-rule">
-      {row(String(s.todayCount), "stories")}
-      {row(String(s.mustReads), "must read", s.mustReads > 0)}
-      {row(s.todayAvg.toFixed(1), "avg signal")}
-      {s.baselineDays > 0 && row(s.baselineAvg.toFixed(1), `${s.baselineDays}-day avg`)}
+    <div>
+      <p className="label-strong mb-1">Today's signal</p>
+      <dl className="divide-y divide-rule">
+        {row(String(s.todayCount), "Stories")}
+        {row(String(s.mustReads), "Must read", s.mustReads > 0)}
+        {row(s.todayAvg.toFixed(1), "Average importance")}
+        {s.baselineDays > 0 &&
+          row(s.baselineAvg.toFixed(1), `${s.baselineDays}-day average`)}
+      </dl>
     </div>
   );
 }
 
+/* The same figures as one line, for widths without the right pane. */
+function SignalInline({ s }: { s: SignalStats }) {
+  const bit = (value: string, label: string, accent = false) => (
+    <span className="inline-flex items-baseline gap-1.5 rounded-full bg-white/55 px-3 py-1 shadow-[inset_0_0_0_1px_rgb(255_255_255/0.8)]">
+      <span className={`font-display text-meta font-bold tabular-nums ${accent ? "text-signal" : "text-ink"}`}>
+        {value}
+      </span>
+      <span className="font-ui text-micro font-medium text-ink-3">{label}</span>
+    </span>
+  );
+  return (
+    <div className="flex flex-wrap gap-1.5">
+      {bit(String(s.todayCount), "stories")}
+      {bit(String(s.mustReads), "must read", s.mustReads > 0)}
+      {bit(s.todayAvg.toFixed(1), "avg importance")}
+      {s.baselineDays > 0 && bit(s.baselineAvg.toFixed(1), `${s.baselineDays}-day avg`)}
+    </div>
+  );
+}
+
+/**
+ * Who is showing up in the current range, ranked by mentions, with a bar
+ * for relative weight. A click narrows the stories to that company, same as
+ * the Company field: a second way in, not a second filter model.
+ */
 function CompanyPanel({
   companies,
   active,
@@ -689,21 +727,27 @@ function CompanyPanel({
   onToggle: (c: string) => void;
 }) {
   if (companies.length === 0) return null;
+  const max = companies[0]?.[1] || 1;
   return (
     <div className="no-print">
-      <div className="lane-head">
-        <p className="label-strong">Companies in range</p>
-      </div>
-      <ul className="mt-1.5">
+      <p className="label-strong mb-2">Companies in range</p>
+      <ul className="-mx-2 flex flex-col gap-0.5">
         {companies.map(([name, count]) => (
           <li key={name}>
             <button
               onClick={() => onToggle(name)}
               data-active={active.includes(name)}
-              className="flex w-full items-center justify-between gap-2 rounded-[3px] px-2.5 py-1.5 text-left font-ui text-meta font-medium text-ink-2 transition-colors hover:bg-inset data-[active=true]:bg-lane-wash data-[active=true]:text-lane-ink"
+              aria-pressed={active.includes(name)}
+              className="group flex w-full items-center gap-3 rounded-xl px-2 py-1.5 text-left font-ui text-meta font-semibold text-ink-2 transition-[background-color,color,box-shadow] duration-300 hover:bg-white/80 hover:text-ink hover:shadow-[var(--shadow-ctl)] data-[active=true]:bg-lane-wash data-[active=true]:text-lane-ink"
             >
-              <span className="truncate">{name}</span>
-              <span className="data shrink-0">{count}</span>
+              <span className="w-[6.25rem] shrink-0 truncate">{name}</span>
+              <span aria-hidden="true" className="h-1.5 flex-1 overflow-hidden rounded-full bg-sunk">
+                <span
+                  className="block h-full rounded-full bg-lane/70 transition-[width] duration-700 ease-[var(--ease-travel)] group-data-[active=true]:bg-lane"
+                  style={{ width: `${(count / max) * 100}%` }}
+                />
+              </span>
+              <span className="data w-5 shrink-0 text-right">{count}</span>
             </button>
           </li>
         ))}

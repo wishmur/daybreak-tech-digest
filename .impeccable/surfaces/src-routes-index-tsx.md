@@ -7,26 +7,21 @@ related_targets: ["src/components/digest/Analysis.tsx","src/routes/archive.tsx",
 
 ## Scope
 
-Full product, one pass: main digest (`src/routes/index.tsx`), shared Chrome/Filters/Story components, and Companies/Matrix/Trends (`Analysis.tsx`), Archive, How It Works — each adapted to its own task, not a mechanical copy of the digest layout. Operate-led, Read-supporting. Supersedes the rejected "Synoptic Brief" world; DESIGN.md is rewritten at finish from what actually ships.
+Full product, one pass: Brief (`src/routes/index.tsx`), shared Chrome/Filters/Story/Brief/Layout components, Companies/Who appears together/Trends (`Analysis.tsx`), Archive, How it works, command palette, 404/error. Operate-led, Read-supporting. Replaces the Strip Board world; the user called it flat, editorial and sad and asked for depth, shadows, 3D feeling and transitions.
 
 ## Audience, job, constraints
 
-A product manager actively using this tool — scanning, filtering, searching, tracking read state, drilling into companies/topics/trends, repeatedly, alongside their other real software (Linear, Notion, analytics). Preserve all functionality, routes, data behaviour, the Daybreak name, the honest/precise voice, accessibility, and responsive behaviour. No pricing/team/enterprise features.
+A product manager catching up once a day, also read by engineers and hiring managers as a craft piece. Preserve every function, route, filter, URL/localStorage state, keyboard shortcut, read state, honest copy, accessibility and responsive behaviour.
 
 ## Direction contract
 
-THESIS: Stories triage through prioritised, status-coded lanes across the full working canvas — a scan-first product tool, not a branded reading page. Refuses both the old single-column editorial page and the generic badge/card SaaS grid.
-
-OWN-WORLD: Bright near-white ground (#FCFCFA), near-black ink (#14161A), one signal accent reserved for importance/active state (#E8432C), a second functional tone for the secondary lane (#3468C0). Flat colour-field section headers do real grouping work, not hairlines alone. One grotesk family (Hanken Grotesk) at a real weight range for display and UI; JetBrains Mono only for counts/data. Abstracted per steer: no literal aviation material, texture, or iconography — lanes, status tabs, and a compact overview band are the mechanism, kept crisp and product-like.
-
-STORY: The reader sees today's status at a glance in a compact overview band (a few real facts, never a hero), scans a wide lead lane of colour-tabbed priority stories, a secondary lane for the rest, and a companies/momentum panel using the freed width. Filters, search, and range are visually distinct control types, never one repeated button shape.
-
-FIRST VIEWPORT: A slim top bar (wordmark, global nav, live status), the overview band, then the full working board in view together: a control rail, the wide lead lane, and a companies/momentum panel — stories visible immediately, no large branded intro to scroll past.
-
-FORM: The Strip Board, abstracted — priority lanes, status-colour coding, and a compact overview panel as the mechanism. Assigned direction, rank 6 of 7 on the resonance-ordered list, seed key 195d02ae.
-
+THESIS: The brief floats as frosted panes at real depth in a dawn-lit room, and what you focus comes toward you. Refuses the flat editorial page and the dark card-grid SaaS default.
+OWN-WORLD: Sunrise gradient room (#FCE6D6 → #F3DAE6 → #D9DAF5 → #BCD0F5) with slow drifting light blobs; white frosted panes (blur 26px, rim highlight, layered soft blue-grey shadows, 28px radius); ink #0E1220, coral signal only for must-read/active, blue lane for filter-active. Hanken Grotesk throughout, JetBrains Mono for data.
+STORY: The reader sees today's summary in the forward pane, scans lifted story rows, narrows with the recessed filter pane, and checks who is in the news in the angled companies pane.
+FIRST VIEWPORT: Floating glass nav pill; three panes on desktop: filters angled back left, brief + stories forward centre, signal + companies angled back right; pointer parallax shifts depth. Mobile: one forward pane, filters in a glass sheet.
+FORM: Spatial Panes, rank 1 of 7 on my ordered list (user chose it from live previews), seed key 28afc769.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.
 
-## Unresolved decisions
+## Signature interaction and motion
 
-Exact grid composition per non-digest route (Companies/Matrix/Trends already use a system-consistent layout from the prior pass and mainly need the new token/control language; Archive and How It Works keep their own information architecture, restyled into the new world) — resolve during build in favour of what serves each page's actual task.
+Panes arrive from depth on load and on every view switch (view transition: old view recedes and blurs, new view comes forward). Story rows lift toward the reader on hover/focus/j-k. One curve family: cubic-bezier(.2,.9,.2,1) for travel, a fast expo-out settle for lifts. Reduced motion: no parallax, no travel.

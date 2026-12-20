@@ -207,6 +207,7 @@ export function daysInRange(digest: Digest | null, range: RangeKey): Day[] {
   // promise whether or not the job missed a morning; a 7-day window quietly
   // returned less whenever a run was skipped. All time lives on Archive,
   // which already browses every brief with search.
+  if (range === "latest") return sorted.slice(0, 1);
   return sorted.slice(0, range === "7d" ? 7 : 30);
 }
 

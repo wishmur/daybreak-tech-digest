@@ -1,253 +1,335 @@
 ---
 name: Daybreak
-description: An operate-first triage board for daily AI/tech news, not a branded reading page.
+description: A once-a-day AI/tech brief laid out as frosted glass panes floating at real depth in a dawn-lit room.
 colors:
-  paper: "#fcfcfa"
-  inset: "#f2f2ee"
-  sunk: "#e8e8e2"
-  ink: "#14161a"
-  ink-2: "#4a5057"
-  ink-3: "#6b7178"
-  rule: "#e2e2dc"
-  rule-2: "#c7c7bf"
-  signal: "#c22f16"
-  signal-ink: "#a32c15"
-  signal-wash: "#fce9e5"
-  lane: "#2f5fb8"
-  lane-ink: "#234a92"
-  lane-wash: "#e8eefb"
+  signal: "#be3219"
+  signal-ink: "#a32a14"
+  signal-wash: "#ffe3da"
+  sunrise: "#ff5a3c"
+  lane: "#2f4fcf"
+  lane-ink: "#2440ae"
+  lane-wash: "#e2e8ff"
+  ink: "#0e1220"
+  ink-2: "#3a4159"
+  ink-3: "#555d78"
+  paper: "#ffffff"
+  glass: "rgb(255 255 255 / 0.52)"
+  glass-lifted: "rgb(255 255 255 / 0.9)"
+  inset: "rgb(255 255 255 / 0.62)"
+  sunk: "rgb(14 18 32 / 0.08)"
+  rule: "rgb(14 18 32 / 0.09)"
+  rule-2: "rgb(14 18 32 / 0.16)"
+  shadow-tint: "#1e285a"
+  dawn-1: "#fce6d6"
+  dawn-2: "#f3dae6"
+  dawn-3: "#d9daf5"
+  dawn-4: "#bcd0f5"
 typography:
   display:
     fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "2.5rem (text-display, 40px)"
-    fontWeight: 700
-    lineHeight: 1.15
-    letterSpacing: "-0.014em"
-  headline:
-    fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.4375rem (text-head, 23px)"
+    fontSize: "1.875rem"
     fontWeight: 800
-    lineHeight: 1.15
-    letterSpacing: "-0.01em"
+    lineHeight: 1.1
+    letterSpacing: "-0.02em"
+  lede:
+    fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "1.1875rem"
+    fontWeight: 500
+    lineHeight: 1.5
+    letterSpacing: "-0.005em"
   title:
     fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.4375rem–1.875rem (text-head/text-head-lg, 23–30px)"
+    fontSize: "1.0625rem"
     fontWeight: 700
-    lineHeight: 1.16
+    lineHeight: 1.2
+    letterSpacing: "-0.012em"
+  title-lead:
+    fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "1.3125rem"
+    fontWeight: 700
+    lineHeight: 1.2
+    letterSpacing: "-0.012em"
   body:
     fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1rem (text-body, 16px)"
+    fontSize: "1rem"
+    fontWeight: 400
+    lineHeight: 1.55
+  body-compact:
+    fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "0.9375rem"
     fontWeight: 400
     lineHeight: 1.5
   label:
     fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.8125rem (text-meta, 13px)"
+    fontSize: "0.8125rem"
     fontWeight: 500
     letterSpacing: "0.01em"
   label-strong:
     fontFamily: "Hanken Grotesk, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.8125rem (text-meta, 13px)"
+    fontSize: "0.75rem"
     fontWeight: 700
-    letterSpacing: "0.04em"
+    letterSpacing: "0.08em"
   data:
     fontFamily: "JetBrains Mono, ui-monospace, SFMono-Regular, monospace"
-    fontSize: "0.75rem (text-micro, 12px)"
+    fontSize: "0.75rem"
+    fontWeight: 400
+    letterSpacing: "0"
+    fontFeature: "tnum"
 rounded:
-  none: "0px"
-  control: "3px"
-  surface: "4px"
+  hairline: "1px"
+  focus: "6px"
+  seg-item: "10px"
+  ctl: "12px"
+  seg-track: "14px"
+  surface: "16px"
+  row: "18px"
+  pane: "28px"
   pill: "999px"
 spacing:
-  xs: "0.375rem"
-  sm: "0.625rem"
-  md: "1.25rem"
-  lg: "2rem"
+  gutter-sm: "12px"
+  gutter: "24px"
+  pane-pad-sm: "16px"
+  pane-pad: "20px"
+  pane-pad-lg: "28px"
+  column-gap: "20px"
+  column-gap-xl: "24px"
+  container: "88rem"
 components:
-  ctl-default:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink-2}"
-    typography: "{typography.label}"
-    rounded: "{rounded.control}"
-    padding: "0.3125rem 0.625rem"
-  ctl-active:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
-    typography: "{typography.label}"
-    rounded: "{rounded.control}"
-    padding: "0.3125rem 0.625rem"
-  field-default:
+  pane:
+    backgroundColor: "{colors.glass}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.pane}"
+    padding: "20px"
+  story-row:
+    backgroundColor: "transparent"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.row}"
+    padding: "16px"
+  story-row-lifted:
+    backgroundColor: "{colors.glass-lifted}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.row}"
+  button-raised:
     backgroundColor: "{colors.inset}"
     textColor: "{colors.ink-2}"
     typography: "{typography.label}"
-    rounded: "{rounded.control}"
-    padding: "0.3125rem 0.625rem"
+    rounded: "{rounded.ctl}"
+    padding: "7px 14px"
+  button-raised-hover:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+  button-raised-pressed:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.paper}"
+  button-primary:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.paper}"
+    rounded: "{rounded.ctl}"
+    padding: "7px 15px"
+  segmented-track:
+    backgroundColor: "{colors.sunk}"
+    rounded: "{rounded.seg-track}"
+    padding: "4px"
+  segmented-item-active:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.seg-item}"
+    padding: "7px 14px"
+  field:
+    backgroundColor: "{colors.inset}"
+    textColor: "{colors.ink-2}"
+    rounded: "{rounded.ctl}"
+    padding: "9px 14px"
   field-active:
     backgroundColor: "{colors.lane-wash}"
     textColor: "{colors.lane-ink}"
-    typography: "{typography.label}"
-    rounded: "{rounded.control}"
-    padding: "0.3125rem 0.625rem"
-  surface-menu:
-    backgroundColor: "{colors.paper}"
+  list-item-selected:
+    backgroundColor: "{colors.lane-wash}"
+    textColor: "{colors.lane-ink}"
+    rounded: "{rounded.ctl}"
+    padding: "8px 10px"
+  floating-surface:
+    backgroundColor: "{colors.glass-lifted}"
     textColor: "{colors.ink}"
     rounded: "{rounded.surface}"
-    padding: "0.5rem 0.75rem"
+  switch-on:
+    backgroundColor: "{colors.sunrise}"
+    rounded: "{rounded.pill}"
+    width: "44px"
+    height: "26px"
+  chip-must-read:
+    textColor: "{colors.signal}"
+    typography: "{typography.label-strong}"
 ---
 
 # Design System: Daybreak
 
 ## Overview
 
-**Creative North Star: "The Strip Board"**
+**Creative North Star: "Floating Glass"** (internal name: Spatial Panes)
 
-Daybreak triages today's AI/tech news the way an operations board triages anything under active management: priority lanes, status colour, a compact status readout, and a working surface sized to use the room it has — not a page that hides the board behind a masthead. The system is abstracted deliberately per an explicit steer against theatricality: there is no literal aviation texture, iconography, or motif anywhere in the build. What survived the abstraction is the *discipline* underneath the metaphor — a Lead lane and a secondary lane, two functional accent colours reserved for status/priority, a flat colour-field band that does real grouping work, and distinct control chrome per control role — not the metaphor's surface dressing.
+The brief floats as frosted panes at real depth in a dawn-lit room, and whatever the reader focuses comes toward them. Depth is the structure, not decoration: the room is a fixed sunrise gradient with two slow light pools drifting behind; content always sits on white glass panes; panes sit at different distances; and a story row comes off its pane on hover, focus or j/k. The world replaces an earlier flat editorial strip board that was rejected as flat, and it refuses the dark card-grid SaaS default just as firmly.
 
-The palette is bright near-white (`#fcfcfa`), not the grey chart-paper or warm cream this category defaults to — it reads as a tool lit for desk work, not a printed page. Two functional accents carry meaning: signal red for importance/must-read/active-state, and a second blue "lane" tone for the secondary-priority lane and for filter-active chrome. Everything else is ink and structural neutrals. One grotesk family, Hanken Grotesk, carries both display and UI type — a deliberate rejection of the prior build's three-typeface, editorial-versus-UI split — because a tool should read as one voice throughout, not a masthead layered over a UI kit. JetBrains Mono is reserved strictly for data that needs to line up in a column.
+Density stays operational. One forward pane carries the day's synthesis at the largest reading size on the page, then the stories as flush rows separated by hairlines. On a wide screen a filters pane stands angled back on the left and a signal pane on the right; both swing square when hovered or focused. On a phone there is one forward pane, filters move into a glass bottom sheet, and depth arrives with the scroll instead of the pointer.
 
-The board uses the full canvas: a 12-column desktop grid puts a control rail, the story lanes, and a companies-in-range panel in view together, collapsing to one column with a bottom filter sheet on mobile. Structure comes from two devices working together — hairline rules between rows, and flat `.band` colour fields for section headers — rather than either device alone. The system carries one confirmed defect forward rather than concealing it: the TopBar's two-row layout (wordmark+status on row one, full-width nav on row two) exists because a single combined row crushed nav labels to a single letter at mobile widths under real content pressure; it is documented here as the working pattern that fixed a real bug, not retconned as an aesthetic choice.
+Motion is one curve family and one entrance per view change. The room is light, warm at the top and cool at the bottom, chosen for a morning catch-up of a few minutes.
 
 **Key Characteristics:**
-- Bright near-white ground (`#fcfcfa`), near-black ink, two functional accents (signal red, lane blue), each reserved for one job
-- One grotesk voice (Hanken Grotesk) for display and UI; JetBrains Mono reserved for tabular data only
-- A full-width, real multi-column desktop board (control rail | story lanes | companies panel) instead of a centered reading column
-- Distinct control chrome per role — press-button, segmented control, filled dropdown field, toggle switch, search field — never one button shape standing in for five behaviors
-- Flat colour-field `.band` headers plus hairline rules as the two structural devices, replacing colored-border-left cards
-- Small filled-square `.chip` markers (never a colored left-border) mark lane and status meaning
+- A fixed four-stop sunrise room; nothing ever sits on the bare room except the footer line.
+- White frosted panes (26px blur, bright rim, long soft blue-grey cast shadow, 28px corners).
+- Rows flush in the pane at rest; lifted glass strips only on hover, focus, j/k or open.
+- Side panes tilt back 6deg at 64rem and wider; pointer parallax for fine pointers only.
+- Hanken Grotesk for every word; JetBrains Mono only for counts, dates and times.
+- Coral means must-read or urgency. Nothing else.
 
 ## Colors
 
-A bright, near-white board with two reserved functional accents and no decorative color.
+A cool ink-on-white-glass palette in a warm-to-cool dawn room, with one coral voice for urgency and one blue lane for selection.
 
 ### Primary
-- **Signal** (`#c22f16`, ~5.3:1 on paper, AA): Importance-5 / "must-read" marking, the "Lead" lane chip, the active state of the `.toggle` switch, the focus ring, and text selection. Reused in charts as the sole warm series/point for the importance signal. Nothing else wears this color.
-- **Signal Ink** (`#a32c15`): Deepened signal red for the one status-bar warning line ("No new brief for N days...").
-- **Signal Wash** (`#fce9e5`): Pale signal tint, used only for `::selection`.
+- **Signal Coral** (signal): the must-read voice in text: the "Must read" chip label, the lead group label, the must-read count in the signal pane, the fill of a five-of-five importance meter. Holds at least 4.5:1 on the warmest glass.
+- **Signal Coral, deep** (signal-ink): urgency text that must read as a warning, such as the stale or lagging-data notice in the top bar.
+- **Sunrise** (sunrise): the same coral at full brightness for non-text marks only: the dot before a must-read chip, the dot on the stale notice, the on-state of the high-signal switch, the input caret.
+- **Signal Wash** (signal-wash): text selection highlight only.
 
 ### Secondary
-- **Lane** (`#2f5fb8`, ~5.4:1 on paper, AA): The secondary-priority lane's "Also in the brief" chip, the active/filled state of `.field` dropdowns, active-filter chip fill, and the checkbox accent inside open multi-select menus. Marks "developing, filtered-on" status the way Signal marks "must-read, active" status — a second, distinct semantic role, not a lighter version of Signal.
-- **Lane Ink** (`#234a92`): Deepened lane blue for active-filter chip text and the company-panel active state.
-- **Lane Wash** (`#e8eefb`): Pale lane tint, the fill behind active dropdown fields, active-filter chips, and the selected row in the companies panel.
+- **Lane Blue** (lane): the keyboard focus outline and the filled company bars in the signal pane.
+- **Lane Ink** (lane-ink) on **Lane Wash** (lane-wash): the selected state of list choices and dropdown fields: a chosen company, an active filter field, a removable filter chip, the highlighted command palette row. Its border variant is lane at 45% alpha; the search focus ring is lane at 14% alpha.
 
 ### Neutral
-- **Paper** (`#fcfcfa`): Page background. Bright near-white, not grey and not cream.
-- **Inset** (`#f2f2ee`): Hover surface for rows/controls, `.band` section-header fill, filled-field resting background, loading skeleton blocks.
-- **Sunk** (`#e8e8e2`): Deepest neutral step; unfilled importance-meter segments, hover state of filled fields, loading skeletons.
-- **Ink** (`#14161a`, ~17.7:1 on paper): Primary text, headline color, active-control fill/text, chart single-series default.
-- **Ink-2** (`#4a5057`, ~7.7:1 on paper, AAA body): Body copy, control default text, metadata company name, chart tooltip labels.
-- **Ink-3** (`#6b7178`, ~4.9:1 on paper, AA floor): Labels, meta text, inactive nav, placeholder text, chart axis ticks. The contrast floor for text — never `rule-2`.
-- **Rule** (`#e2e2dc`): Primary hairline divider between story rows, sections, status-bar/nav borders, tag separators, chart gridlines.
-- **Rule-2** (`#c7c7bf`): Stronger hairline for control borders (`.ctl`, `.seg`), the mobile filter-sheet edge. Border use only, never text.
+- **Night Ink** (ink): headlines, body, the brief, the pressed state of a raised button, the primary button fill.
+- **Slate Ink** (ink-2): secondary text, control labels, lead summaries.
+- **Mist Ink** (ink-3): labels, metadata, read headlines, placeholders. Checked at 4.9:1 or better on every glass tint the room produces.
+- **Paper** (paper): text on ink fills, the raised segment, the fully lifted control.
+- **Glass** (glass), **Lifted Glass** (glass-lifted), **Inset** (inset): pane body, lifted row and floating surfaces, and control wells respectively.
+- **Sunk** (sunk): unfilled meter bars, recessed segment tracks, skeleton blocks.
+- **Rule** (rule) and **Rule Strong** (rule-2): hairlines between rows and inside panes; the footer top border and underline decorations.
+- **Shadow Tint** (shadow-tint): the blue-grey every cast shadow is mixed from; never used as a fill.
+- **Dawn 1 to 4** (dawn-1 to dawn-4): the room gradient at 165deg, peach to rose to lavender to sky. Room only; never a pane or control fill.
 
 ### Named Rules
-**The Two-Signal Rule.** Signal red and Lane blue each carry exactly one status meaning — importance/must-read/active-state for Signal, secondary-priority/filter-active for Lane — and never swap jobs or double as decoration. A third accent, or either color appearing outside these roles, dilutes the coding a status board depends on.
+**The Coral Means Now Rule.** Signal and sunrise mark must-read stories and urgency (stale data, a lagging job, the high-signal filter that is literally "only urgent"). They are never a routine active, selected or hover state.
 
-**The Chip-Not-Border Rule.** Lane and status meaning is marked with a small filled-square `.chip` marker plus label, never a colored left-border on a row or card. A colored-border-left device is the one thing this system explicitly does not use to encode priority.
+**The Three Active States Rule.** Active is shown by material, not by colour: a raised white segment for the current section or mode; lane-wash with lane-ink for a selected choice in a list or field; an ink fill for a pressed raised button (current page, mobile filter toggle with filters applied).
+
+**The Room Is Not a Surface Rule.** The dawn colours belong to the room behind the glass. Content always sits on a pane or a floating surface.
 
 ## Typography
 
-**Display Font:** Hanken Grotesk (with ui-sans-serif, system-ui, sans-serif)
-**Body Font:** Hanken Grotesk (with ui-sans-serif, system-ui, sans-serif)
-**Label/Mono Font:** JetBrains Mono (with ui-monospace, SFMono-Regular, monospace)
+**Display Font:** Hanken Grotesk (with ui-sans-serif, system-ui)
+**Body Font:** Hanken Grotesk
+**Label/Mono Font:** JetBrains Mono (with ui-monospace, SFMono-Regular), data only
 
-**Character:** One grotesk family across every role — display, headline, body, and label all resolve to Hanken Grotesk at different weights and sizes, so the product reads as a single, consistent tool voice rather than an editorial face layered over a UI kit. JetBrains Mono is held back strictly for real tabular data: counts, timestamps, source lines, chart axis ticks — never decoration and never a second "brand" face.
+**Character:** One warm, slightly condensed grotesk carries the whole voice from page titles to control labels, tightened with negative tracking as it grows; mono appears only where a number needs to line up.
 
 ### Hierarchy
-- **Display** (700, `text-display`/40px, line-height 1.15, `-0.014em`): Reserved for the largest headings the base stylesheet defines (h1–h4 share this family/weight/tracking rule); in practice the wordmark and overview-band day heading sit at `text-head` (23px), not the full display size — there is no oversized hero treatment in this build.
-- **Headline** (800, `text-head`/23px, `-0.01em`): The overview-band day heading ("Today"/date) and the TopBar wordmark.
-- **Title / Lead story** (700, `text-head-lg`/30px, line-height 1.16): Headline of a Lead-lane (importance ≥5) story row.
-- **Title / Standard story** (700, `text-head`/23px, line-height 1.16): Headline of a secondary-lane story row; also empty-state and dialog headings.
-- **Body** (400, `text-body`/16px, line-height 1.5, `measure` cap 68ch): Story summaries and running prose.
-- **Label** (500, `text-meta`/13px, `0.01em` tracking): Control text, metadata (company/topic/momentum), dropdown field labels.
-- **Label Strong** (700, `text-meta`/13px, `0.04em` tracking, uppercase): Section headers inside `.band` fills ("Lead," "Also in the brief," "Companies in range," "Range," "Narrow," "Strongest pairs").
-- **Data** (400, `text-micro`/12px, tabular nums, mono): Source, dates, tag chips, story counts, timestamps, chart axis ticks — anything meant to line up in a column. This is the type-scale floor; nothing ships smaller.
+- **Display** (800, 30px, 1.1, -0.02em): page titles on Companies, Who appears together, Trends and Archive. The 40px display step exists in the scale but is used once; the product never shouts above 30px.
+- **Lede** (500, 19px on phones to 21px from 40rem, 1.5): the day's brief, the largest reading text on the page, max 60rem.
+- **Title** (700, 17px, 1.2): story headlines. **Title, lead** (700, 21px): headlines in a day's lead group, the only difference between lead and ordinary rows.
+- **Body** (400, 16px, 1.55): lead-row summaries and explanatory copy, capped at 68ch where it runs long. **Body, compact** (400, 15px, 1.5): the summary in every ordinary story row.
+- **Label** (500, 13px, 0.01em): metadata, sources, tags, control text (600 on controls).
+- **Label Strong** (700, 12px, 0.08em, uppercase): the name of a pane group (Range, Narrow, Today's signal, Companies in range). Chips use the same face at 0.06em.
+- **Data** (JetBrains Mono, 12px, tabular): dates, times, counts, pagination ranges.
 
 ### Named Rules
-**The One Voice Rule.** Display and UI type are the same family (Hanken Grotesk) at different weights, not two typefaces standing in for "editorial" versus "product." A new surface should never reach for a second display face.
+**The One Voice Rule.** Hanken Grotesk is the voice. JetBrains Mono is only for counts, dates and times; never for labels, headings or decoration.
 
-**The Real-Jump Rule.** Type-scale steps differ by meaningful amounts (12/13/16/19/23/30/40px), never a near-invisible 1–2px increment.
+**The Label Is the Heading Rule.** An uppercase label names a group in place of a heading. It never sits above a heading as a kicker.
 
 ## Layout
 
-A full-width working board, not a centered reading column: the frame is `max-w-[100rem]` with `px-5`/`sm:px-8` gutters across the digest, Companies, Matrix, Trends, and Archive views — only How It Works keeps a narrower `max-w-[65rem]` reading column, because its job is long-form reading rather than board-scanning.
+A centered frame of 88rem with 12px gutters on phones and 24px from 40rem, shared by the top bar, every view and the footer so content edges never shift between views. The top bar is a sticky glass pill inset 12 to 16px from the viewport top.
 
-The digest view is a 12-column desktop grid below the overview band: a control rail (`lg:col-span-3 xl:col-span-2`), the story lanes (`lg:col-span-6 xl:col-span-7`), and a companies-in-range panel (`lg:col-span-3`), all visible together at `lg` and above. Below `lg` this collapses to a single column: the control rail becomes a "Filters" trigger plus inline search, opening a bottom `FilterSheet` that stacks controls vertically and locks body scroll while open; the companies panel drops entirely rather than being squeezed into the flow.
+The Brief is a pane grid: one column below 64rem; filters pane (15.5rem) plus forward pane from 64rem; filters, forward pane and a 17rem signal pane from 80rem. Column gap is 20px, 24px at 80rem. Analysis views reuse the same 15.5rem left pane beside a forward pane. Side panes pad 20px; forward panes pad 16px on phones and 28px from 40rem.
 
-The overview band that opens the page is a compact status readout — a day heading, one summary line, a signal-stats sentence, and two page actions — never a hero. Below it, stories group by pipeline day; a day containing at least one importance-5 story splits into two `.band`-headed lanes ("Lead" and "Also in the brief"); a day with no 5s renders as one flat lane. Pagination holds 12 items per page without breaking a day group mid-list.
+Rows bleed 12px (16px from 40rem) past the pane's text edge so a lifted row's glass extends beyond the text it holds, and hairlines are inset to the text edge.
 
-The TopBar is two compact rows rather than one combined row or a stacked three-section masthead: row one holds the wordmark and live status (last-run time, archived count, "How it works" link) with room to breathe; row two is section nav at full width. This split exists because a single-row layout crushed nav labels under mobile width pressure — the working pattern to carry forward, not a stacked-masthead aesthetic choice.
-
-The filter rail groups controls by role in a fixed vertical order — Range (segmented control), Narrow (stacked dropdown fields for company/topic/source/tag), a High-signal toggle, then Search — never one undifferentiated run of identical buttons. The Matrix (co-occurrence) view puts a "Strongest pairs" ranked list beside the matrix table on wide screens (`lg:flex-row`), using the freed board width rather than stranding the list mobile-only and leaving the matrix isolated in empty space on desktop.
+Below 64rem filters move into a bottom sheet: a floating surface 8px from the screen edges, 28px corners, at most 85% of the dynamic viewport. The section nav drops to its own scrolling row inside the top bar.
 
 ## Elevation & Depth
 
-Flat by default. Structure comes from two devices working together — hairline `rule` dividers between rows/sections, and flat `.band` colour-field fills for section headers — not shadows or cards. The one shadow in the system is a tight, tinted shadow reserved for genuinely floating surfaces: dropdown/multi-select popovers and chart tooltips (`.surface`), paired with a `rule-2` border.
+Depth is the structure. Every shadow is stacked and offset downward, tinted from shadow-tint, with a 1px inner white rim on top so each piece of glass catches light at its upper edge. There are no zero-offset glows and no coloured halos. Panes add a 26px backdrop blur with 1.6 saturation; floating surfaces use 24px.
+
+Spatial depth: at 64rem and wider (every pointer type), the left pane tilts back with rotateY(6deg) from its right edge and the right pane with rotateY(-6deg) from its left edge, both under 1600px perspective; hovering or focusing inside either swings it square over 700ms. With a fine pointer, the pointer writes --px and --py (-1 to 1) once per frame and side panes drift up to 8px against it while the forward pane drifts up to 6px with it.
 
 ### Shadow Vocabulary
-- **Menu surface** (`box-shadow: 0 6px 16px -8px rgb(20 22 26 / 0.24)`): Dropdown/multi-select popovers (`MultiSelect`) and Recharts tooltips. Paired with a `rule-2` border and 4px radius.
+- **Pane** (`inset 0 1px 0 rgb(255 255 255 / 0.95), 0 1px 2px rgb(30 40 90 / 0.06), 0 12px 24px -12px rgb(30 40 90 / 0.16), 0 40px 80px -32px rgb(30 40 90 / 0.34)`): every pane at rest.
+- **Lift** (`inset 0 1px 0 rgb(255 255 255 / 1), 0 2px 4px rgb(30 40 90 / 0.06), 0 22px 40px -18px rgb(30 40 90 / 0.42)`): a lifted row, a hovered raised button.
+- **Float** (`inset 0 1px 0 rgb(255 255 255 / 1), 0 4px 10px -2px rgb(30 40 90 / 0.1), 0 30px 60px -20px rgb(30 40 90 / 0.45)`): menus, tooltips, the command palette, the filter sheet.
+- **Control** (`inset 0 1px 0 rgb(255 255 255 / 0.9), 0 1px 2px rgb(30 40 90 / 0.08), 0 6px 14px -8px rgb(30 40 90 / 0.3)`): raised buttons at rest, hovered fields and list items, kbd keys.
+- **Segment** (`0 1px 2px rgb(30 40 90 / 0.1), 0 6px 16px -8px rgb(30 40 90 / 0.45)`): the raised choice in a segmented control.
+- **Ink button** (`0 1px 2px rgb(14 18 32 / 0.2), 0 10px 20px -10px rgb(14 18 32 / 0.55)`): the primary ink button only.
+
+### Motion
+- **Travel** (cubic-bezier(.2,.9,.2,1)): pane arrival, tilt, colour and shadow changes, sheet and fade-ins. Settles without overshoot.
+- **Lift** (cubic-bezier(.16,1,.3,1)): row and button lifts, the switch thumb, popovers. Fast expo-out, like something light picked off a table.
+- **Pane arrival** (900ms travel): from 28px down, 96.5% scale, 8px blur, transparent, to in place; staggered 0, 90 and 180ms. Fill backwards only, so no pane keeps a filter that would trap its menus.
+- **Row lift** (500ms lift): translateZ(22px) and up 4px under 900px perspective; 120ms press back to 8px.
+- **Row rise on phones**: below 64rem, where supported, each row rises from 28px, 96% scale and 35% opacity as it scrolls into view.
 
 ### Named Rules
-**The Flat-By-Default Rule.** Story rows, the overview band, and the control rail carry zero shadow. Only a surface that overlaps content it floats above — a popover or tooltip — earns the one shadow token.
+**The One Entrance Rule.** A view change has one entrance. The old view fades out over 220ms; the new root does not animate; the panes arrive. Never stack a root zoom on top of pane arrival.
+
+**The Lift Is Earned Rule.** Rows lie flush in their pane with hairlines between them and come off the pane only on hover, focus-visible, j/k selection, or while their detail is open.
+
+**The Tilt Is Wide, the Parallax Is Fine Rule.** Side-pane tilt applies to every pointer at 64rem and wider; parallax needs a fine pointer. Under reduced motion there is no tilt, no parallax, no travel, and view transitions are skipped.
 
 ## Shapes
 
-Mostly square with small, consistent softening at the control layer: buttons, fields, and menu surfaces carry a 3–4px radius (`rounded-control`/`rounded-surface`) rather than either sharp rectangles or rounded pills — the one exception is the `.toggle` switch, which is a true pill (999px) because it is a binary physical affordance, not a press-button. Borders are 1px hairlines in `rule` or `rule-2`. The chip/lane marker is a small filled square (2px radius), never a circular dot or a colored border-left. The co-occurrence matrix encodes density as ink opacity on square cells rather than a hue ramp — "one colour, varying presence," consistent with the two-signal discipline elsewhere.
+Soft, concentric rounding: the larger and further back a piece of glass, the rounder its corners. Panes are 28px, lifted rows 18px, floating surfaces 16px, segment tracks 14px, controls and list items 12px, segment choices 10px, the focus outline 6px. Meter segments are 1px-rounded upright bars; dots, the switch, the round arrow button and skeleton bars are full pills. Borders are 1px white at 72 to 95% alpha on glass, never a dark outline. The top bar and command palette use slightly smaller pane radii so their corners stay concentric with their padding.
 
 ## Components
 
-### Buttons / Controls
-Four distinct control types share the board, deliberately not one shape standing in for every role:
-- **`.ctl` (press-button):** Flat paper background, `rule-2` border, 3px radius. Default: `ink-2` text. Hover: border to `ink-3`, text to `ink`. Active (`data-active="true"`): filled `ink` background, `paper` text. Disabled: 40% opacity, `not-allowed` cursor. Used for filters trigger, pagination, "Copy brief," "mark all read," dialog actions.
-- **`.seg` / `.seg-grid` (segmented control):** A single connected strip (or, on a narrow rail, a 2-column grid — `.seg-grid` — so a 4-way choice doesn't wrap its own labels mid-word) for closed, mutually-exclusive choices like date range. Active segment: filled `ink` background, `paper` text.
-- **`.field` (filled dropdown):** Recessed `inset` background, no border at rest, 3px radius — reads as "choose from a list," distinct from a press-button. Active (has a selection): `lane-wash` fill, `lane` border, `lane-ink` text.
-- **`.toggle` (switch):** A true pill affordance (2rem × 1.125rem track, sliding thumb), not a button with two label states. Active: `signal` fill.
+### Buttons
+Raised glass that rises on hover and settles on press.
+- **Shape:** gently curved (12px).
+- **Raised:** inset glass fill, white rim, control shadow, 13px semibold slate label, 7px by 14px padding. Hover goes to paper, lifts 1px, takes the lift shadow; press scales to 98%.
+- **Pressed / current:** ink fill with paper text (current page number, Filters toggle with filters applied, chosen company chip on phones).
+- **Primary:** ink fill, paper text, bold, ink shadow; used for the single closing action (Done on the filter sheet, 404 and error recovery).
+- **Quiet action:** 12px semibold mist text that underlines on hover, for low-stakes actions such as mark all read.
+- **Disabled:** 45% opacity, no shadow.
+
+### Segmented control
+A recess with the choice raised out of it: sunk track (14px, 4px padding, faint inner shadow), transparent items (10px) that take a half-white wash on hover, and a paper-white raised item with the segment shadow for the current one. Used for section nav, range, sort and mode. A stacked variant serves the narrow filters rail so labels never wrap mid-word.
 
 ### Chips
-- **Lane/status chip (`.chip`):** A small filled 2px-radius square swatch in `currentColor` plus an uppercase 12px label — "Lead" (signal), "Also in the brief" (lane), "Must read." Never a colored left-border on the row it marks.
-- **Active-filter chip:** Built on `.field` chrome (`lane-wash` background, `lane-ink` text) with a trailing drawn-SVG "×" (8×8px, `currentColor`, two 1.5px strokes) — no unicode glyph.
+- **Status chip:** a 7px round dot in currentColor plus a 12px bold uppercase label. The must-read chip pairs a sunrise dot with signal text.
+- **Filter chip:** a lane-wash field holding the active filter's name and a close mark; clicking removes it.
 
 ### Cards / Containers
-No cards. Story rows are `<li>` items full-bleed within their column, separated by a bottom `rule` hairline, with hover/focus shown as an `inset` background wash. The one boxed container is the empty state (`border-rule`, `inset` background, 3px radius, centered text).
+- **Pane:** the one container. 28px corners, glass fill, 26px blur, white rim border, pane shadow. Never nested inside another pane.
+- **Floating surface:** denser glass (90% white, 24px blur, float shadow, 16px corners) for menus, tooltips, the command palette and the filter sheet. Pops in over 320ms from 96% scale and 4px up.
 
 ### Inputs / Fields
-- **`.search-field`:** Recessed `inset` background, icon-prefixed (13px SVG magnifier), no border at rest; focus moves to `paper` background with a `rule-2` border.
-- **`MultiSelect` dropdown:** `.field` trigger opens a `.surface` listbox (checkbox rows, `lane`-accented checkboxes, `inset` hover).
-- **Focus:** The global focus-visible ring — 2px solid `signal` outline, 2px offset, 2px corner radius — applies to every interactive control regardless of its resting shape.
+- **Dropdown field:** a frosted well (inset fill, white rim, 12px). Hover brightens and takes the control shadow; a chosen value tints it lane-wash with lane-ink text and a lane border.
+- **Search field:** a frosted well with a faint inner shadow and a leading 13px search mark. Focus turns it paper, with a lane border and a 3px lane ring at 14%.
+- **Switch:** a 44 by 26px pill, sunk when off, sunrise when on, its white thumb springing across over 420ms.
 
-### Navigation (TopBar)
-Two compact rows: row one is wordmark + live status (never contending with nav for width); row two is a horizontally-scrolling strip of section tabs ("Brief," "Companies," "Who appears together," "Trends," "Archive") with pill-style active state (filled `ink` background, `paper` text via the shared `tabOn`/`tabOff` classes) rather than an underline indicator. This two-row split is a fix for a real mobile bug — nav text was crushed to single letters when squeezed into one row with the wordmark and status — and is the pattern to reuse for any future top-level nav, not a stacked-masthead throwback.
+### Navigation
+A floating glass pill holding the wordmark (21px extrabold Hanken Grotesk), the section segmented control and quiet status labels (last run, archive size) that appear as width allows. Below 64rem the nav takes its own scrolling row inside the pill. A stale or lagging data notice appears as a hairline-separated line under it: sunrise dot, signal-ink text.
 
-### Story Row (signature component)
-Importance meter (five ascending bars, 5–13px tall) leads the row, followed by a "Must read" `.chip` only at importance 5, then metadata (`company` bold, `topic`, momentum text) in `.label` style. The headline follows at `text-head` (or `text-head-lg` in the Lead lane) with a signal-colored underline on hover. A footer line separates provenance (source, optional date) from subject tags with a 1px vertical rule divider rather than punctuation, avoiding stranded interpuncts at line-wrap. Read stories dim to `ink-3` and append a "read" marker after the same rule divider.
+### Story row (signature)
+A flush row inside the forward pane: importance meter (five upright bars, the filled ones ink-3, ink-2 at three or more, signal at five), optional must-read chip, company and momentum labels; then the headline; then the summary; then source, date in mono and tags split by a short vertical hairline. On a phone the meta line stays on one line and fades out at its right edge. Read rows drop their headline to mist ink and gain a "read" label. On hover, focus or j/k the row lifts into a glass strip.
 
-### Importance Meter (signature component)
-Five vertical bars of increasing height (5–13px), filled left-to-right: `ink-3` for 1–2, `ink` for 3–4, `signal` only at exactly 5. The sole encoding of importance — reused verbatim on the Companies view's "Avg importance" stat.
-
-### Board Panels (signature component)
-`.band` (flat `inset`-colored fill, 3px radius) headers group content sections without a bordered box — "Lead"/"Also in the brief" lane headers, "Companies in range," "Strongest pairs." This is the filter bar's and the companies panel's shared structural language: group by flat colour field, not by boxing each cluster.
-
-### Charts (Companies / Matrix / Trends)
-Recharts-based area, line, and bar charts drawing from the same token set as the rest of the board. Gridlines/axis lines are `rule`; axis ticks are 12px JetBrains Mono in `ink-3`; a single series defaults to `ink`; the importance-signal line/point is always `signal`; a multi-series chart adds a short, restrained run of additional tones after ink and signal (`lane`, then muted green/tan/grey — no rainbow, no violet, no cyan). Tooltips reuse the `.surface` menu treatment. **The SVG fills can't reliably read CSS custom properties across the export/print path, so `Analysis.tsx` hardcodes `INK`/`INK_2`/`INK_3`/`RULE`/`SIGNAL`/`LANE`/`SERIES` constants mirroring `--color-*` by hand near the top of the file — this hand-sync is a real, documented system rule, not a one-off shortcut, and any future token change must update both places.** The co-occurrence matrix encodes density by `ink` opacity on square cells rather than a hue ramp, with the selected pair outlined in `signal`; on wide screens a "Strongest pairs" ranked list sits beside the matrix (`.band`-headed), using the board's freed width rather than leaving the matrix isolated in empty space.
+### Signal pane
+"Today's signal" figures as label and value pairs divided by hairlines (the must-read count in signal), then "Companies in range" as selectable rows with a lane bar on a sunk track and a mono count; selecting one turns the row lane-wash. Below 80rem the same figures collapse to a single row of small glass pills inside the forward pane.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** reserve `signal` red for importance-5/must-read/active-state only, and `lane` blue for secondary-lane/filter-active state only — each accent keeps exactly one job.
-- **Do** mark lane/status meaning with a small filled-square `.chip` plus label, never a colored left-border on a row or card.
-- **Do** give each control role its own chrome — press-button (`.ctl`), segmented control (`.seg`/`.seg-grid`), filled dropdown field (`.field`), toggle switch (`.toggle`), search field — instead of reusing one button shape for every interaction.
-- **Do** group sections with a flat `.band` colour field or a `rule` hairline, not a bordered/shadowed card.
-- **Do** let a board surface use the full `max-w-[100rem]` frame; reserve the narrower `max-w-[65rem]` reading column for long-form pages like How It Works.
-- **Do** keep the TopBar's two-row split (identity+status / full-width nav) on any new top-level nav — it fixed a real mobile label-crushing bug, not a stylistic preference.
-- **Do** hand-sync any hardcoded chart color/font constant (`Analysis.tsx`'s `INK`/`SIGNAL`/`LANE`/`SERIES`) with `--color-*` whenever a token changes; SVG chart fills cannot read CSS custom properties reliably across export/print.
-- **Do** draw interface icons (remove, chevron, search) as inline SVG using `currentColor`; never set an icon as a unicode text glyph.
+- **Do** put every piece of content on a pane or floating surface; the dawn room stays behind glass.
+- **Do** use signal and sunrise only for must-read stories and urgency, and show routine active states with a raised white segment, lane-wash, or an ink-filled pressed button.
+- **Do** keep rows flush with hairlines at rest and lift them (translateZ 22px, up 4px, lift shadow) only on hover, focus-visible, j/k or open.
+- **Do** tint every shadow from shadow-tint, stack it, offset it downward, and top it with a 1px white inner rim.
+- **Do** run view changes through one entrance: old root fades out over 220ms, panes arrive from depth.
+- **Do** tilt side panes at 64rem and wider for every pointer, and reserve parallax for fine pointers.
+- **Do** set counts, dates and times in JetBrains Mono with tabular figures, and everything else in Hanken Grotesk.
 
 ### Don't:
-- **Don't** introduce a colored left-border on a card or row to encode status or priority — that device was explicitly replaced by the `.chip` filled-square marker.
-- **Don't** add literal aviation texture, iconography, or theming (strip-board graphics, radar/runway motifs, ATC-styled labels) anywhere in the interface — the metaphor was deliberately abstracted away per an explicit steer against theatricality; the shipped discipline is priority lanes and status colour, not decoration referencing the source metaphor.
-- **Don't** reach for a second display typeface. Hanken Grotesk carries both display and UI roles; JetBrains Mono is for tabular data only.
-- **Don't** use `rule-2` for text; it is border-only by design. Use `ink-3` as the contrast floor for text.
-- **Don't** add a third functional accent color, or let `signal`/`lane` double as decoration or a general brand color.
-- **Don't** collapse the desktop board back into a single centered reading column outside How It Works; the 12-column control-rail/lanes/panel grid is the system's spatial model for board-type views.
-
-## Not canonized
-
-The TopBar's pill-style active nav-tab treatment (filled `ink`/`paper`, no underline) is recorded as observed component behavior above, but is not elevated to a named system rule — it is one workable choice among the control vocabulary, not a doctrine future nav components must repeat exactly. No kicker/eyebrow, hard-offset shadow, glyph icon, or system-display-face pattern was found in this build to flag as a craft-floor defect; the system's own devices (chips, bands, hairlines) are the ones actually shipped and are canonized as such.
+- **Don't** use coral for a selected tab, a current page, a chosen filter or a hover.
+- **Don't** set labels, headings or decorative text in mono.
+- **Don't** place an uppercase eyebrow or kicker above a heading; a group label replaces the heading, it never introduces one.
+- **Don't** use zero-offset glows, coloured halos or hard offset shadows; depth comes from soft, downward, blue-grey casts.
+- **Don't** stack a root zoom or cross-fade on top of pane arrival, and don't leave a forwards-filled filter on a pane.
+- **Don't** nest a pane inside a pane or fill a control with a dawn colour.
+- **Don't** animate tilt, parallax, travel or row rise under reduced motion.

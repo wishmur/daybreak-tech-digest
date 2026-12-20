@@ -73,9 +73,17 @@ function useDismissable(open: boolean, close: () => void) {
   return wrap;
 }
 
-function Chevron() {
+function Chevron({ open = false }: { open?: boolean }) {
   return (
-    <svg width="9" height="9" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+    <svg
+      width="10"
+      height="10"
+      viewBox="0 0 12 12"
+      fill="none"
+      aria-hidden="true"
+      className="shrink-0 transition-transform duration-300"
+      style={{ transform: open ? "rotate(180deg)" : "none" }}
+    >
       <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" strokeWidth="1.5" />
     </svg>
   );
@@ -89,7 +97,7 @@ function SearchIcon() {
       viewBox="0 0 16 16"
       fill="none"
       aria-hidden="true"
-      className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-ink-3"
+      className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-3"
     >
       <circle cx="7" cy="7" r="5" stroke="currentColor" strokeWidth="1.5" />
       <path d="M11 11L14.5 14.5" stroke="currentColor" strokeWidth="1.5" />
@@ -130,12 +138,12 @@ function MultiSelect({
             <span className="ml-1.5 font-data text-micro">{value.length}</span>
           )}
         </span>
-        <Chevron />
+        <Chevron open={open} />
       </button>
       {open && (
         <div
           role="listbox"
-          className="surface absolute left-0 z-30 mt-1 max-h-72 w-64 max-w-[85vw] overflow-y-auto p-1"
+          className="surface pop-in absolute left-0 z-30 mt-2 max-h-72 w-64 max-w-[85vw] overflow-y-auto p-1.5"
         >
           {options.length === 0 ? (
             <p className="label px-2 py-2">Nothing to filter yet.</p>
@@ -143,7 +151,7 @@ function MultiSelect({
             options.map((o) => (
               <label
                 key={o}
-                className="flex cursor-pointer items-center gap-2.5 px-2 py-1.5 text-meta hover:bg-inset"
+                className="flex cursor-pointer items-center gap-2.5 rounded-lg px-2.5 py-2 text-meta font-medium text-ink-2 transition-colors hover:bg-lane-wash/60 hover:text-ink"
               >
                 <input
                   type="checkbox"
@@ -187,9 +195,9 @@ export function FilterControls({
   const set = (patch: Partial<Filters>) => setFilters({ ...filters, ...patch });
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-5">
       <div>
-        <p className="label-strong mb-1.5">Range</p>
+        <p className="label-strong mb-2">Range</p>
         <div className="seg-grid w-full">
           {(Object.keys(RANGE_LABELS) as RangeKey[]).map((r) => (
             <button
@@ -204,7 +212,7 @@ export function FilterControls({
       </div>
 
       <div>
-        <p className="label-strong mb-1.5">Narrow</p>
+        <p className="label-strong mb-2">Narrow</p>
         <div className="flex flex-col gap-1.5">
           <MultiSelect
             label="Company"
@@ -233,7 +241,7 @@ export function FilterControls({
         </div>
       </div>
 
-      <label className="flex cursor-pointer items-center justify-between gap-3 py-0.5">
+      <label className="flex cursor-pointer items-center justify-between gap-3 rounded-xl px-0.5 py-0.5">
         <span className="font-ui text-meta font-semibold text-ink-2">
           High signal only
         </span>
@@ -251,7 +259,7 @@ export function FilterControls({
       </label>
 
       <div>
-        <p className="label-strong mb-1.5">Search</p>
+        <p className="label-strong mb-2">Search</p>
         <div className="relative">
           <SearchIcon />
           <input
@@ -320,12 +328,13 @@ export function ActiveFilterChips({
   if (chips.length === 0) return null;
 
   return (
-    <div className="flex flex-wrap items-center gap-1.5 pb-3">
+    <div className="anim-in flex flex-wrap items-center gap-1.5 pb-4">
       {chips.map((c) => (
         <button
           key={c.key}
           onClick={c.clear}
-          className="field inline-flex items-center gap-1.5 bg-lane-wash text-lane-ink"
+          className="field inline-flex items-center gap-2 py-1.5"
+          data-active="true"
         >
           {c.label}
           <svg
@@ -347,7 +356,7 @@ export function ActiveFilterChips({
       ))}
       <button
         onClick={onReset}
-        className="px-1 font-ui text-micro font-semibold text-ink-3 underline underline-offset-4 hover:text-ink"
+        className="px-1.5 font-ui text-micro font-semibold text-ink-3 underline underline-offset-4 hover:text-ink"
       >
         Clear all
       </button>
@@ -380,14 +389,15 @@ export function FilterSheet({
   if (!open) return null;
   return (
     <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true">
-      <div className="absolute inset-0 bg-ink/40" onClick={onClose} />
+      <div className="fade-in absolute inset-0 bg-ink/20 backdrop-blur-[3px]" onClick={onClose} />
       <div
-        className="absolute inset-x-0 bottom-0 max-h-[85dvh] overflow-y-auto rounded-t-lg border-t border-rule-2 bg-paper px-5 pt-4"
+        className="surface sheet-in absolute inset-x-2 bottom-2 max-h-[85dvh] overflow-y-auto rounded-[1.75rem] px-5 pt-3"
         style={{ paddingBottom: "calc(1.25rem + env(safe-area-inset-bottom))" }}
       >
-        <div className="mb-4 flex items-center justify-between">
-          <h2 className="text-head font-semibold">Filters</h2>
-          <button onClick={onClose} className="ctl" data-active="true">
+        <div aria-hidden="true" className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-rule-2" />
+        <div className="mb-5 flex items-center justify-between">
+          <h2 className="text-head font-bold">Filters</h2>
+          <button onClick={onClose} className="ctl-primary">
             Done
           </button>
         </div>

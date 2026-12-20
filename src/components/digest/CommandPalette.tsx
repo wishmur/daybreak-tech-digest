@@ -135,9 +135,9 @@ export function CommandPalette({
       aria-modal="true"
       aria-label="Jump to"
     >
-      <div className="absolute inset-0 bg-ink/40" onClick={onClose} />
-      <div className="surface relative w-full max-w-xl">
-        <div className="flex items-center gap-3 border-b border-rule px-3.5 py-3">
+      <div className="fade-in absolute inset-0 bg-ink/20 backdrop-blur-[3px]" onClick={onClose} />
+      <div className="surface pop-in relative w-full max-w-xl overflow-hidden rounded-[1.5rem] [transform-origin:top_center]">
+        <div className="flex items-center gap-3 border-b border-rule px-4 py-3.5">
           <input
             ref={inputRef}
             value={q}
@@ -160,9 +160,9 @@ export function CommandPalette({
             placeholder="Jump to a company, topic, story, or section"
             className="flex-1 bg-transparent font-ui text-body placeholder:text-ink-3 focus:outline-none"
           />
-          <kbd className="data border border-rule px-1.5 py-0.5">esc</kbd>
+          <kbd className="data rounded-md bg-white px-1.5 py-0.5 shadow-[var(--shadow-ctl)]">esc</kbd>
         </div>
-        <ul ref={listRef} className="max-h-[52vh] overflow-y-auto py-1">
+        <ul ref={listRef} className="max-h-[52vh] overflow-y-auto p-1.5">
           {rows.length === 0 ? (
             <li className="label px-3.5 py-8 text-center">No matches.</li>
           ) : (
@@ -171,16 +171,16 @@ export function CommandPalette({
                 <button
                   onMouseEnter={() => setIdx(i)}
                   onClick={() => select(r)}
-                  className={`flex w-full items-center gap-3 px-3.5 py-2 text-left ${
-                    i === idx ? "bg-inset" : ""
+                  className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors duration-150 ${
+                    i === idx ? "bg-lane-wash text-lane-ink" : ""
                   }`}
                 >
-                  <span className="data w-24 shrink-0">{r.hint}</span>
+                  <span className="label w-24 shrink-0">{r.hint}</span>
                   <span className="min-w-0 flex-1 truncate font-ui text-meta">
                     {r.label}
                   </span>
                   {i === idx && (
-                    <span className="data shrink-0 text-signal">enter</span>
+                    <span className="label shrink-0 text-lane-ink">enter</span>
                   )}
                 </button>
               </li>

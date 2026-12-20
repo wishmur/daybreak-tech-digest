@@ -2,69 +2,108 @@
 @source "../src";
 
 /* =========================================================================
-   Daybreak design system — The Strip Board
+   Daybreak design system — Spatial Panes
 
-   An operate-first triage board, not a branded reading page: stories carry
-   a priority lane and a status colour, filters/search/range are distinct
-   control types, and the working board fills the canvas instead of hiding
-   in a centred column. Abstracted from the aviation strip-board mechanism
-   on purpose — no literal texture, iconography, or theming, just the
-   underlying discipline: lanes, status colour, a compact overview, real
-   density.
+   The brief floats as frosted panes at real depth in a dawn-lit room, and
+   whatever the reader focuses comes toward them. Depth is the structure:
+   the room is a slow sunrise gradient, content lives on white glass panes
+   that sit at different distances, and rows lift off their pane on hover,
+   focus and j/k. Shadows are soft, offset and blue-grey, never a coloured
+   halo.
 
-   Colours are tokens, tokens generate utilities, and nothing is
-   !important. The look is deliberately a single light theme — bright, not
-   grey, not cream. Committing to one is a design decision; shipping a
-   half-wired second one is a bug.
+   Colours are tokens, tokens generate utilities. One light theme, chosen
+   from the use scene: a morning catch-up, early light, a few minutes.
    ========================================================================= */
 
 @theme {
   /* ---- Type -------------------------------------------------------- */
-  /* One grotesk family carries both display and UI — a tool reads as one
-     voice, not an editorial masthead layered over a UI kit. Mono is
-     reserved for real data: counts, timestamps, rankings.                */
+  /* One grotesk family carries display and UI. Mono is for data only. */
   --font-display: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-ui: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-data: "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
 
   /* ---- Surface ----------------------------------------------------- */
-  /* Bright near-white, not grey and not cream. The board is lit like a
-     tool people use at a desk under office light, not a printed page.    */
-  --color-paper: #fcfcfa;
-  --color-inset: #f2f2ee;
-  --color-sunk: #e8e8e2;
+  /* paper is solid white: text on ink fills, and the fully lifted state.
+     inset is the glass hover wash; sunk is a faint ink tint for unfilled
+     meter bars and skeletons, legible on any pane.                       */
+  --color-paper: #ffffff;
+  --color-inset: rgb(255 255 255 / 0.62);
+  --color-sunk: rgb(14 18 32 / 0.08);
 
   /* ---- Ink --------------------------------------------------------- */
-  --color-ink: #14161a; /* ~17.7:1 on paper */
-  --color-ink-2: #4a5057; /*  ~7.7:1 on paper, AAA body      */
-  --color-ink-3: #6b7178; /*  ~4.9:1 on paper, AA everything */
+  /* Checked against the palest and the warmest glass the room produces
+     (#FDF5EF to #FBD9C6): ink-3 never drops below 4.9:1.               */
+  --color-ink: #0e1220;
+  --color-ink-2: #3a4159;
+  --color-ink-3: #555d78;
 
   /* ---- Structure --------------------------------------------------- */
-  --color-rule: #e2e2dc;
-  --color-rule-2: #c7c7bf;
+  --color-rule: rgb(14 18 32 / 0.09);
+  --color-rule-2: rgb(14 18 32 / 0.16);
 
   /* ---- Signal -------------------------------------------------------
-     Two functional roles, not one accent floating alone: signal marks
-     importance and every active/selected state; lane marks the
-     secondary/developing priority lane. Nothing else on the page wears
-     either colour — that discipline is what makes them mean something. */
-  --color-signal: #c22f16; /* ~5.3:1 on paper, AA */
-  --color-signal-ink: #a32c15;
-  --color-signal-wash: #fce9e5;
-  --color-lane: #2f5fb8; /* ~5.4:1 on paper, AA */
-  --color-lane-ink: #234a92;
-  --color-lane-wash: #e8eefb;
+     signal: must-read and active state, as text (>=4.5:1 on glass).
+     sunrise: the same coral at full brightness, for non-text marks only
+     (dots, the switch track). lane: filter-active and the second lane. */
+  --color-signal: #be3219;
+  --color-signal-ink: #a32a14;
+  --color-signal-wash: #ffe3da;
+  --color-sunrise: #ff5a3c;
+  --color-lane: #2f4fcf;
+  --color-lane-ink: #2440ae;
+  --color-lane-wash: #e2e8ff;
+
+  /* ---- The room ---------------------------------------------------- */
+  --color-dawn-1: #fce6d6;
+  --color-dawn-2: #f3dae6;
+  --color-dawn-3: #d9daf5;
+  --color-dawn-4: #bcd0f5;
 
   /* ---- Type scale -------------------------------------------------- */
-  /* Real jumps between steps. Sizes that sit 1px apart are the reason so
-     much generated layout reads as flat.                                 */
-  --text-micro: 0.75rem; /* 12px, the floor. Nothing smaller ships. */
+  --text-micro: 0.75rem; /* 12px, the floor */
   --text-meta: 0.8125rem; /* 13px */
   --text-body: 1rem; /* 16px */
   --text-lede: 1.1875rem; /* 19px */
   --text-head: 1.4375rem; /* 23px */
   --text-head-lg: 1.875rem; /* 30px */
   --text-display: 2.5rem; /* 40px */
+
+  /* ---- Radius ------------------------------------------------------ */
+  --radius-pane: 1.75rem; /* 28px */
+  --radius-row: 1.125rem; /* 18px */
+  --radius-ctl: 0.75rem; /* 12px */
+}
+
+:root {
+  /* Depth. Every shadow is offset and soft, tinted toward the room's
+     blue-grey, and stacked so the contact edge stays crisp while the
+     cast falls away. */
+  --shadow-pane:
+    inset 0 1px 0 rgb(255 255 255 / 0.95),
+    0 1px 2px rgb(30 40 90 / 0.06),
+    0 12px 24px -12px rgb(30 40 90 / 0.16),
+    0 40px 80px -32px rgb(30 40 90 / 0.34);
+  --shadow-lift:
+    inset 0 1px 0 rgb(255 255 255 / 1),
+    0 2px 4px rgb(30 40 90 / 0.06),
+    0 22px 40px -18px rgb(30 40 90 / 0.42);
+  --shadow-float:
+    inset 0 1px 0 rgb(255 255 255 / 1),
+    0 4px 10px -2px rgb(30 40 90 / 0.1),
+    0 30px 60px -20px rgb(30 40 90 / 0.45);
+  --shadow-ctl:
+    inset 0 1px 0 rgb(255 255 255 / 0.9),
+    0 1px 2px rgb(30 40 90 / 0.08),
+    0 6px 14px -8px rgb(30 40 90 / 0.3);
+
+  /* Motion. One curve family: travel settles without overshoot, lifts
+     settle faster, like something light picked off a table. */
+  --ease-travel: cubic-bezier(0.2, 0.9, 0.2, 1);
+  --ease-lift: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Pointer parallax, written by useDepth() in Chrome.tsx. -1..1. */
+  --px: 0;
+  --py: 0;
 }
 
 /* ------------------------------------------------------------------ */
@@ -75,16 +114,69 @@
   html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
+    background-color: var(--color-dawn-2);
+    scrollbar-color: rgb(14 18 32 / 0.22) transparent;
   }
 
+  /* The room: a sunrise gradient fixed to the viewport, with two slow
+     light pools drifting behind the panes. Radial gradients, not blurred
+     elements, so the drift costs a composite and nothing else. */
   body {
-    background-color: var(--color-paper);
+    position: relative;
+    isolation: isolate;
+    min-height: 100vh;
+    background: linear-gradient(
+        165deg,
+        var(--color-dawn-1) 0%,
+        var(--color-dawn-2) 35%,
+        var(--color-dawn-3) 68%,
+        var(--color-dawn-4) 100%
+      )
+      fixed;
     color: var(--color-ink);
     font-family: var(--font-ui);
     font-size: var(--text-body);
     line-height: 1.55;
     font-feature-settings: "kern", "liga";
     -webkit-font-smoothing: antialiased;
+  }
+
+  body::before,
+  body::after {
+    content: "";
+    position: fixed;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 50%;
+    will-change: transform;
+  }
+
+  body::before {
+    width: 62vmax;
+    height: 62vmax;
+    top: -26vmax;
+    left: -10vmax;
+    background: radial-gradient(
+      circle at center,
+      rgb(255 170 120 / 0.55) 0%,
+      rgb(255 170 120 / 0.18) 40%,
+      transparent 70%
+    );
+    animation: db-drift-a 28s var(--ease-travel) infinite alternate;
+  }
+
+  body::after {
+    width: 56vmax;
+    height: 56vmax;
+    bottom: -24vmax;
+    right: -12vmax;
+    background: radial-gradient(
+      circle at center,
+      rgb(150 170 255 / 0.5) 0%,
+      rgb(150 170 255 / 0.16) 42%,
+      transparent 70%
+    );
+    animation: db-drift-b 34s var(--ease-travel) infinite alternate;
   }
 
   h1,
@@ -98,7 +190,6 @@
     text-wrap: balance;
   }
 
-  /* Prose should not run past a comfortable measure. */
   .measure {
     max-width: 68ch;
   }
@@ -107,18 +198,21 @@
     color: inherit;
   }
 
-  /* A visible, consistent focus ring. */
   :focus-visible {
-    outline: 2px solid var(--color-signal);
+    outline: 2px solid var(--color-lane);
     outline-offset: 2px;
-    border-radius: 2px;
+    border-radius: 6px;
   }
 
   ::selection {
     background: var(--color-signal-wash);
+    color: var(--color-ink);
   }
 
-  /* Wide content must scroll inside its own box, never the page. */
+  input {
+    caret-color: var(--color-sunrise);
+  }
+
   .scroll-x {
     overflow-x: auto;
     overscroll-behavior-x: contain;
@@ -126,12 +220,23 @@
   }
 }
 
+@keyframes db-drift-a {
+  to {
+    transform: translate(8vmax, 6vmax) scale(1.12);
+  }
+}
+
+@keyframes db-drift-b {
+  to {
+    transform: translate(-7vmax, -5vmax) scale(1.08);
+  }
+}
+
 /* ------------------------------------------------------------------ */
-/* Utilities                                                           */
+/* Components                                                          */
 /* ------------------------------------------------------------------ */
 
 @layer components {
-  /* Interface labels. 13px minimum and restrained tracking. */
   .label {
     font-family: var(--font-ui);
     font-size: var(--text-meta);
@@ -143,13 +248,12 @@
   .label-strong {
     font-family: var(--font-ui);
     font-size: var(--text-micro);
-    font-weight: 600;
-    letter-spacing: 0.07em;
+    font-weight: 700;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--color-ink-3);
   }
 
-  /* Numbers, dates, counts. Anything you would line up in a column. */
   .data {
     font-family: var(--font-data);
     font-size: var(--text-micro);
@@ -158,250 +262,376 @@
     color: var(--color-ink-3);
   }
 
-  /* Flat control. No rounded pill, no shadow, no gradient. This is the
-     generic secondary press-button (pagination, "mark all read") — filters,
-     range, and search each carry their own chrome below rather than
-     borrowing this one shape for every role. */
+  /* ---- Panes -------------------------------------------------------
+     The one container. A frosted sheet with a bright rim and a long soft
+     cast shadow; content never sits on the bare room. */
+  .pane {
+    position: relative;
+    background: rgb(255 255 255 / 0.52);
+    -webkit-backdrop-filter: blur(26px) saturate(1.6);
+    backdrop-filter: blur(26px) saturate(1.6);
+    border: 1px solid rgb(255 255 255 / 0.72);
+    border-radius: var(--radius-pane);
+    box-shadow: var(--shadow-pane);
+  }
+
+  /* Panes arrive from depth: back, soft, then sharp and in place. Uses the
+     individual transform properties so it composes with the tilt below.
+     Fill backwards only: a forwards fill would leave filter: blur(0) on
+     every pane, making each one a backdrop root for the menus inside it. */
+  .pane-enter {
+    animation: db-arrive 900ms var(--ease-travel) backwards;
+  }
+
+  .pane-enter-2 {
+    animation-delay: 90ms;
+  }
+
+  .pane-enter-3 {
+    animation-delay: 180ms;
+  }
+
+  /* Rows lie flush in their pane, separated by a hairline. What you point
+     at, focus, or walk to with j/k comes off the pane toward you as a glass
+     strip: real travel on z, a bright rim, a long cast shadow. */
+  .rows {
+    display: flex;
+    flex-direction: column;
+    margin-inline: -0.75rem;
+  }
+
+  .rows > li {
+    position: relative;
+  }
+
+  .rows > li + li::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0.75rem;
+    right: 0.75rem;
+    height: 1px;
+    background: var(--color-rule);
+    pointer-events: none;
+  }
+
+  .lift {
+    display: block;
+    position: relative;
+    border-radius: var(--radius-row);
+    background: transparent;
+    border: 1px solid transparent;
+    transform: perspective(900px) translateZ(0);
+    transition:
+      transform 500ms var(--ease-lift),
+      background-color 300ms var(--ease-travel),
+      box-shadow 500ms var(--ease-travel),
+      border-color 300ms var(--ease-travel);
+  }
+
+  .lift:hover,
+  .lift:focus-visible,
+  .lift[data-kbd="on"],
+  .lift[data-open="true"] {
+    z-index: 2;
+    background: rgb(255 255 255 / 0.9);
+    border-color: rgb(255 255 255 / 1);
+    box-shadow: var(--shadow-lift);
+  }
+
+  .lift:hover,
+  .lift:focus-visible,
+  .lift[data-kbd="on"] {
+    transform: perspective(900px) translateZ(22px) translateY(-4px);
+  }
+
+  .lift:active {
+    transform: perspective(900px) translateZ(8px) translateY(-1px);
+    transition-duration: 120ms;
+  }
+
+  @media (min-width: 40rem) {
+    .rows {
+      margin-inline: -1rem;
+    }
+    .rows > li + li::before {
+      left: 1rem;
+      right: 1rem;
+    }
+  }
+
+  /* ---- Controls ----------------------------------------------------
+     Each role keeps its own chrome: press-button, segmented control,
+     dropdown field, switch, search. On glass they differ by material:
+     buttons are raised, fields are frosted wells, segments are a recess
+     with a raised selection. */
   .ctl {
     font-family: var(--font-ui);
     font-size: var(--text-meta);
     font-weight: 600;
     color: var(--color-ink-2);
-    background: var(--color-paper);
-    border: 1px solid var(--color-rule-2);
-    border-radius: 3px;
-    padding: 0.3125rem 0.625rem;
+    background: rgb(255 255 255 / 0.6);
+    border: 1px solid rgb(255 255 255 / 0.85);
+    border-radius: var(--radius-ctl);
+    padding: 0.4375rem 0.875rem;
     line-height: 1.2;
+    box-shadow: var(--shadow-ctl);
     transition:
-      border-color 120ms ease,
-      color 120ms ease,
-      background-color 120ms ease;
+      transform 300ms var(--ease-lift),
+      background-color 200ms var(--ease-travel),
+      color 200ms var(--ease-travel),
+      box-shadow 300ms var(--ease-travel);
   }
 
-  .ctl:hover {
-    border-color: var(--color-ink-3);
+  .ctl:hover:not(:disabled) {
+    background: #fff;
     color: var(--color-ink);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-lift);
+  }
+
+  .ctl:active:not(:disabled) {
+    transform: translateY(0) scale(0.98);
   }
 
   .ctl[data-active="true"] {
-    border-color: var(--color-ink);
     color: var(--color-paper);
     background: var(--color-ink);
+    border-color: var(--color-ink);
   }
 
   .ctl:disabled {
-    opacity: 0.4;
+    opacity: 0.45;
     cursor: not-allowed;
+    box-shadow: none;
   }
 
-  /* The one filled press-button on the page: the brief's primary action.
-     Same shape as .ctl, ink-filled instead of outlined, so the reader's
-     eye lands on it first among the row's controls. */
   .ctl-primary {
     font-family: var(--font-ui);
     font-size: var(--text-meta);
-    font-weight: 600;
+    font-weight: 700;
     color: var(--color-paper);
     background: var(--color-ink);
     border: 1px solid var(--color-ink);
-    border-radius: 3px;
-    padding: 0.3125rem 0.75rem;
+    border-radius: var(--radius-ctl);
+    padding: 0.4375rem 0.9375rem;
     line-height: 1.2;
-    transition: background-color 120ms ease, border-color 120ms ease;
+    box-shadow: 0 1px 2px rgb(14 18 32 / 0.2), 0 10px 20px -10px rgb(14 18 32 / 0.55);
+    transition:
+      transform 300ms var(--ease-lift),
+      box-shadow 300ms var(--ease-travel);
   }
 
-  .ctl-primary:hover {
-    background: var(--color-ink-2);
-    border-color: var(--color-ink-2);
+  .ctl-primary:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgb(14 18 32 / 0.2), 0 16px 28px -12px rgb(14 18 32 / 0.6);
   }
 
   .ctl-primary:disabled {
-    opacity: 0.4;
+    opacity: 0.45;
     cursor: not-allowed;
   }
 
-  /* Segmented control: one connected strip, not a run of loose buttons.
-     Used for range and other closed, mutually-exclusive choices. */
+  /* Segmented control: a recessed track, the choice raised out of it. */
   .seg {
     display: inline-flex;
-    border: 1px solid var(--color-rule-2);
-    border-radius: 3px;
-    background: var(--color-paper);
-    overflow: hidden;
+    gap: 2px;
+    padding: 4px;
+    border-radius: 14px;
+    background: rgb(14 18 32 / 0.05);
+    box-shadow: inset 0 1px 2px rgb(14 18 32 / 0.06);
   }
 
-  .seg > button {
+  .seg > button,
+  .seg > a {
     font-family: var(--font-ui);
     font-size: var(--text-meta);
     font-weight: 600;
     color: var(--color-ink-2);
     background: transparent;
-    padding: 0.3125rem 0.625rem;
+    padding: 0.4375rem 0.875rem;
     border: none;
-    border-right: 1px solid var(--color-rule-2);
-    transition: background-color 120ms ease, color 120ms ease;
+    border-radius: 10px;
+    white-space: nowrap;
+    text-decoration: none;
+    transition:
+      background-color 250ms var(--ease-travel),
+      color 250ms var(--ease-travel),
+      box-shadow 250ms var(--ease-travel);
   }
 
-  .seg > button:last-child {
-    border-right: none;
-  }
-
-  .seg > button:hover {
-    background: var(--color-inset);
+  .seg > button:hover,
+  .seg > a:hover {
     color: var(--color-ink);
+    background: rgb(255 255 255 / 0.5);
   }
 
-  .seg > button[data-active="true"] {
-    background: var(--color-ink);
-    color: var(--color-paper);
+  .seg > [data-active="true"],
+  .seg > [aria-current="page"] {
+    background: #fff;
+    color: var(--color-ink);
+    box-shadow: 0 1px 2px rgb(30 40 90 / 0.1), 0 6px 16px -8px rgb(30 40 90 / 0.45);
   }
 
-  /* Same control, laid out as a 2-column grid — for a narrow rail where a
-     4-way single-row strip would wrap its own labels mid-word. */
-  /* One row per option. Three ranges in a 2-up grid left a dead cell, and
-     the labels ("Past 30 briefs") do not fit two-up on a 14rem rail
-     without wrapping mid-word. */
+  /* The same control stacked, for a narrow rail where three labels side by
+     side would wrap mid-word. */
   .seg-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 1px;
-    background: var(--color-rule-2);
-    border: 1px solid var(--color-rule-2);
-    border-radius: 3px;
-    overflow: hidden;
+    gap: 2px;
+    padding: 4px;
+    border-radius: 14px;
+    background: rgb(14 18 32 / 0.05);
+    box-shadow: inset 0 1px 2px rgb(14 18 32 / 0.06);
   }
 
   .seg-grid > button {
     font-family: var(--font-ui);
-    font-size: var(--text-micro);
+    font-size: var(--text-meta);
     font-weight: 600;
     color: var(--color-ink-2);
-    background: var(--color-paper);
-    padding: 0.4375rem 0.625rem;
+    background: transparent;
+    padding: 0.5rem 0.75rem;
     border: none;
+    border-radius: 10px;
     text-align: left;
-    transition: background-color 120ms ease, color 120ms ease;
+    transition:
+      background-color 250ms var(--ease-travel),
+      color 250ms var(--ease-travel),
+      box-shadow 250ms var(--ease-travel);
   }
 
   .seg-grid > button:hover {
-    background: var(--color-inset);
     color: var(--color-ink);
+    background: rgb(255 255 255 / 0.5);
   }
 
   .seg-grid > button[data-active="true"] {
-    background: var(--color-ink);
-    color: var(--color-paper);
+    background: #fff;
+    color: var(--color-ink);
+    box-shadow: 0 1px 2px rgb(30 40 90 / 0.1), 0 6px 16px -8px rgb(30 40 90 / 0.45);
   }
 
-  /* Dropdown/select-style field: a filled, slightly recessed chrome so a
-     "choose from a list" control reads differently from a press-button. */
+  /* Dropdown field: a frosted well. Choosing something tints it lane blue. */
   .field {
     font-family: var(--font-ui);
     font-size: var(--text-meta);
     font-weight: 600;
     color: var(--color-ink-2);
-    background: var(--color-inset);
-    border: 1px solid transparent;
-    border-radius: 3px;
-    padding: 0.3125rem 0.625rem;
+    background: rgb(255 255 255 / 0.55);
+    border: 1px solid rgb(255 255 255 / 0.85);
+    border-radius: var(--radius-ctl);
+    padding: 0.5625rem 0.875rem;
     line-height: 1.2;
-    transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+    transition:
+      background-color 200ms var(--ease-travel),
+      border-color 200ms var(--ease-travel),
+      color 200ms var(--ease-travel),
+      box-shadow 250ms var(--ease-travel);
   }
 
   .field:hover {
-    background: var(--color-sunk);
+    background: rgb(255 255 255 / 0.88);
+    color: var(--color-ink);
+    box-shadow: var(--shadow-ctl);
   }
 
   .field[data-active="true"] {
     background: var(--color-lane-wash);
-    border-color: var(--color-lane);
+    border-color: rgb(47 79 207 / 0.45);
     color: var(--color-lane-ink);
   }
 
-  /* Search: its own field entirely, never a bordered box among buttons. */
   .search-field {
     font-family: var(--font-ui);
     font-size: var(--text-meta);
     color: var(--color-ink);
-    background: var(--color-inset);
-    border: 1px solid transparent;
-    border-radius: 3px;
-    padding: 0.375rem 0.625rem 0.375rem 2rem;
-    transition: background-color 120ms ease, border-color 120ms ease;
+    background: rgb(255 255 255 / 0.55);
+    border: 1px solid rgb(255 255 255 / 0.85);
+    border-radius: var(--radius-ctl);
+    padding: 0.5625rem 0.875rem 0.5625rem 2.125rem;
+    box-shadow: inset 0 1px 2px rgb(14 18 32 / 0.05);
+    transition:
+      background-color 200ms var(--ease-travel),
+      border-color 200ms var(--ease-travel),
+      box-shadow 250ms var(--ease-travel);
   }
 
   .search-field:hover {
-    background: var(--color-sunk);
+    background: rgb(255 255 255 / 0.8);
   }
 
   .search-field:focus {
-    background: var(--color-paper);
-    border-color: var(--color-rule-2);
+    outline: none;
+    background: #fff;
+    border-color: rgb(47 79 207 / 0.5);
+    box-shadow: 0 0 0 3px rgb(47 79 207 / 0.14), var(--shadow-ctl);
   }
 
   .search-field::placeholder {
     color: var(--color-ink-3);
   }
 
-  /* A toggle switch: binary state gets its own affordance, not a button
-     that happens to have two labels. */
+  /* Switch: a physical toggle. The thumb springs across. */
   .toggle {
     position: relative;
     display: inline-flex;
     align-items: center;
-    width: 2rem;
-    height: 1.125rem;
+    width: 2.75rem;
+    height: 1.625rem;
     border-radius: 999px;
-    background: var(--color-rule-2);
+    background: rgb(14 18 32 / 0.14);
     border: none;
-    padding: 2px;
-    transition: background-color 120ms ease;
+    padding: 3px;
+    box-shadow: inset 0 1px 3px rgb(14 18 32 / 0.12);
+    transition: background-color 300ms var(--ease-travel);
     flex-shrink: 0;
   }
 
   .toggle[data-active="true"] {
-    background: var(--color-signal);
+    background: var(--color-sunrise);
   }
 
   .toggle::after {
     content: "";
     display: block;
-    width: 0.875rem;
-    height: 0.875rem;
+    width: 1.25rem;
+    height: 1.25rem;
     border-radius: 999px;
-    background: var(--color-paper);
-    transition: transform 120ms ease;
+    background: #fff;
+    box-shadow: 0 1px 2px rgb(14 18 32 / 0.2), 0 3px 8px -2px rgb(14 18 32 / 0.3);
+    transition: transform 420ms var(--ease-lift);
   }
 
   .toggle[data-active="true"]::after {
-    transform: translateX(0.875rem);
+    transform: translateX(1.125rem);
   }
 
-  /* Priority-lane chip: a small filled swatch plus label, never a
-     coloured border on the row it marks. */
+  /* Lane and status marker: a round dot plus a label. */
   .chip {
     display: inline-flex;
     align-items: center;
-    gap: 0.375rem;
+    gap: 0.4375rem;
     font-family: var(--font-ui);
     font-size: var(--text-micro);
-    font-weight: 600;
-    letter-spacing: 0.07em;
+    font-weight: 700;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
   }
 
   .chip::before {
     content: "";
     display: block;
-    width: 0.375rem;
-    height: 0.375rem;
-    border-radius: 1px;
+    width: 0.4375rem;
+    height: 0.4375rem;
+    border-radius: 999px;
     background: currentColor;
   }
 
-  /* A lane heading: the marker, then a hairline that runs to the end of the
-     column. Replaces the filled .band bar, which read as loud as the stories
-     it was only meant to group. */
+  .chip-sunrise::before {
+    background: var(--color-sunrise);
+  }
+
   .lane-head {
     display: flex;
     align-items: center;
@@ -415,15 +645,13 @@
     background: var(--color-rule);
   }
 
-  /* A utility action that must stay reachable without competing with
-     content: type only, no fill, no border. */
   .quiet-action {
     font-family: var(--font-ui);
     font-size: var(--text-micro);
-    font-weight: 500;
+    font-weight: 600;
     color: var(--color-ink-3);
     text-underline-offset: 3px;
-    transition: color 120ms ease-out;
+    transition: color 200ms var(--ease-travel);
   }
 
   .quiet-action:hover {
@@ -431,19 +659,69 @@
     text-decoration: underline;
   }
 
-  /* A flat colour field for section grouping — the board's structure
-     comes from filled bands, not hairlines alone. */
   .band {
-    background: var(--color-inset);
-    border-radius: 3px;
+    background: rgb(255 255 255 / 0.5);
+    border-radius: var(--radius-ctl);
   }
 
-  /* A menu surface. Hairline border and a tight, tinted shadow. */
+  /* A surface that floats above everything else: menus, tooltips, the
+     command palette. Denser glass so what is behind never fights it. */
   .surface {
-    background: var(--color-paper);
-    border: 1px solid var(--color-rule-2);
-    box-shadow: 0 6px 16px -8px rgb(20 22 26 / 0.24);
-    border-radius: 4px;
+    background: rgb(255 255 255 / 0.9);
+    -webkit-backdrop-filter: blur(24px) saturate(1.6);
+    backdrop-filter: blur(24px) saturate(1.6);
+    border: 1px solid rgb(255 255 255 / 0.95);
+    box-shadow: var(--shadow-float);
+    border-radius: 1rem;
+  }
+
+  .pop-in {
+    animation: db-pop 320ms var(--ease-lift) both;
+    transform-origin: top left;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Depth                                                               */
+/*                                                                      */
+/* On a wide screen with a fine pointer the side panes stand angled     */
+/* back from the forward pane, and the whole room shifts a little with  */
+/* the pointer. Focusing a side pane swings it square to the reader.    */
+/* ------------------------------------------------------------------ */
+
+/* The tilt is for every pointer at this width; only the parallax (the
+   --px/--py values useDepth writes) needs a mouse. */
+@media (min-width: 64rem) and (prefers-reduced-motion: no-preference) {
+  .depth-left,
+  .depth-right,
+  .depth-forward {
+    transition: transform 700ms var(--ease-travel);
+    will-change: transform;
+  }
+
+  .depth-left {
+    transform-origin: right center;
+    transform: perspective(1600px)
+      translate3d(calc(var(--px) * -8px), calc(var(--py) * -6px), 0)
+      rotateY(6deg);
+  }
+
+  .depth-right {
+    transform-origin: left center;
+    transform: perspective(1600px)
+      translate3d(calc(var(--px) * -8px), calc(var(--py) * -6px), 0)
+      rotateY(-6deg);
+  }
+
+  .depth-left:hover,
+  .depth-left:focus-within,
+  .depth-right:hover,
+  .depth-right:focus-within {
+    transform: perspective(1600px) translate3d(0, 0, 0) rotateY(0deg);
+  }
+
+  .depth-forward {
+    transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 5px), 0);
   }
 }
 
@@ -451,19 +729,95 @@
 /* Motion                                                              */
 /* ------------------------------------------------------------------ */
 
-@keyframes db-fade-up {
+@keyframes db-arrive {
   from {
     opacity: 0;
-    transform: translateY(4px);
+    translate: 0 28px;
+    scale: 0.965;
+    filter: blur(8px);
   }
   to {
     opacity: 1;
-    transform: none;
+    translate: 0 0;
+    scale: 1;
+    filter: blur(0);
+  }
+}
+
+@keyframes db-pop {
+  from {
+    opacity: 0;
+    scale: 0.96;
+    translate: 0 -4px;
+  }
+}
+
+@keyframes db-sheet {
+  from {
+    translate: 0 100%;
+  }
+}
+
+@keyframes db-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes db-fade-up {
+  from {
+    opacity: 0;
+    translate: 0 6px;
   }
 }
 
 .anim-in {
-  animation: db-fade-up 220ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  animation: db-fade-up 420ms var(--ease-travel) both;
+}
+
+.sheet-in {
+  animation: db-sheet 480ms var(--ease-travel) both;
+}
+
+.fade-in {
+  animation: db-fade 300ms var(--ease-travel) both;
+}
+
+/* Switching views: the old room only fades away. The arrival itself is
+   the panes coming forward (pane-enter), so there is one entrance, not a
+   root zoom stacked on top of it. */
+::view-transition-old(root) {
+  animation: db-fade-out 220ms var(--ease-travel) both;
+}
+
+::view-transition-new(root) {
+  animation: none;
+}
+
+@keyframes db-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/* On a phone there is no hover, so depth arrives with the scroll: each row
+   rises off the pane as it enters the viewport. */
+@supports (animation-timeline: view()) {
+  @media (max-width: 63.99rem) and (prefers-reduced-motion: no-preference) {
+    .rows > li {
+      animation: db-row-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}
+
+@keyframes db-row-rise {
+  from {
+    opacity: 0.35;
+    translate: 0 28px;
+    scale: 0.96;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -474,6 +828,11 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
   }
 }
 
@@ -487,6 +846,17 @@
   }
   body {
     font-size: 11pt;
+    background: #fff;
+  }
+  body::before,
+  body::after {
+    display: none;
+  }
+  .pane {
+    background: #fff;
+    box-shadow: none;
+    border-color: #ddd;
+    backdrop-filter: none;
   }
   a[href^="http"]::after {
     content: " (" attr(href) ")";

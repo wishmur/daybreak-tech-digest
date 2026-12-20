@@ -111,11 +111,12 @@ function HowItWorksPage() {
         stale={stale && !loading}
       />
 
-      <main className="mx-auto max-w-[80rem] px-5 pb-16 pt-7 sm:px-8">
-        <h2 className="font-display text-head font-bold leading-[1.15] text-ink">
+      <main className="mx-auto max-w-[64rem] space-y-6 px-3 pb-16 pt-5 sm:px-6 sm:pt-7">
+        <section className="pane pane-enter p-5 sm:p-9">
+        <h2 className="font-display text-display font-extrabold leading-[1.05] tracking-[-0.025em] text-ink">
           How it works
         </h2>
-        <p className="measure mt-3 text-body leading-[1.6] text-ink-2">
+        <p className="measure mt-4 text-lede leading-[1.55] text-ink-2">
           Daybreak is a cron job, one model call, and a JSON file in a git
           repository. There is no backend to run and nothing to pay for beyond
           a few cents of tokens a day. The whole point is how little machinery
@@ -124,7 +125,7 @@ function HowItWorksPage() {
 
         {/* ---- Real numbers ---- */}
         {stats && (
-          <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8 border-y border-rule py-8 sm:grid-cols-4">
+          <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-7 border-t border-rule pt-7 sm:grid-cols-4">
             <Metric label="Briefs published" value={String(stats.issues)} />
             <Metric label="Stories ranked" value={stats.items.toLocaleString()} />
             <Metric label="Average per brief" value={stats.perDay.toFixed(1)} />
@@ -135,21 +136,24 @@ function HowItWorksPage() {
             />
           </dl>
         )}
+        </section>
 
         {/* ---- Pipeline ---- */}
-        <section className="mt-16">
-          <h3 className="label-strong border-b border-ink pb-2">
+        <section className="pane pane-enter pane-enter-2 p-5 sm:p-9">
+          <h3 className="font-display text-head font-extrabold tracking-[-0.015em] text-ink">
             The daily run
           </h3>
           <ol className="mt-2">
             {STEPS.map((s) => (
               <li
                 key={s.n}
-                className="flex flex-col gap-2 border-b border-rule py-6 sm:flex-row sm:gap-8"
+                className="flex flex-col gap-2 border-b border-rule py-6 last:border-b-0 last:pb-0 sm:flex-row sm:gap-8"
               >
-                <span className="data shrink-0 pt-1 sm:w-12">{s.n}</span>
+                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white/70 font-data text-micro font-semibold text-ink-2 shadow-[var(--shadow-ctl)]">
+                  {s.n}
+                </span>
                 <div className="min-w-0">
-                  <h4 className="text-head font-semibold">{s.title}</h4>
+                  <h4 className="text-lede font-bold tracking-[-0.01em]">{s.title}</h4>
                   <p className="measure mt-2 text-ink-2">{s.body}</p>
                 </div>
               </li>
@@ -158,13 +162,13 @@ function HowItWorksPage() {
         </section>
 
         {/* ---- Sources ---- */}
-        <section className="mt-16">
-          <h3 className="label-strong border-b border-ink pb-2">
+        <section className="pane pane-enter pane-enter-3 p-5 sm:p-9">
+          <h3 className="font-display text-head font-extrabold tracking-[-0.015em] text-ink">
             The eight feeds
           </h3>
           <ul className="mt-4 grid gap-x-8 gap-y-2 sm:grid-cols-2">
             {FEEDS.map((f) => (
-              <li key={f} className="border-b border-rule py-2 font-ui text-meta">
+              <li key={f} className="border-b border-rule py-2.5 font-ui text-body font-medium text-ink-2">
                 {f}
               </li>
             ))}
@@ -177,8 +181,8 @@ function HowItWorksPage() {
         </section>
 
         {/* ---- Schema ---- */}
-        <section className="mt-16">
-          <h3 className="label-strong border-b border-ink pb-2">
+        <section className="pane p-5 sm:p-9">
+          <h3 className="font-display text-head font-extrabold tracking-[-0.015em] text-ink">
             What the model returns
           </h3>
           <p className="measure mt-4 text-ink-2">
@@ -196,15 +200,15 @@ function HowItWorksPage() {
             {showSchema ? "Hide the shape" : "Show the shape"}
           </button>
           {showSchema && (
-            <pre className="anim-in scroll-x mt-4 border border-rule bg-inset p-5 font-data text-micro leading-[1.7] text-ink-2">
+            <pre className="anim-in scroll-x mt-5 rounded-2xl bg-ink p-5 font-data text-micro leading-[1.7] text-[#dfe3f2] shadow-[0_20px_40px_-20px_rgb(14_18_32/0.6)] sm:p-6">
               <code>{SCHEMA}</code>
             </pre>
           )}
         </section>
 
         {/* ---- Honesty ---- */}
-        <section className="mt-16">
-          <h3 className="label-strong border-b border-ink pb-2">
+        <section className="pane p-5 sm:p-9">
+          <h3 className="font-display text-head font-extrabold tracking-[-0.015em] text-ink">
             What it does not do
           </h3>
           <ul className="measure mt-4 space-y-3 text-ink-2">
@@ -246,7 +250,7 @@ function Metric({
   return (
     <div>
       <dt className="label-strong">{label}</dt>
-      <dd className="mt-2 font-display text-head-lg font-semibold tabular-nums">
+      <dd className="mt-2 font-display text-head-lg font-extrabold tabular-nums tracking-[-0.02em]">
         {value}
         {note && <span className="ml-2 font-ui text-meta font-normal text-ink-3">{note}</span>}
       </dd>

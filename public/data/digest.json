@@ -1,6 +1,189 @@
 {
-  "lastUpdated": "2026-12-19T14:57:23.619Z",
+  "lastUpdated": "2026-12-20T15:12:48.526Z",
   "days": [
+    {
+      "date": "2026-12-20",
+      "summary": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, one of mathematics' seven Millennium Prize Problems, which would be a landmark demonstration of AI reasoning capability. Anthropic is under significant backlash on two fronts: a high-traction Hacker News thread accusing it of threatening scientific freedom through over-restrictive content policies, and a companion thread where researchers report Claude refusing to assist with legitimate biomedical code. A separate viral post details how developers can avoid paying Anthropic's API rates, suggesting growing friction between Anthropic and its developer community.",
+      "items": [
+        {
+          "id": "e3c49bf4f5",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "source": "The Verge",
+          "summary": "OpenAI claims its AI has solved the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem worth $1M, which would be the strongest public proof yet of frontier AI mathematical reasoning at expert level.",
+          "topic": "AI Research Milestone",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "research",
+            "launch",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-20T11:59:15.000Z",
+          "addedOn": "2026-12-20"
+        },
+        {
+          "id": "ab81fc82ed",
+          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+          "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+          "source": "Hacker News",
+          "summary": "The Hacker News thread on OpenAI's BSD conjecture proof has 249 comments and is drawing significant expert scrutiny, making it the community's primary venue for validating or challenging OpenAI's claim.",
+          "topic": "AI Math Research Validation",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "research",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-20T00:59:15.000Z",
+          "addedOn": "2026-12-20"
+        },
+        {
+          "id": "f5e520a9d9",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "link": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "Hacker News",
+          "summary": "A viral Hacker News post with 2,654 points and 884 comments argues Anthropic's content restrictions pose a threat to scientific freedom, drawing support from Yann LeCun and signaling serious reputational risk for Anthropic among researchers.",
+          "topic": "AI Content Policy Backlash",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "regulation",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-19T14:06:24.000Z",
+          "addedOn": "2026-12-20"
+        },
+        {
+          "id": "80194499de",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "link": "https://news.ycombinator.com/item?id=50968353",
+          "source": "Hacker News",
+          "summary": "A biomedical postdoc reports that Claude Opus 5.5 refuses to assist with legitimate computational biology code, illustrating how Anthropic's safety guardrails are actively blocking scientific use cases and driving users away.",
+          "topic": "AI Guardrail Overreach",
+          "company": "Anthropic",
+          "secondaryCompanies": [
+            "OpenAI"
+          ],
+          "importance": 4,
+          "tags": [
+            "product",
+            "competitive",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-19T18:29:30.000Z",
+          "addedOn": "2026-12-20"
+        },
+        {
+          "id": "5561e2b5ff",
+          "title": "Don't pay Claude API rates",
+          "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "source": "Hacker News",
+          "summary": "A widely-shared post with 875 HN points details how developers can avoid Anthropic's API pricing, reflecting growing developer frustration with Anthropic's cost and policy choices at a critical time for the company.",
+          "topic": "AI API Pricing Friction",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "tooling",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-19T22:47:07.000Z",
+          "addedOn": "2026-12-20"
+        },
+        {
+          "id": "e639f4ce20",
+          "title": "Block Anthropic traffic from your websites",
+          "link": "https://github.com/LEXUGE/robotic",
+          "source": "Hacker News",
+          "summary": "An open-source tool to block Anthropic's web crawlers gained 487 HN points, indicating meaningful publisher and developer pushback against Anthropic's data collection practices.",
+          "topic": "AI Web Crawling Resistance",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "regulation",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-20T12:37:23.000Z",
+          "addedOn": "2026-12-20"
+        },
+        {
+          "id": "7266f9ca1c",
+          "title": "The year AI got better, and the backlash got worse",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "source": "The Verge",
+          "summary": "The Verge's end-of-year AI review highlights that 2024 saw major AI capability gains alongside intensifying public and industry backlash, a useful framing for PMs thinking about AI product positioning heading into 2025.",
+          "topic": "AI Industry Year-in-Review",
+          "company": "The Verge",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-19T15:00:00.000Z",
+          "addedOn": "2026-12-20"
+        },
+        {
+          "id": "b5b030a06c",
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+          "link": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "source": "Lenny's Newsletter",
+          "summary": "Lenny's Newsletter community thread surfaces real PM concerns around AI-generated content sprawl and AI-driven career anxiety, offering direct signal on how practitioners are experiencing AI disruption in product roles.",
+          "topic": "Product Management and AI",
+          "company": "Lenny's Newsletter",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-19T16:10:03.000Z",
+          "addedOn": "2026-12-20"
+        },
+        {
+          "id": "4fd976b79b",
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "link": "https://colinhacks.com/essays/typescript-content-mappers",
+          "source": "Hacker News",
+          "summary": "TypeScript's new Content Mapper API is generating significant developer interest with 308 HN points, relevant for PMs overseeing teams building AI tooling or typed API layers.",
+          "topic": "Developer Tooling",
+          "company": "Microsoft",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "tooling",
+            "launch"
+          ],
+          "publishedAt": "2026-12-20T07:48:49.000Z",
+          "addedOn": "2026-12-20"
+        },
+        {
+          "id": "d66321bf5f",
+          "title": "Of course AI can’t make GTA VI",
+          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "source": "The Verge",
+          "summary": "The Verge argues GTA VI's success demonstrates the irreplaceable value of human creative labor, a counterpoint PMs should understand when evaluating AI-generated content strategies and stakeholder narratives.",
+          "topic": "AI and Human Creativity",
+          "company": "Rockstar Games",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-19T14:00:00.000Z",
+          "addedOn": "2026-12-20"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "summary": "Google launched Gemini Helium and Anthropic released the Rattle language, making it a significant day for AI model and tooling releases. Anthropic also expanded safeguards on AI research, restricting pretraining work, which sparked community debate and a surge of interest in contributing to open models instead. OpenAI expanded its Skydive voice control to Windows, and the FTC and DOJ signaled that reverse acquihires will now face antitrust scrutiny, a direct shot at how big tech has absorbed AI startups.",

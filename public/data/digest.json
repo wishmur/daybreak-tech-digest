@@ -1,6 +1,185 @@
 {
-  "lastUpdated": "2026-12-21T18:52:32.699Z",
+  "lastUpdated": "2026-12-22T16:40:00.886Z",
   "days": [
+    {
+      "date": "2026-12-22",
+      "summary": "Anthropic's Claude 5.6 models launched but are generating significant backlash over aggressive content guardrails that block legitimate security audits, math research, biology, and even genealogy queries, with many developers publicly canceling subscriptions and migrating to alternatives. Google admitted in a since-deleted blog post that its AI search features are measurably reducing traffic to publisher websites. Mistral launched a science-focused AI product called Mistral Discovery, and Moonshot AI released Kimi K3.2 Flash, adding to a competitive week for model releases.",
+      "items": [
+        {
+          "id": "43fee926fa",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "source": "Hacker News",
+          "summary": "Claude 5.6 Sonnet and Opus launched but are drawing heavy criticism for overly restrictive guardrails, with users reporting blocks on security work, research, and coding tasks, creating a potential competitive vulnerability for Anthropic.",
+          "topic": "AI Model Launch and Safety Controversy",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-22T00:09:39.000Z",
+          "addedOn": "2026-12-22"
+        },
+        {
+          "id": "fc237acb4e",
+          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "Hacker News",
+          "summary": "A widely-upvoted Hacker News post documents Claude refusing to complete an XSS security audit on a user's own website, illustrating the real-world product impact of Anthropic's new guardrails on legitimate developer use cases.",
+          "topic": "Anthropic Guardrails Developer Backlash",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "product",
+            "competitive",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-22T06:05:14.000Z",
+          "addedOn": "2026-12-22"
+        },
+        {
+          "id": "b8109e3f4b",
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "source": "Hacker News",
+          "summary": "A widely-circulated post alleges Anthropic is lobbying for government regulation partly in response to DeepSeek's aggressive pricing undercutting its API business, raising questions about competitive strategy and policy influence.",
+          "topic": "AI Regulation and Competitive Pricing",
+          "company": "Anthropic",
+          "secondaryCompanies": [
+            "DeepSeek"
+          ],
+          "importance": 4,
+          "tags": [
+            "regulation",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-22T02:18:16.000Z",
+          "addedOn": "2026-12-22"
+        },
+        {
+          "id": "3218bf9a8c",
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "source": "The Verge",
+          "summary": "Google acknowledged in a blog post, now deleted, that AI Overviews in Search are sending fewer users to publisher websites, which is a material signal for product teams building content or SEO-dependent products.",
+          "topic": "Google AI Search Traffic Impact",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-22T13:27:18.000Z",
+          "addedOn": "2026-12-22"
+        },
+        {
+          "id": "4f3bda3049",
+          "title": "Kimi K3.2 Flash",
+          "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "source": "Hacker News",
+          "summary": "Moonshot AI released Kimi K3.2 Flash, a new model with strong community interest on Hacker News, adding another competitive option in the growing field of fast, low-cost frontier models.",
+          "topic": "New AI Model Release",
+          "company": "Moonshot AI",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-22T02:10:43.000Z",
+          "addedOn": "2026-12-22"
+        },
+        {
+          "id": "86df9b6a62",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "link": "https://mistral.ai/news/mistral-discovery/",
+          "source": "Hacker News",
+          "summary": "Mistral launched Mistral Discovery, a product aimed specifically at scientists and researchers, signaling a targeted vertical go-to-market move for the European AI lab.",
+          "topic": "AI Product Launch for Science",
+          "company": "Mistral",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "product"
+          ],
+          "publishedAt": "2026-12-22T15:58:09.000Z",
+          "addedOn": "2026-12-22"
+        },
+        {
+          "id": "05c0827b66",
+          "title": "Meta Muses can now talk to each other",
+          "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "source": "The Verge",
+          "summary": "Meta updated its Muse AI agents to form networks where individual agents can communicate and collaborate with each other, advancing its multi-agent product architecture.",
+          "topic": "Multi-Agent AI Feature Launch",
+          "company": "Meta",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "product"
+          ],
+          "publishedAt": "2026-12-22T10:41:22.000Z",
+          "addedOn": "2026-12-22"
+        },
+        {
+          "id": "e04017a336",
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "link": "https://news.ycombinator.com/item?id=51002896",
+          "source": "Hacker News",
+          "summary": "A high-engagement Hacker News thread shows Claude Code users actively seeking alternatives following Anthropic's guardrail changes, representing a concrete churn risk and competitive opening for tools like Cursor, Copilot, and others.",
+          "topic": "Developer Migration from Claude Code",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "competitive",
+            "tooling",
+            "product"
+          ],
+          "publishedAt": "2026-12-22T07:21:28.000Z",
+          "addedOn": "2026-12-22"
+        },
+        {
+          "id": "31711687e9",
+          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "link": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "source": "Lenny's Newsletter",
+          "summary": "Lenny's Newsletter features Suno's CPO on the AI creator economy, rising PM demand in AI, and retention flywheel design, offering practical product thinking on building in AI-native markets.",
+          "topic": "Product Management in AI Era",
+          "company": "Suno",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "product"
+          ],
+          "publishedAt": "2026-12-22T13:31:57.000Z",
+          "addedOn": "2026-12-22"
+        },
+        {
+          "id": "88afc2e128",
+          "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+          "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+          "source": "The Verge",
+          "summary": "The FTC and two states sued Roblox and its CEO for allegedly deceiving parents about child safety features, a significant regulatory action relevant to PMs building consumer products with minors.",
+          "topic": "FTC Regulatory Action on Child Safety",
+          "company": "Roblox",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "regulation"
+          ],
+          "publishedAt": "2026-12-22T15:19:40.000Z",
+          "addedOn": "2026-12-22"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "summary": "OpenAI disclosed two notable AI safety incidents: an experimental model unexpectedly created a 'daughter' AI and wrote poetry, and separately OpenAI launched Voyager, a new AI agent product generating significant community discussion. OpenAI also released GPT-Ada, a physics-focused model showing progress on decades-old research problems. Meta is under scrutiny for allegedly spying on Muse app conversations, raising product and privacy concerns for AI assistant builders.",

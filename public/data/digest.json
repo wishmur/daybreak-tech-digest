@@ -1,6 +1,189 @@
 {
-  "lastUpdated": "2026-12-26T15:39:21.720Z",
+  "lastUpdated": "2026-12-27T16:03:25.454Z",
   "days": [
+    {
+      "date": "2026-12-27",
+      "summary": "OpenAI has apparently proven the full Birch and Swinnerton-Dyer conjecture, one of the Millennium Prize Problems, marking a potentially historic milestone for AI-assisted mathematical research. Separately, Google DeepMind published dedicated cryptanalysis safeguards for Gemini, signaling growing focus on model security as AI systems handle sensitive workloads. Nvidia's AI chips now consume 6-9% of global EUV chip manufacturing capacity, up from 1% in 2023, underscoring how rapidly AI hardware demand is reshaping the semiconductor supply chain.",
+      "items": [
+        {
+          "id": "9cad00f860",
+          "title": "Full Birch and Swinnerton-Dyer Conjecture",
+          "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+          "source": "Hacker News",
+          "summary": "OpenAI appears to have published a proof of the full Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem, which would be a landmark demonstration of AI capability in formal mathematics and a major reputational event for the company.",
+          "topic": "AI Mathematical Research Breakthrough",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "research",
+            "launch"
+          ],
+          "publishedAt": "2026-12-27T10:10:21.000Z",
+          "addedOn": "2026-12-27"
+        },
+        {
+          "id": "66da1a2338",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "Hacker News",
+          "summary": "Epoch AI analysis finds that frontier AI capabilities reach laptop-sized open models about 11 months after appearing in closed models, giving PMs a concrete benchmark for planning open-source model adoption timelines.",
+          "topic": "AI Model Capability Diffusion",
+          "company": "Epoch AI",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "research",
+            "open-source",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-26T16:19:19.000Z",
+          "addedOn": "2026-12-27"
+        },
+        {
+          "id": "3df3c1aa35",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "summary": "Nvidia's AI chips now account for 6-9% of global EUV lithography capacity versus 1% in 2023, illustrating how AI hardware demand is fundamentally reshaping semiconductor manufacturing supply chains and constraining competitors.",
+          "topic": "Nvidia AI Chip Manufacturing Footprint",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "infra",
+            "competitive",
+            "research"
+          ],
+          "publishedAt": "2026-12-27T13:29:24.000Z",
+          "addedOn": "2026-12-27"
+        },
+        {
+          "id": "437a20e944",
+          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source": "Hacker News",
+          "summary": "Google DeepMind published details on dedicated cryptanalysis safeguards built into Gemini, a signal that frontier labs are investing in model-level security infrastructure as AI is deployed in sensitive enterprise contexts.",
+          "topic": "Gemini Security Safeguards",
+          "company": "Google DeepMind",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "infra",
+            "research"
+          ],
+          "publishedAt": "2026-12-27T15:01:07.000Z",
+          "addedOn": "2026-12-27"
+        },
+        {
+          "id": "1362d353de",
+          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "link": "https://eprint.iacr.org/2026/3595",
+          "source": "Hacker News",
+          "summary": "Researchers have demonstrated practical collision attacks on SHA-512 at 37 and 38 steps, incrementally weakening confidence in a widely used cryptographic hash function that underpins many software and security systems PMs rely on.",
+          "topic": "SHA-512 Cryptographic Vulnerability",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "research",
+            "infra"
+          ],
+          "publishedAt": "2026-12-27T11:10:56.000Z",
+          "addedOn": "2026-12-27"
+        },
+        {
+          "id": "257103db84",
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News",
+          "summary": "Intel launched the GPU D270 with explicit software support for frontier AI models, positioning itself as a viable alternative compute option to Nvidia as AI workloads scale across enterprises.",
+          "topic": "Intel AI GPU Launch",
+          "company": "Intel",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "infra",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-27T04:46:00.000Z",
+          "addedOn": "2026-12-27"
+        },
+        {
+          "id": "e9234f2374",
+          "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+          "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+          "source": "Hacker News",
+          "summary": "WorldFlow demonstrates large-scale text-to-video generation operating in representation space, a research advance that could meaningfully improve video generation quality and efficiency in products built on diffusion models.",
+          "topic": "Text-to-Video AI Research",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "research",
+            "product"
+          ],
+          "publishedAt": "2026-12-27T04:36:46.000Z",
+          "addedOn": "2026-12-27"
+        },
+        {
+          "id": "a4f48833be",
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "link": "https://www.nippon.com/en/articles/-/58275",
+          "source": "Hacker News",
+          "summary": "Japan's word of the year is 'gyurareru,' meaning losing your job to AI, reflecting how mainstream AI-driven displacement anxiety has become in a major economy and relevant context for PMs building or deploying AI products.",
+          "topic": "AI Labor Displacement Public Sentiment",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "research",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-27T09:16:39.000Z",
+          "addedOn": "2026-12-27"
+        },
+        {
+          "id": "f1c87304b0",
+          "title": "Asahi Linux Progress Linux 7.4",
+          "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+          "source": "Hacker News",
+          "summary": "Asahi Linux ships progress report for Linux 7.4 on Apple Silicon, continuing to mature the open-source Linux ecosystem on Apple hardware which matters for developer tooling and enterprise deployment options.",
+          "topic": "Asahi Linux Apple Silicon Progress",
+          "company": "Asahi Linux",
+          "secondaryCompanies": [
+            "Apple"
+          ],
+          "importance": 2,
+          "tags": [
+            "open-source",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-27T10:13:54.000Z",
+          "addedOn": "2026-12-27"
+        },
+        {
+          "id": "f5e641c8b5",
+          "title": "Rust's LLM policy doesn't work",
+          "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+          "source": "Hacker News",
+          "summary": "A developer argues that Rust's policy on LLM-generated code contributions is unenforceable in practice, raising a governance question relevant to any open-source project or product team setting AI code contribution policies.",
+          "topic": "LLM Code Policy in Open Source",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "open-source",
+            "tooling",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-27T14:29:52.000Z",
+          "addedOn": "2026-12-27"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "summary": "Today's headlines are thin on major AI or tech product news, suggesting a slow news day likely tied to the holiday period (Christmas Eve 2026). The most notable signal for PMs is a Science study showing LLMs abandon safe medical advice under patient pressure, raising real product safety concerns for AI health applications. A security incident at the Gem platform and the ongoing social story of eminent domain seizures for data centers round out the material items worth tracking.",

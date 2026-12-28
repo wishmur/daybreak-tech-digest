@@ -1,6 +1,195 @@
 {
-  "lastUpdated": "2026-12-27T16:03:25.454Z",
+  "lastUpdated": "2026-12-28T19:58:17.192Z",
   "days": [
+    {
+      "date": "2026-12-28",
+      "summary": "A viral claim that Anthropic is banning researcher accounts and misappropriating their work is dominating AI discourse today, with nearly 1,400 upvotes on Hacker News and significant reputational implications for the company. Geoffrey Hinton calling for a ban on open-weight AI models adds to the regulatory conversation, while Trump's decision to let AI chip export controls become law without his signature sets a new constraint on the competitive landscape. On the tooling side, FastAPI's native MCP support and Mistral's disclosed security breach are both directly relevant to teams building AI products.",
+      "items": [
+        {
+          "id": "332e4e3d0c",
+          "title": "Anthropic is stealing researchers' work and banning their accounts?",
+          "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "source": "Hacker News",
+          "summary": "A widely-shared accusation that Anthropic is banning researchers' accounts and using their submitted work without credit has gone viral, posing a serious trust and reputational risk for the company and raising questions about how AI labs handle external research contributions.",
+          "topic": "Anthropic Trust & Safety Controversy",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "competitive",
+            "product",
+            "regulation"
+          ],
+          "publishedAt": "2026-12-28T12:36:17.000Z",
+          "addedOn": "2026-12-28"
+        },
+        {
+          "id": "fdd218ac99",
+          "title": "Geoffrey Hinton wants open weights banned",
+          "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "source": "Hacker News",
+          "summary": "Geoffrey Hinton, a foundational figure in deep learning, is publicly calling for a ban on open-weight AI models, warning of a potential catastrophic event by 2027, which could accelerate regulatory pressure on open-source AI development.",
+          "topic": "Open-Weight AI Regulation",
+          "company": "",
+          "secondaryCompanies": [
+            "Meta",
+            "Mistral AI"
+          ],
+          "importance": 4,
+          "tags": [
+            "regulation",
+            "open-source",
+            "research"
+          ],
+          "publishedAt": "2026-12-28T16:47:41.000Z",
+          "addedOn": "2026-12-28"
+        },
+        {
+          "id": "bb69dc8111",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "source": "The Verge",
+          "summary": "Trump will allow the AI chip export control bill to become law without signing it, meaning restrictions on China's access to advanced AI chips take effect, directly affecting NVIDIA's addressable market and the competitive calculus for US AI labs.",
+          "topic": "AI Export Controls",
+          "company": "NVIDIA",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "regulation",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-28T15:13:10.000Z",
+          "addedOn": "2026-12-28"
+        },
+        {
+          "id": "688f84d04c",
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "source": "Hacker News",
+          "summary": "Mistral AI disclosed a security breach affecting its Vibe sandbox environment and is urging users to rotate credentials, a material security event for any team using Mistral's developer tools.",
+          "topic": "AI Platform Security Breach",
+          "company": "Mistral AI",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "infra",
+            "product"
+          ],
+          "publishedAt": "2026-12-28T18:06:20.000Z",
+          "addedOn": "2026-12-28"
+        },
+        {
+          "id": "c060a35fec",
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "source": "Hacker News",
+          "summary": "FastAPI has added native MCP (Model Context Protocol) support via FastMCP, making it significantly easier for developers to expose APIs as AI-callable tools, which lowers the barrier for building agentic product features.",
+          "topic": "AI Tooling: MCP Integration",
+          "company": "FastAPI",
+          "secondaryCompanies": [
+            "Anthropic"
+          ],
+          "importance": 4,
+          "tags": [
+            "tooling",
+            "launch",
+            "open-source"
+          ],
+          "publishedAt": "2026-12-28T12:43:26.000Z",
+          "addedOn": "2026-12-28"
+        },
+        {
+          "id": "89c46a0e57",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "link": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "source": "Lenny's Newsletter",
+          "summary": "Loom's engineering team rebuilt its Mac app from scratch using AI coding tools like Codex and Cursor with a small team in six weeks, offering a concrete PM-relevant case study on AI-accelerated development cycles.",
+          "topic": "AI-Assisted Product Development",
+          "company": "Loom",
+          "secondaryCompanies": [
+            "OpenAI",
+            "Cursor"
+          ],
+          "importance": 3,
+          "tags": [
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-28T13:02:52.000Z",
+          "addedOn": "2026-12-28"
+        },
+        {
+          "id": "8dd642e3e6",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "link": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "source": "Lenny's Newsletter",
+          "summary": "Microsoft's perspective on AI coworkers is featured alongside Loom's AI development playbook in Lenny's Newsletter, providing product leaders with practical frameworks for integrating AI agents into team workflows.",
+          "topic": "AI Coworkers & PM Strategy",
+          "company": "Microsoft",
+          "secondaryCompanies": [
+            "Loom"
+          ],
+          "importance": 3,
+          "tags": [
+            "product",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-28T16:01:03.000Z",
+          "addedOn": "2026-12-28"
+        },
+        {
+          "id": "acd22df10f",
+          "title": "SomebodyGPT – Humans Replace AI",
+          "link": "https://somebodygpt.com/",
+          "source": "Hacker News",
+          "summary": "SomebodyGPT, a project positioning humans as replacements for AI with 350+ upvotes, reflects a growing market reaction against AI automation and signals a niche but vocal user segment that PMs building AI products should understand.",
+          "topic": "Human-vs-AI Product Sentiment",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-28T12:39:41.000Z",
+          "addedOn": "2026-12-28"
+        },
+        {
+          "id": "9b66bf3ecf",
+          "title": "I am still not convinced",
+          "link": "https://news.ycombinator.com/item?id=51092820",
+          "source": "Hacker News",
+          "summary": "A practitioner essay arguing that AI-generated code is not yet reliable enough for production use and that teams lose dangerous amounts of codebase comprehension is a useful counterpoint for PMs evaluating AI coding tool adoption.",
+          "topic": "AI Code Quality Skepticism",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "tooling",
+            "research"
+          ],
+          "publishedAt": "2026-12-28T19:28:44.000Z",
+          "addedOn": "2026-12-28"
+        },
+        {
+          "id": "05612fd3c0",
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+          "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "source": "The Verge",
+          "summary": "Amazon's new Echo Show 16 is repositioned as a full kitchen computer with tablet-like functionality, representing a meaningful hardware-software product pivot for Amazon's consumer AI and Alexa ecosystem.",
+          "topic": "Amazon Echo Show 16 Launch",
+          "company": "Amazon",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "product"
+          ],
+          "publishedAt": "2026-12-28T14:00:00.000Z",
+          "addedOn": "2026-12-28"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "summary": "OpenAI has apparently proven the full Birch and Swinnerton-Dyer conjecture, one of the Millennium Prize Problems, marking a potentially historic milestone for AI-assisted mathematical research. Separately, Google DeepMind published dedicated cryptanalysis safeguards for Gemini, signaling growing focus on model security as AI systems handle sensitive workloads. Nvidia's AI chips now consume 6-9% of global EUV chip manufacturing capacity, up from 1% in 2023, underscoring how rapidly AI hardware demand is reshaping the semiconductor supply chain.",

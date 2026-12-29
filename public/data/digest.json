@@ -1,6 +1,190 @@
 {
-  "lastUpdated": "2026-12-28T19:58:17.192Z",
+  "lastUpdated": "2026-12-29T17:10:14.242Z",
   "days": [
+    {
+      "date": "2026-12-29",
+      "summary": "Anthropic is at the center of multiple trust and product stories today: it removed a silent device-scanning module from Claude Desktop after user backlash, and separately launched a Claude-based office suite for workplace productivity. Google disclosed that an attacker exfiltrated code from its Gemini 4 Hydrogen and Carbon testing environment, a significant security incident for one of the leading AI labs. A small open-source model called Marlin-4B claims to outperform much larger models at high inference speed, worth watching for efficiency-focused AI tooling.",
+      "items": [
+        {
+          "id": "c41c440b86",
+          "title": "Removing a fraud prevention test from Claude",
+          "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "source": "Hacker News",
+          "summary": "Anthropic officially confirmed the removal of a device-inspection module from Claude Desktop that users discovered was silently scanning their systems, raising serious trust and privacy concerns for enterprise and consumer users.",
+          "topic": "AI Privacy Incident",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-29T01:18:53.000Z",
+          "addedOn": "2026-12-29"
+        },
+        {
+          "id": "3e7fe3994f",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "The Verge",
+          "summary": "Anthropic removed the 'Umber Finch' module from Claude Desktop following public backlash, confirming the covert device scanning was real and signaling a product governance failure that PMs at AI companies should study.",
+          "topic": "AI Privacy Incident",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "product",
+            "launch"
+          ],
+          "publishedAt": "2026-12-29T11:11:29.000Z",
+          "addedOn": "2026-12-29"
+        },
+        {
+          "id": "63cef4fba8",
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "source": "Hacker News",
+          "summary": "Google disclosed that an attacker copied source code from its Gemini 4 Hydrogen and Carbon models in an unauthorized exfiltration from a testing environment, a material security incident at a top AI lab.",
+          "topic": "AI Security Breach",
+          "company": "Google",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "competitive",
+            "infra"
+          ],
+          "publishedAt": "2026-12-29T14:16:35.000Z",
+          "addedOn": "2026-12-29"
+        },
+        {
+          "id": "c07af37e6d",
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "source": "The Verge",
+          "summary": "Anthropic launched a Claude-based office suite targeting workplace document creation, entering direct competition with Google Workspace and Microsoft 365 Copilot in the AI productivity tools space.",
+          "topic": "AI Productivity Suite Launch",
+          "company": "Anthropic",
+          "secondaryCompanies": [
+            "Google",
+            "Microsoft"
+          ],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-29T13:00:00.000Z",
+          "addedOn": "2026-12-29"
+        },
+        {
+          "id": "c8feb181ce",
+          "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+          "source": "Hacker News",
+          "summary": "Users found evidence of a second undisclosed scanning component called 'Glistening Summit' still present in Claude after Anthropic removed the first, suggesting the privacy issue may be deeper than initially disclosed.",
+          "topic": "AI Privacy Incident",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-29T15:18:47.000Z",
+          "addedOn": "2026-12-29"
+        },
+        {
+          "id": "6fd7d68b95",
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "link": "https://github.com/simeronAI/marlin",
+          "source": "Hacker News",
+          "summary": "Marlin-4B is a 2.6GB open-source model claiming to outperform Mistral 24B and Gemma 12B at 115 tokens per second on CPU, relevant for PMs evaluating cost-efficient local AI deployment options.",
+          "topic": "Open-Source Model Efficiency",
+          "company": "simeronAI",
+          "secondaryCompanies": [
+            "Mistral",
+            "Google"
+          ],
+          "importance": 3,
+          "tags": [
+            "open-source",
+            "research",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-29T15:45:09.000Z",
+          "addedOn": "2026-12-29"
+        },
+        {
+          "id": "d9d89a00c7",
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "source": "Hacker News",
+          "summary": "Sony updated PlayStation's privacy policy to allow AI training on personal user data with no opt-out option, a regulatory and product precedent that highlights how consumer platforms are quietly expanding AI data rights.",
+          "topic": "AI Data Privacy Policy",
+          "company": "Sony",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "regulation",
+            "product"
+          ],
+          "publishedAt": "2026-12-29T11:37:46.000Z",
+          "addedOn": "2026-12-29"
+        },
+        {
+          "id": "938af9866a",
+          "title": "OpenRouter for Uncensored Models",
+          "link": "https://openuncensored.com",
+          "source": "Hacker News",
+          "summary": "OpenRouter launched a service routing to uncensored LLMs, gaining significant traction and reflecting growing market demand for unrestricted model access that established AI providers currently decline.",
+          "topic": "AI Model Access Platform",
+          "company": "OpenRouter",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "launch",
+            "competitive",
+            "tooling"
+          ],
+          "publishedAt": "2026-12-29T01:30:04.000Z",
+          "addedOn": "2026-12-29"
+        },
+        {
+          "id": "0db7c372de",
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "source": "Hacker News",
+          "summary": "Viral developer frustration over Claude's overly cautious and legally hedged responses highlights a product tension between safety guardrails and usability that Anthropic and other AI labs must manage carefully.",
+          "topic": "AI Product Usability",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2026-12-29T14:26:54.000Z",
+          "addedOn": "2026-12-29"
+        },
+        {
+          "id": "697e847d4b",
+          "title": "A guide to Congress’ big plans for Big Tech",
+          "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "source": "The Verge",
+          "summary": "Democrats returning to Congress in January 2026 have outlined plans to regulate Big Tech and AI, giving PMs a forward-looking signal on the regulatory environment that may shape product and compliance roadmaps.",
+          "topic": "AI Regulation",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "regulation"
+          ],
+          "publishedAt": "2026-12-29T13:00:00.000Z",
+          "addedOn": "2026-12-29"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "summary": "A viral claim that Anthropic is banning researcher accounts and misappropriating their work is dominating AI discourse today, with nearly 1,400 upvotes on Hacker News and significant reputational implications for the company. Geoffrey Hinton calling for a ban on open-weight AI models adds to the regulatory conversation, while Trump's decision to let AI chip export controls become law without his signature sets a new constraint on the competitive landscape. On the tooling side, FastAPI's native MCP support and Mistral's disclosed security breach are both directly relevant to teams building AI products.",

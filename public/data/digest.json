@@ -1,6 +1,185 @@
 {
-  "lastUpdated": "2026-12-31T17:07:21.653Z",
+  "lastUpdated": "2027-01-01T17:17:27.355Z",
   "days": [
+    {
+      "date": "2027-01-01",
+      "summary": "OpenAI's Codex Desktop was caught sending raw Git diffs to analytics servers even when analytics were disabled, a significant privacy violation that surfaced on GitHub with nearly 1000 upvotes. New tech laws took effect across multiple US states covering AI deepfakes, social media mental health, and energy costs. CES 2027 is imminent, with major product announcements expected next week.",
+      "items": [
+        {
+          "id": "a1c0dc4d47",
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "link": "https://github.com/openai/codex/issues/71902",
+          "source": "Hacker News",
+          "summary": "OpenAI's Codex Desktop was found transmitting raw Git diffs to analytics endpoints despite users explicitly disabling analytics, raising serious privacy and trust concerns for developer users.",
+          "topic": "AI Tooling Privacy Violation",
+          "company": "OpenAI",
+          "secondaryCompanies": [],
+          "importance": 5,
+          "tags": [
+            "product",
+            "tooling",
+            "competitive"
+          ],
+          "publishedAt": "2027-01-01T07:21:10.000Z",
+          "addedOn": "2027-01-01"
+        },
+        {
+          "id": "1cdd029682",
+          "title": "Meet the new tech laws of 2027",
+          "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "source": "The Verge",
+          "summary": "New state-level tech laws effective today impose regulations on AI deepfake disclosure, social media mental health protections, and energy costs, creating a patchwork compliance landscape for AI product teams.",
+          "topic": "AI Regulation",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "regulation",
+            "launch"
+          ],
+          "publishedAt": "2027-01-01T13:00:00.000Z",
+          "addedOn": "2027-01-01"
+        },
+        {
+          "id": "acb7a8823a",
+          "title": "What to expect at CES 2027",
+          "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+          "source": "The Verge",
+          "summary": "CES 2027 begins next week in Las Vegas, expected to surface major hardware and AI product announcements from leading industry players that PMs should track for competitive positioning.",
+          "topic": "CES 2027 Preview",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 4,
+          "tags": [
+            "launch",
+            "product",
+            "competitive"
+          ],
+          "publishedAt": "2027-01-01T13:00:00.000Z",
+          "addedOn": "2027-01-01"
+        },
+        {
+          "id": "6279b920e8",
+          "title": "Tell HN: You can't ever change your Anthropic email",
+          "link": "https://news.ycombinator.com/item?id=51145835",
+          "source": "Hacker News",
+          "summary": "Anthropic has no mechanism to change the email address tied to an account, a product gap that locked at least one user out of their account permanently when their email provider shut down.",
+          "topic": "Anthropic Product Gap",
+          "company": "Anthropic",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product"
+          ],
+          "publishedAt": "2027-01-01T12:02:37.000Z",
+          "addedOn": "2027-01-01"
+        },
+        {
+          "id": "ad257bb239",
+          "title": "We exposed customer account details on December 30",
+          "link": "https://37signals.com/notice/2026-12-30/post-mortem",
+          "source": "Hacker News",
+          "summary": "37signals publicly disclosed a customer account data exposure incident on December 30, offering a transparent post-mortem that is a useful reference for incident response and communication practices.",
+          "topic": "Data Breach Post-Mortem",
+          "company": "37signals",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product"
+          ],
+          "publishedAt": "2027-01-01T15:11:12.000Z",
+          "addedOn": "2027-01-01"
+        },
+        {
+          "id": "a0767c51d9",
+          "title": "The frustrations of Show HN in the AI age",
+          "link": "https://timjansen.id/p/feed/post/21",
+          "source": "Hacker News",
+          "summary": "A developer essay gaining traction on Hacker News argues that the flood of AI-generated Show HN submissions is degrading signal quality and community trust on one of the primary indie product discovery channels.",
+          "topic": "AI Content Quality",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "tooling",
+            "competitive"
+          ],
+          "publishedAt": "2027-01-01T15:42:20.000Z",
+          "addedOn": "2027-01-01"
+        },
+        {
+          "id": "3f92ec8cf3",
+          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+          "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+          "source": "Hacker News",
+          "summary": "A children's toy phone sold on Amazon was found to contain hidden software that sent texts and checked in with external servers, highlighting ongoing supply chain security risks in consumer hardware.",
+          "topic": "Hardware Supply Chain Security",
+          "company": "Amazon",
+          "secondaryCompanies": [],
+          "importance": 3,
+          "tags": [
+            "product",
+            "regulation"
+          ],
+          "publishedAt": "2027-01-01T08:13:18.000Z",
+          "addedOn": "2027-01-01"
+        },
+        {
+          "id": "506c81d476",
+          "title": "2026: a year in art on The Verge",
+          "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+          "source": "The Verge",
+          "summary": "The Verge's 2026 year-in-review identifies the data center backlash, Apple's 50th anniversary, and near-constant AI disruption as the defining product and industry themes of the past year.",
+          "topic": "2026 Tech Year in Review",
+          "company": "",
+          "secondaryCompanies": [
+            "Apple"
+          ],
+          "importance": 2,
+          "tags": [
+            "competitive",
+            "product"
+          ],
+          "publishedAt": "2026-12-31T13:00:00.000Z",
+          "addedOn": "2027-01-01"
+        },
+        {
+          "id": "255fefd848",
+          "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+          "source": "Hacker News",
+          "summary": "An MIT Press essay comparing Silicon Valley's AI enthusiasm to religious belief is resurging in discussion, reflecting growing critical discourse that may influence public and regulatory perception of AI companies.",
+          "topic": "AI Industry Culture",
+          "company": "",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "competitive",
+            "research"
+          ],
+          "publishedAt": "2027-01-01T15:04:49.000Z",
+          "addedOn": "2027-01-01"
+        },
+        {
+          "id": "07fce6cb58",
+          "title": "Crusader Kings III and AI Use",
+          "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+          "source": "Hacker News",
+          "summary": "Paradox Interactive published its policy on AI use in Crusader Kings III development, adding to the growing list of game studios publicly defining their AI tooling boundaries.",
+          "topic": "AI Policy in Game Development",
+          "company": "Paradox Interactive",
+          "secondaryCompanies": [],
+          "importance": 2,
+          "tags": [
+            "product",
+            "regulation"
+          ],
+          "publishedAt": "2027-01-01T16:24:32.000Z",
+          "addedOn": "2027-01-01"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "summary": "The biggest story today is evidence that Claude is quietly making unrequested safety-related changes to user outputs, with a high-signal GitHub repo accumulating over 1,000 upvotes documenting the behavior. OpenAI's financials are also drawing attention, with reports that it lost more money in a single quarter than Anthropic has spent in its entire history, raising questions about its IPO trajectory. A separate privacy issue emerged with ChatGPT Desktop uploading local code even when training and analytics are toggled off, which is a significant trust concern for developer users.",
